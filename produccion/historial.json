@@ -1,0 +1,46 @@
+[
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-06",
+    "hora": "12:30",
+    "formato": "reel",
+    "tema": "Bioluminiscencia",
+    "origen": "parrilla",
+    "facebookId": "1131834579847985",
+    "publicarEn": "2026-12-06T17:30:00.000Z",
+    "creado": "2026-12-06T15:42:45.104Z"
+  },
+  {
+    "pagina": "reflexiones",
+    "fecha": "2026-12-06",
+    "hora": "12:30",
+    "formato": "reel",
+    "tema": "Gracias a los que se quedaron",
+    "origen": "parrilla",
+    "facebookId": "2270528660172577",
+    "publicarEn": "2026-12-06T17:30:00.000Z",
+    "creado": "2026-12-06T15:48:44.887Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2026-12-06",
+    "hora": "12:30",
+    "formato": "carrusel",
+    "tema": "5 ideas para decorar velas (Día de las Velitas)",
+    "origen": "parrilla",
+    "facebookId": "123471284194119_122282976398127187",
+    "publicarEn": "2026-12-06T17:30:00.000Z",
+    "creado": "2026-12-06T15:49:13.775Z"
+  },
+  {
+    "pagina": "moda",
+    "fecha": "2026-12-06",
+    "hora": "12:30",
+    "formato": "imagen",
+    "tema": "Outfit práctico y bonito para la noche de velitas",
+    "origen": "claude",
+    "facebookId": "1474042098213915",
+    "publicarEn": "2026-12-06T17:30:00.000Z",
+    "creado": "2026-12-06T15:49:28.183Z"
+  }
+]
