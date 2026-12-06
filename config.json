@@ -32,6 +32,7 @@
         "tarjeta": "rgba(0,0,0,0.18)"
       },
       "diseno": "simple",
+      "reel": "animado",
       "descripcion": "Página de datos curiosos sobre la naturaleza: animales, plantas, océanos, el planeta y fenómenos naturales. Datos sorprendentes y comprobados, tono de asombro, cierra con una pregunta para comentar. Público colombiano y latinoamericano."
     },
     {
@@ -60,6 +61,7 @@
         "tarjeta": "rgba(255,255,255,0.08)"
       },
       "diseno": "simple",
+      "reel": "animado",
       "descripcion": "Página de reflexiones, frases y mensajes de ánimo: amor propio, soltar y sanar, amistad, familia, fe y esperanza, cartas para ti. Tono cálido, cercano y pausado, sin dar consejos médicos. Público colombiano y latinoamericano, sobre todo mujeres adultas."
     },
     {
@@ -89,6 +91,7 @@
         "tarjeta": "rgba(0,0,0,0.15)"
       },
       "diseno": "scrapbook",
+      "reel": "video",
       "descripcion": "Página de manualidades fáciles y baratas: reciclaje, decoración, navidad, regalos hechos a mano, ideas con niños. Siempre materiales sencillos y pasos claros numerados; si hay silicona caliente, cuchillas o calor, debe hacerlo un adulto. Público colombiano y latinoamericano."
     },
     {
@@ -118,6 +121,7 @@
         "tarjeta": "rgba(255,255,255,0.55)"
       },
       "diseno": "revista",
+      "reel": "video",
       "descripcion": "Página de tips de moda, estilo y belleza práctica para mujeres: combinar ropa, colores que favorecen, outfits según la ocasión, trucos de cuidado de la ropa, organización del clóset, tendencias accesibles. Nada de marcas reales ni consejos médicos o de dietas. Tono de amiga experta, positivo y sin juzgar cuerpos. Público colombiano y latinoamericano, mujeres de 25 a 45 años."
     }
   ]

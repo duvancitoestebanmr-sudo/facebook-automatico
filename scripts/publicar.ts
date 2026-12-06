@@ -19,7 +19,8 @@ import { renderMedia, renderStill, selectComposition } from "@remotion/renderer"
 import { FORMATO_ESCENAS, pedirGuion } from "./guion";
 import { generarVoz } from "./voz";
 import { subirCarrusel, subirImagen, subirReel } from "./facebook";
-import { buscarFotos, planearArte, type Arte } from "./fotos";
+import { buscarFotos, buscarVideos, planearArte, type Arte } from "./fotos";
+import type { PropsReelVideo } from "../src/fb/ReelVideo";
 import type { Guion, PropsVideo } from "../src/auto/tipos";
 import type { PropsDiapositiva, Tema } from "../src/fb/Diapositiva";
 import { aparienciaDelVideo } from "../src/auto/apariencia-dia";
@@ -36,6 +37,7 @@ type Pagina = {
   rotacion: Formato[];
   tema: Tema;
   diseno: "simple" | "scrapbook" | "revista";
+  reel?: "animado" | "video";
   descripcion: string;
 };
 type Config = { horas: string[]; zonaUTC: number; paginas: Pagina[] };
@@ -217,10 +219,22 @@ async function renderReel(p: Pagina, guion: Guion, carpeta: string, n: number): 
   console.log(`   voz ${voz.duracion.toFixed(1)} s (${motor})`);
   paquete = null; // el audio nuevo tiene que entrar en el paquete
   const url = await serveUrl();
-  const estilo = p.estilos[n % p.estilos.length];
-  const props: PropsVideo = { guion, audio: audioRel, ...voz, estilo, apariencia: aparienciaDelVideo(n) };
+  let id = "Auto";
+  let props: PropsVideo | PropsReelVideo;
+  if (p.reel === "video") {
+    // Clips de video reales: Claude decide qué buscar en cada escena y se toman de Pixabay
+    id = "ReelVideo";
+    const duraciones = guion.escenas.map((_, i) => (voz.cortes[i + 1] ?? voz.duracion) - voz.cortes[i]);
+    const artes = await planearArte(p.nombre, p.descripcion, guion.tema, guion.escenas.map((e) => ({ texto: `${e.rotulo} — ${e.voz}` })), true);
+    const clips = await buscarVideos(artes, duraciones);
+    console.log(`   clips de video: ${clips.filter(Boolean).length} de ${clips.length}`);
+    props = { guion, audio: audioRel, ...voz, clips, diseno: p.diseno, pagina: p.nombre, tema: p.tema };
+  } else {
+    const estilo = p.estilos[n % p.estilos.length];
+    props = { guion, audio: audioRel, ...voz, estilo, apariencia: aparienciaDelVideo(n) };
+  }
   await writeFile(path.join(carpeta, "props.json"), JSON.stringify(props, null, 2));
-  const composition = await selectComposition({ serveUrl: url, id: "Auto", inputProps: props, chromiumOptions });
+  const composition = await selectComposition({ serveUrl: url, id, inputProps: props, chromiumOptions });
   const mp4 = path.join(carpeta, "reel.mp4");
   let ultimo = -25;
   await renderMedia({

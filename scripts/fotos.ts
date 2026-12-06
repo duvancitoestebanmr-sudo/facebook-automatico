@@ -18,7 +18,7 @@ const ArteSchema = z.object({
   ),
 });
 
-export async function planearArte(pagina: string, descripcion: string, tema: string, diapos: { texto: string; imagen?: string; pieza?: string }[]): Promise<Arte[]> {
+export async function planearArte(pagina: string, descripcion: string, tema: string, diapos: { texto: string; imagen?: string; pieza?: string }[], paraVideo = false): Promise<Arte[]> {
   const client = new Anthropic();
   const r = await client.beta.messages.parse({
     model: "claude-opus-5-5",
@@ -33,7 +33,7 @@ Para cada diapositiva de una publicación decides:
 - alternativas: 2 búsquedas más generales por si la primera no da resultado, que SIEMPRE incluyan el objeto principal de la diapositiva (ej. para "jute twine jar candle": "candle jar rope", "candle jar").
 - iconos: 1 a 3 emojis relacionados con esa diapositiva (se usan si no aparece foto).
 - etiqueta: texto corto en MAYÚSCULAS que la identifica ("IDEA 1", "PASO 2", "TIP 3", "MATERIALES"), o null en la portada y en el cierre.
-Devuelve exactamente una entrada por diapositiva, en el mismo orden.`,
+Devuelve exactamente una entrada por diapositiva, en el mismo orden.${paraVideo ? "\n\nOJO: aquí se buscan CLIPS DE VIDEO (no fotos), y hay menos videos que fotos. Busca acciones reales y comunes que se vean en movimiento: manos haciendo algo, una persona probándose ropa, algo vertiéndose o encendiéndose (ej. \"hands pouring wax\", \"woman trying on dress\", \"lighting candle\", \"wrapping gift\"). Las alternativas deben ser más generales pero mostrar la misma escena." : ""}`,
     messages: [
       {
         role: "user",
@@ -80,4 +80,40 @@ export async function buscarFotos(artes: Arte[], vertical = false): Promise<void
       }
     }
   }
+}
+
+type HitVideo = { id: number; tags: string; duration: number; videos: Record<"large" | "medium" | "small" | "tiny", { url: string; width: number; height: number }> };
+
+/** Un clip de video real por escena (preferiblemente vertical y que dure lo suficiente). */
+export async function buscarVideos(artes: Arte[], duraciones: number[]): Promise<({ url: string; duracion: number } | null)[]> {
+  const clave = process.env.PIXABAY_KEY;
+  const salida: ({ url: string; duracion: number } | null)[] = artes.map(() => null);
+  if (!clave) return salida;
+  const usados = new Set<number>();
+  for (let i = 0; i < artes.length; i++) {
+    const a = artes[i];
+    const obj = a.objeto?.toLowerCase().replace(/s$/, "");
+    for (const q of [a.busqueda, ...(a.alternativas ?? [])].filter(Boolean)) {
+      try {
+        const r = await fetch(`https://pixabay.com/api/videos/?key=${clave}&q=${encodeURIComponent(q)}&safesearch=true&per_page=20`);
+        if (!r.ok) throw new Error(`Pixabay ${r.status}`);
+        const { hits } = (await r.json()) as { hits: HitVideo[] };
+        // Fuera los fondos abstractos: tienen que verse cosas reales
+        const abstracto = (h: HitVideo) => /abstract|background|pattern|texture|particles|galaxy|bokeh|loop/i.test(h.tags);
+        const validos = hits.filter((h) => !usados.has(h.id) && !abstracto(h) && (!obj || h.tags.toLowerCase().includes(obj)) && h.videos.medium?.url);
+        // Primero los verticales y los que alcanzan a cubrir la escena
+        const puntaje = (h: HitVideo) => (h.videos.medium.height > h.videos.medium.width ? 2 : 0) + (h.duration >= duraciones[i] ? 1 : 0);
+        const mejor = validos.sort((x, y) => puntaje(y) - puntaje(x))[0];
+        if (mejor) {
+          usados.add(mejor.id);
+          salida[i] = { url: mejor.videos.medium.url, duracion: mejor.duration };
+          break;
+        }
+      } catch (e) {
+        console.warn(`   (video no disponible para "${q}": ${(e as Error).message})`);
+        break;
+      }
+    }
+  }
+  return salida;
 }
