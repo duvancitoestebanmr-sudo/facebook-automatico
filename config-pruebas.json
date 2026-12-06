@@ -1,5 +1,8 @@
 {
-  "horas": ["12:30", "19:30"],
+  "horas": [
+    "12:30",
+    "19:30"
+  ],
   "zonaUTC": -5,
   "paginas": [
     {
@@ -9,12 +12,24 @@
       "secretoToken": "FB_TOKEN_ANIME",
       "voz": "es-MX-JorgeNeural",
       "velocidad": "+10%",
-      "estilos": ["garabato"],
-      "rotacion": ["reel"],
-      "tema": { "fondo": ["#1a0b2e", "#3d0f5c"], "texto": "#ffffff", "acento": "#ff2e88", "tarjeta": "rgba(0,0,0,0.35)" },
+      "estilos": [
+        "garabato"
+      ],
+      "rotacion": [
+        "reel"
+      ],
+      "tema": {
+        "fondo": [
+          "#1a0b2e",
+          "#3d0f5c"
+        ],
+        "texto": "#ffffff",
+        "acento": "#ff2e88",
+        "tarjeta": "rgba(0,0,0,0.35)"
+      },
       "diseno": "anime",
       "reel": "video",
-      "descripcion": "Página para fans del anime en español: rankings, recomendaciones, datos curiosos de series y estudios, preguntas tipo 'esto o aquello' y retos para comentar. Tono fan, divertido y con energía, como un amigo otaku. Se pueden nombrar animes y personajes, pero no citar diálogos largos ni describir escenas como si fueran imágenes oficiales. Los videos de fondo son de Japón (Tokio de noche, neón, cerezos, templos, ramen, trenes), nunca imágenes del anime. Público latinoamericano de 15 a 30 años."
+      "descripcion": "Página para fans del anime en español: rankings, \"¿quién gana?\", recomendaciones, datos curiosos de personajes y series, retos para comentar. Tono fan, divertido y con energía, como un amigo otaku. Se nombran los personajes y sus poderes o técnicas por su nombre, pero sin citar diálogos largos. Los fondos son clips ORIGINALES estilo anime (ciudades, paisajes, chicas y chicos estilo anime genéricos), nunca imágenes ni escenas de los animes. En los rótulos usa el nombre del personaje con un emoji que lo represente (ej. GOKU 🐉, NARUTO 🍥, TANJIRO 🌊, MELIODAS 🍺). Público latinoamericano de 15 a 30 años."
     }
   ]
 }

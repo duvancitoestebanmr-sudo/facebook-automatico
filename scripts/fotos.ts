@@ -85,15 +85,16 @@ export async function buscarFotos(artes: Arte[], vertical = false): Promise<void
 type HitVideo = { id: number; tags: string; duration: number; videos: Record<"large" | "medium" | "small" | "tiny", { url: string; width: number; height: number }> };
 
 /** Un clip de video real por escena (preferiblemente vertical y que dure lo suficiente). */
-export async function buscarVideos(artes: Arte[], duraciones: number[]): Promise<({ url: string; duracion: number } | null)[]> {
+export async function buscarVideos(artes: Arte[], duraciones: number[], obligatorio?: string): Promise<({ url: string; duracion: number } | null)[]> {
   const clave = process.env.PIXABAY_KEY;
   const salida: ({ url: string; duracion: number } | null)[] = artes.map(() => null);
   if (!clave) return salida;
   const usados = new Set<number>();
   for (let i = 0; i < artes.length; i++) {
     const a = artes[i];
-    const obj = a.objeto?.toLowerCase().replace(/s$/, "");
-    for (const q of [a.busqueda, ...(a.alternativas ?? [])].filter(Boolean)) {
+    const obj = obligatorio ?? a.objeto?.toLowerCase().replace(/s$/, "");
+    const conPalabra = (q: string) => (obligatorio && !q.toLowerCase().includes(obligatorio) ? `${obligatorio} ${q}` : q);
+    for (const q of [...[a.busqueda, ...(a.alternativas ?? [])].filter(Boolean).map(conPalabra), ...(obligatorio ? [obligatorio] : [])]) {
       try {
         const r = await fetch(`https://pixabay.com/api/videos/?key=${clave}&q=${encodeURIComponent(q)}&safesearch=true&per_page=20`);
         if (!r.ok) throw new Error(`Pixabay ${r.status}`);

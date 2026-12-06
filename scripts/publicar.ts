@@ -143,6 +143,8 @@ Para el título usa el tema; para la descripción y los hashtags básate en: ${p
 }
 
 function pedidoNuevo(recientes: string[]) {
+  const tema = valor("--tema");
+  if (tema) return `Escribe el guion del Reel sobre este tema: ${tema}`;
   return (
     `Elige tú un tema nuevo para el Reel de hoy (${fechaLocal(-5)}) y escribe el guion. Si hay una fecha especial cercana en Colombia, puedes aprovecharla.` +
     (recientes.length ? `\n\nTemas ya publicados en esta página (no los repitas):\n- ${recientes.join("\n- ")}` : "")
@@ -226,7 +228,7 @@ async function renderReel(p: Pagina, guion: Guion, carpeta: string, n: number): 
     id = "ReelVideo";
     const duraciones = guion.escenas.map((_, i) => (voz.cortes[i + 1] ?? voz.duracion) - voz.cortes[i]);
     const artes = await planearArte(p.nombre, p.descripcion, guion.tema, guion.escenas.map((e) => ({ texto: `${e.rotulo} — ${e.voz}` })), true);
-    const clips = await buscarVideos(artes, duraciones);
+    const clips = await buscarVideos(artes, duraciones, p.diseno === "anime" ? "anime" : undefined);
     console.log(`   clips de video: ${clips.filter(Boolean).length} de ${clips.length}`);
     props = { guion, audio: audioRel, ...voz, clips, diseno: p.diseno, pagina: p.nombre, tema: p.tema };
   } else {
