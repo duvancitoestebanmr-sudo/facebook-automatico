@@ -21,6 +21,10 @@ on:
         description: "Solo una página (mundo, reflexiones, manualidades, moda). Vacío = todas"
         required: false
         default: ""
+      prueba:
+        description: "Prueba: crear todo pero NO subir a Facebook"
+        type: boolean
+        default: false
 
 permissions:
   contents: write # para guardar el historial
@@ -67,6 +71,7 @@ jobs:
           HORA: ${{ github.event.inputs.hora }}
           FECHA: ${{ github.event.inputs.fecha }}
           PAGINA: ${{ github.event.inputs.pagina }}
+          PRUEBA: ${{ github.event.inputs.prueba }}
         run: |
           ARGS=()
           if [ -n "$HORA" ]; then ARGS+=(--hora "$HORA")
@@ -76,6 +81,7 @@ jobs:
           fi
           if [ -n "$FECHA" ]; then ARGS+=(--fecha "$FECHA"); fi
           if [ -n "$PAGINA" ]; then ARGS+=(--pagina "$PAGINA"); fi
+          if [ "$PRUEBA" = "true" ]; then ARGS+=(--sin-subir); fi
           npm run publicar -- "${ARGS[@]}"
 
       - name: Guardar las publicaciones como artefacto (7 días)
