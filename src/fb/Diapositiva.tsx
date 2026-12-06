@@ -29,7 +29,7 @@ export type PropsDiapositiva = {
   total: number;
   portada: boolean;
   tema: Tema;
-  diseno?: "simple" | "scrapbook" | "revista";
+  diseno?: "simple" | "scrapbook" | "revista" | "anime";
   foto?: string | null; // archivo dentro de public/ (ej. "fb/foto-1.jpg")
   iconos?: string[]; // 1 a 3 emojis del tema de esta diapositiva
   etiqueta?: string | null; // "IDEA 1", "PASO 2", "TIP 3"...

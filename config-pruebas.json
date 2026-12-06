@@ -1,0 +1,20 @@
+{
+  "horas": ["12:30", "19:30"],
+  "zonaUTC": -5,
+  "paginas": [
+    {
+      "clave": "anime",
+      "nombre": "Amantes del Anime",
+      "id": "353474251176026",
+      "secretoToken": "FB_TOKEN_ANIME",
+      "voz": "es-MX-JorgeNeural",
+      "velocidad": "+10%",
+      "estilos": ["garabato"],
+      "rotacion": ["reel"],
+      "tema": { "fondo": ["#1a0b2e", "#3d0f5c"], "texto": "#ffffff", "acento": "#ff2e88", "tarjeta": "rgba(0,0,0,0.35)" },
+      "diseno": "anime",
+      "reel": "video",
+      "descripcion": "Página para fans del anime en español: rankings, recomendaciones, datos curiosos de series y estudios, preguntas tipo 'esto o aquello' y retos para comentar. Tono fan, divertido y con energía, como un amigo otaku. Se pueden nombrar animes y personajes, pero no citar diálogos largos ni describir escenas como si fueran imágenes oficiales. Los videos de fondo son de Japón (Tokio de noche, neón, cerezos, templos, ramen, trenes), nunca imágenes del anime. Público latinoamericano de 15 a 30 años."
+    }
+  ]
+}

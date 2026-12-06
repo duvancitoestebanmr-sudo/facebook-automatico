@@ -4,12 +4,16 @@ import { AbsoluteFill, CalculateMetadataFunction, Html5Audio, OffthreadVideo, Se
 import { loadFont as fuenteTitulo } from "@remotion/google-fonts/AmaticSC";
 import { loadFont as fuenteRevista } from "@remotion/google-fonts/PlayfairDisplay";
 import { loadFont as fuenteSans } from "@remotion/google-fonts/Montserrat";
+import { loadFont as fuenteManga } from "@remotion/google-fonts/Bangers";
+import { loadFont as fuenteJapon } from "@remotion/google-fonts/DelaGothicOne";
 import { fontFamily } from "../font";
 import type { Guion, Palabra } from "../auto/tipos";
 import type { Tema } from "./Diapositiva";
 
 const amatic = fuenteTitulo("normal", { weights: ["700"], subsets: ["latin", "latin-ext"] }).fontFamily;
 const playfair = fuenteRevista("normal", { weights: ["700", "900"], subsets: ["latin", "latin-ext"] }).fontFamily;
+const bangers = fuenteManga("normal", { weights: ["400"], subsets: ["latin", "latin-ext"] }).fontFamily;
+const delaGothic = fuenteJapon("normal", { weights: ["400"] }).fontFamily;
 const montserrat = fuenteSans("normal", { weights: ["500", "800"], subsets: ["latin", "latin-ext"] }).fontFamily;
 
 export const FPS_REEL = 30;
@@ -23,7 +27,7 @@ export type PropsReelVideo = {
   cortes: number[];
   duracion: number;
   clips: Clip[]; // uno por escena
-  diseno: "simple" | "scrapbook" | "revista";
+  diseno: "simple" | "scrapbook" | "revista" | "anime";
   pagina: string;
   tema: Tema;
 };
@@ -99,6 +103,15 @@ const Rotulo: React.FC<{ texto: string; diseno: PropsReelVideo["diseno"]; tema: 
       </div>
     );
   }
+  if (diseno === "anime") {
+    return (
+      <div style={{ ...base, flexDirection: "column", alignItems: "center", gap: 6 }}>
+        <div style={{ background: "#111", transform: "skewX(-10deg) rotate(-2deg)", padding: "14px 40px", border: "6px solid #fff", boxShadow: "10px 10px 0 #ff2e88" }}>
+          <div style={{ transform: "skewX(10deg)", fontFamily: bangers, fontSize: 104, letterSpacing: 3, color: "#ffe600", textAlign: "center", lineHeight: 1, textShadow: "4px 4px 0 #ff2e88" }}>{texto}</div>
+        </div>
+      </div>
+    );
+  }
   if (diseno === "revista") {
     return (
       <div style={{ ...base, flexDirection: "column", alignItems: "center", gap: 18 }}>
@@ -111,6 +124,28 @@ const Rotulo: React.FC<{ texto: string; diseno: PropsReelVideo["diseno"]; tema: 
     <div style={base}>
       <div style={{ background: tema.tarjeta, borderRadius: 30, padding: "16px 34px", fontFamily, fontWeight: 700, fontSize: 70, color: tema.texto, textAlign: "center" }}>{texto}</div>
     </div>
+  );
+};
+
+// ---------- Líneas de velocidad estilo manga al empezar cada escena ----------
+const LineasManga: React.FC = () => {
+  const frame = useCurrentFrame();
+  const op = interpolate(frame, [0, 3, 12], [0, 0.9, 0], { extrapolateRight: "clamp" });
+  if (op <= 0) return null;
+  const rayos = Array.from({ length: 48 }, (_, i) => i * 7.5);
+  return (
+    <AbsoluteFill style={{ opacity: op }}>
+      <svg width="1080" height="1920" viewBox="-540 -960 1080 1920">
+        {rayos.map((a, i) => {
+          const r = (a * Math.PI) / 180;
+          const ancho = i % 3 === 0 ? 0.035 : 0.018;
+          const x1 = Math.cos(r) * 2000, y1 = Math.sin(r) * 2000;
+          const x2 = Math.cos(r + ancho) * 2000, y2 = Math.sin(r + ancho) * 2000;
+          const ix = Math.cos(r) * 380, iy = Math.sin(r) * 520;
+          return <polygon key={i} points={`${ix},${iy} ${x1},${y1} ${x2},${y2}`} fill="#fff" />;
+        })}
+      </svg>
+    </AbsoluteFill>
   );
 };
 
@@ -132,7 +167,7 @@ const Subtitulos: React.FC<{ palabras: Palabra[]; diseno: PropsReelVideo["diseno
   if (g.length) grupos.push(g);
   const actual = grupos.find((gr, i) => t >= gr[0].inicio - 0.05 && t < (grupos[i + 1]?.[0].inicio ?? gr[gr.length - 1].fin + 0.6));
   if (!actual) return null;
-  const color = diseno === "scrapbook" ? "#fff07a" : diseno === "revista" ? "#f2b5c8" : acento;
+  const color = diseno === "anime" ? "#00e5ff" : diseno === "scrapbook" ? "#fff07a" : diseno === "revista" ? "#f2b5c8" : acento;
   return (
     <div style={{ position: "absolute", left: 60, right: 60, bottom: 330, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "6px 24px" }}>
       {actual.map((p, i) => {
@@ -163,6 +198,7 @@ export const ReelVideo: React.FC<PropsReelVideo> = ({ guion, audio, palabras, co
             <Escena clip={clips[i] ?? null} duracion={fin - ini} emoji={e.emoji ?? null} tema={tema} indice={i} />
             {/* sombras para que el texto se lea sobre cualquier video */}
             <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.65) 100%)" }} />
+            {diseno === "anime" ? <LineasManga /> : null}
             <Rotulo texto={e.rotulo} diseno={diseno} tema={tema} />
           </Sequence>
         );
@@ -170,10 +206,17 @@ export const ReelVideo: React.FC<PropsReelVideo> = ({ guion, audio, palabras, co
       <Subtitulos palabras={palabras} diseno={diseno} acento={tema.acento} />
       {/* marco y nombre de la página */}
       {diseno === "scrapbook" ? <AbsoluteFill style={{ border: "26px solid #e9d8bd", boxShadow: "inset 0 0 0 4px rgba(184,50,42,0.6)" }} /> : null}
+      {diseno === "anime" ? (
+        <>
+          {/* katakana "anime" vertical y marco neón */}
+          <div style={{ position: "absolute", right: 34, top: 560, writingMode: "vertical-rl", fontFamily: delaGothic, fontSize: 92, color: "rgba(255,255,255,0.18)", letterSpacing: 10 }}>アニメ</div>
+          <AbsoluteFill style={{ boxShadow: "inset 0 0 0 10px #ff2e88, inset 0 0 60px rgba(0,229,255,0.45)" }} />
+        </>
+      ) : null}
       <div style={{ position: "absolute", bottom: 120, left: 0, right: 0, textAlign: "center", fontFamily: diseno === "revista" ? montserrat : fontFamily, fontWeight: 500, fontSize: 32, letterSpacing: diseno === "revista" ? 8 : 1, color: "rgba(255,255,255,0.9)", textShadow: "0 2px 8px rgba(0,0,0,0.8)" }}>
         {diseno === "revista" ? pagina.toUpperCase() : diseno === "scrapbook" ? `✂︎ ${pagina}` : pagina}
       </div>
-      <div style={{ position: "absolute", left: 0, bottom: 0, height: 10, width: `${progreso * 100}%`, background: diseno === "scrapbook" ? ROJO : diseno === "revista" ? ORO : tema.acento }} />
+      <div style={{ position: "absolute", left: 0, bottom: 0, height: 10, width: `${progreso * 100}%`, background: diseno === "scrapbook" ? ROJO : diseno === "revista" ? ORO : diseno === "anime" ? "#00e5ff" : tema.acento }} />
       {audio ? <Html5Audio src={staticFile(audio)} /> : null}
     </AbsoluteFill>
   );

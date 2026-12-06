@@ -36,7 +36,7 @@ type Pagina = {
   estilos: ("3d" | "garabato" | "2d")[];
   rotacion: Formato[];
   tema: Tema;
-  diseno: "simple" | "scrapbook" | "revista";
+  diseno: "simple" | "scrapbook" | "revista" | "anime";
   reel?: "animado" | "video";
   descripcion: string;
 };
@@ -241,6 +241,7 @@ async function renderReel(p: Pagina, guion: Guion, carpeta: string, n: number): 
     composition,
     serveUrl: url,
     codec: "h264",
+    crf: 23, // archivos más livianos para Facebook
     outputLocation: mp4,
     inputProps: props,
     chromiumOptions,
@@ -262,7 +263,7 @@ const conHashtags = (texto: string, hashtags?: string) => (!hashtags || texto.in
 
 // ---------- Principal ----------
 async function main() {
-  const cfg = await leerJson<Config>("config.json", { horas: [], zonaUTC: -5, paginas: [] });
+  const cfg = await leerJson<Config>(valor("--config") ?? "config.json", { horas: [], zonaUTC: -5, paginas: [] });
   const historial = await leerJson<Registro[]>(HISTORIAL, []);
   const hora = valor("--hora") ?? horaSiguiente(cfg);
   const fecha = valor("--fecha") ?? fechaLocal(cfg.zonaUTC);
