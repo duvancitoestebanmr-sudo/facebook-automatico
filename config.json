@@ -1,0 +1,124 @@
+{
+  "horas": [
+    "12:30",
+    "19:30"
+  ],
+  "zonaUTC": -5,
+  "paginas": [
+    {
+      "clave": "mundo",
+      "nombre": "Mundo Increíble",
+      "id": "100680904806978",
+      "secretoToken": "FB_TOKEN_MUNDO",
+      "voz": "es-CO-GonzaloNeural",
+      "velocidad": "+6%",
+      "estilos": [
+        "3d",
+        "garabato"
+      ],
+      "rotacion": [
+        "reel",
+        "carrusel",
+        "reel",
+        "imagen"
+      ],
+      "tema": {
+        "fondo": [
+          "#0f3d2e",
+          "#1f7a55"
+        ],
+        "texto": "#fffdf5",
+        "acento": "#ffc93c",
+        "tarjeta": "rgba(0,0,0,0.18)"
+      },
+      "diseno": "simple",
+      "descripcion": "Página de datos curiosos sobre la naturaleza: animales, plantas, océanos, el planeta y fenómenos naturales. Datos sorprendentes y comprobados, tono de asombro, cierra con una pregunta para comentar. Público colombiano y latinoamericano."
+    },
+    {
+      "clave": "reflexiones",
+      "nombre": "Reflexiones",
+      "id": "1963369953727687",
+      "secretoToken": "FB_TOKEN_REFLEXIONES",
+      "voz": "es-CO-GonzaloNeural",
+      "velocidad": "-4%",
+      "estilos": [
+        "garabato"
+      ],
+      "rotacion": [
+        "reel",
+        "imagen",
+        "carrusel",
+        "reel"
+      ],
+      "tema": {
+        "fondo": [
+          "#2b1d3a",
+          "#6b3f69"
+        ],
+        "texto": "#fff8ef",
+        "acento": "#ffc56b",
+        "tarjeta": "rgba(255,255,255,0.08)"
+      },
+      "diseno": "simple",
+      "descripcion": "Página de reflexiones, frases y mensajes de ánimo: amor propio, soltar y sanar, amistad, familia, fe y esperanza, cartas para ti. Tono cálido, cercano y pausado, sin dar consejos médicos. Público colombiano y latinoamericano, sobre todo mujeres adultas."
+    },
+    {
+      "clave": "manualidades",
+      "nombre": "Crea tus manualidades",
+      "id": "123471284194119",
+      "secretoToken": "FB_TOKEN_MANUALIDADES",
+      "voz": "es-CO-SalomeNeural",
+      "velocidad": "+4%",
+      "estilos": [
+        "garabato",
+        "3d"
+      ],
+      "rotacion": [
+        "carrusel",
+        "reel",
+        "imagen",
+        "carrusel"
+      ],
+      "tema": {
+        "fondo": [
+          "#b33a3a",
+          "#e0794d"
+        ],
+        "texto": "#fffaf0",
+        "acento": "#fff07a",
+        "tarjeta": "rgba(0,0,0,0.15)"
+      },
+      "diseno": "scrapbook",
+      "descripcion": "Página de manualidades fáciles y baratas: reciclaje, decoración, navidad, regalos hechos a mano, ideas con niños. Siempre materiales sencillos y pasos claros numerados; si hay silicona caliente, cuchillas o calor, debe hacerlo un adulto. Público colombiano y latinoamericano."
+    },
+    {
+      "clave": "moda",
+      "nombre": "Tips & Moda para Ti",
+      "id": "104780714214990",
+      "secretoToken": "FB_TOKEN_MODA",
+      "voz": "es-CO-SalomeNeural",
+      "velocidad": "+8%",
+      "estilos": [
+        "garabato",
+        "3d"
+      ],
+      "rotacion": [
+        "carrusel",
+        "reel",
+        "imagen",
+        "reel"
+      ],
+      "tema": {
+        "fondo": [
+          "#f7d6e0",
+          "#f2b5c8"
+        ],
+        "texto": "#3a1f2b",
+        "acento": "#b0306a",
+        "tarjeta": "rgba(255,255,255,0.55)"
+      },
+      "diseno": "revista",
+      "descripcion": "Página de tips de moda, estilo y belleza práctica para mujeres: combinar ropa, colores que favorecen, outfits según la ocasión, trucos de cuidado de la ropa, organización del clóset, tendencias accesibles. Nada de marcas reales ni consejos médicos o de dietas. Tono de amiga experta, positivo y sin juzgar cuerpos. Público colombiano y latinoamericano, mujeres de 25 a 45 años."
+    }
+  ]
+}

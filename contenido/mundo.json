@@ -1,0 +1,2088 @@
+{
+  "2026-12-03 12:30": {
+    "formato": "reel",
+    "serie": "🌿 Planta extraña",
+    "tema": "Flor cadáver",
+    "idea": "La flor más grande y apestosa del mundo: florece cada varios años y huele a carne podrida.",
+    "hashtags": "#plantas #flora #botanica #mundoincreible",
+    "reel": {
+      "titulo": "🌿 Flor cadáver",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Primer plano de la flor abierta, morada",
+          "narracion": "Esta flor huele a carne podrida… y lo hace a propósito.",
+          "pantalla": "🤢 HUELE A CADÁVER"
+        },
+        {
+          "tiempo": "3–10 s",
+          "visual": "Plano completo con una persona al lado (escala)",
+          "narracion": "Se llama flor cadáver, crece en Sumatra y puede medir hasta 3 metros.",
+          "pantalla": "Hasta 3 metros 📏"
+        },
+        {
+          "tiempo": "10–18 s",
+          "visual": "Timelapse del capullo abriéndose",
+          "narracion": "Tarda años en florecer… y cuando por fin lo hace, solo dura uno o dos días.",
+          "pantalla": "Florece cada varios años ⏳"
+        },
+        {
+          "tiempo": "18–27 s",
+          "visual": "Moscas y escarabajos sobre la flor",
+          "narracion": "Ese olor atrae a moscas y escarabajos que la polinizan. Incluso se calienta para que el olor llegue más lejos.",
+          "pantalla": "Se calienta como un cuerpo 🔥"
+        },
+        {
+          "tiempo": "27–35 s",
+          "visual": "Gente haciendo fila en un jardín botánico",
+          "narracion": "Cuando florece en un jardín botánico, la gente hace fila para olerla. ¿Tú irías?",
+          "pantalla": "¿Irías a olerla? 👇"
+        }
+      ]
+    },
+    "descripcion": "La flor que huele a cadáver 🌺🤢 ¿Te atreverías a olerla? #plantas #flora #mundoincreible"
+  },
+  "2026-12-03 19:30": {
+    "formato": "carrusel",
+    "serie": "🦣 Animal extinto",
+    "tema": "Megalodón",
+    "idea": "El tiburón extinto que medía hasta 3 veces más que un tiburón blanco. Comparación de tamaño.",
+    "hashtags": "#animalesextintos #prehistoria #historia #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Portada",
+        "texto": "EL TIBURÓN MÁS GRANDE DE LA HISTORIA 🦈",
+        "imagen": "Megalodón persiguiendo una ballena (ilustración)"
+      },
+      {
+        "pieza": "Diapositiva 2",
+        "texto": "Medía entre 15 y 18 metros. Un tiburón blanco mide unos 6 m.",
+        "imagen": "Comparación de siluetas: megalodón, tiburón blanco, persona"
+      },
+      {
+        "pieza": "Diapositiva 3",
+        "texto": "Lo conocemos casi solo por sus dientes: algunos miden más de 15 cm. Su esqueleto era de cartílago y no se fosilizó.",
+        "imagen": "Diente fósil junto a una mano"
+      },
+      {
+        "pieza": "Diapositiva 4",
+        "texto": "Comía ballenas. Su mordida es una de las más fuertes que se han estimado en un animal.",
+        "imagen": "Ilustración de megalodón atacando una ballena"
+      },
+      {
+        "pieza": "Diapositiva 5",
+        "texto": "Desapareció hace unos 3,6 millones de años: los océanos se enfriaron y sus presas cambiaron.",
+        "imagen": "Océano frío con ballenas pequeñas"
+      },
+      {
+        "pieza": "Diapositiva 6",
+        "texto": "¿Sigue vivo en las profundidades? ❌ No. Si existiera, encontraríamos sus dientes nuevos y sus marcas en ballenas.",
+        "imagen": "Fondo oscuro con signo de interrogación"
+      },
+      {
+        "pieza": "Cierre",
+        "texto": "¿Te meterías al mar si siguiera vivo? 👇 · Guarda este post 📌 y síguenos para más",
+        "imagen": "Logo de la página sobre fondo de mar"
+      }
+    ],
+    "descripcion": "El tiburón más grande que ha existido 🦈 ¿Te meterías al mar si siguiera vivo? #megalodon #animalesextintos #mundoincreible"
+  },
+  "2026-12-04 12:30": {
+    "formato": "carrusel",
+    "serie": "⭐ Fecha especial",
+    "tema": "Día de la Conservación de la Vida Silvestre: 5 animales que se salvaron",
+    "idea": "Ballena jorobada, panda gigante, águila calva, bisonte americano, lince ibérico.",
+    "hashtags": "#efemerides #naturaleza #diamundial #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Portada",
+        "texto": "5 ANIMALES QUE ESTUVIERON A PUNTO DE DESAPARECER… Y SE SALVARON 💚",
+        "imagen": "Collage de los 5 animales"
+      },
+      {
+        "pieza": "Diapositiva 2",
+        "texto": "🐋 Ballena jorobada: la caza casi acaba con ella. Desde que se prohibió, su población se ha recuperado en gran parte del mundo.",
+        "imagen": "Ballena jorobada saltando"
+      },
+      {
+        "pieza": "Diapositiva 3",
+        "texto": "🐼 Panda gigante: en 2016 dejó de estar \"en peligro\" gracias a la protección de los bosques de bambú.",
+        "imagen": "Panda comiendo bambú"
+      },
+      {
+        "pieza": "Diapositiva 4",
+        "texto": "🦅 Águila calva: un pesticida (el DDT) la dejó casi extinta en EE. UU. Al prohibirlo, volvió a crecer.",
+        "imagen": "Águila calva en vuelo"
+      },
+      {
+        "pieza": "Diapositiva 5",
+        "texto": "🦬 Bisonte americano: pasó de decenas de millones a menos de mil. Hoy vuelven a existir miles.",
+        "imagen": "Manada de bisontes en la pradera"
+      },
+      {
+        "pieza": "Diapositiva 6",
+        "texto": "🐈 Lince ibérico: en 2002 quedaban menos de 100. Hoy son más de 2.000 en España y Portugal.",
+        "imagen": "Lince ibérico mirando a cámara"
+      },
+      {
+        "pieza": "Cierre",
+        "texto": "Proteger funciona 💚 ¿Qué animal te gustaría que salváramos ahora? 👇",
+        "imagen": "Fondo verde con logo"
+      }
+    ],
+    "descripcion": "Hoy es el Día de la Conservación de la Vida Silvestre 🐾 Sí se puede salvar especies. #conservacion #fauna #mundoincreible"
+  },
+  "2026-12-04 19:30": {
+    "formato": "reel",
+    "serie": "🎧 Video relajante",
+    "tema": "Manada de elefantes en la sabana",
+    "idea": "30–45 s con sonido ambiente, sin música fuerte.",
+    "hashtags": "#relajante #sonidosdelanaturaleza #asmr #mundoincreible",
+    "reel": {
+      "titulo": "🎧 Manada de elefantes (relajante)",
+      "duracion": "45 s",
+      "escenas": [
+        {
+          "tiempo": "0–8 s",
+          "visual": "Manada caminando al atardecer",
+          "narracion": "(sin narración)",
+          "pantalla": "Respira… 🌅"
+        },
+        {
+          "tiempo": "8–18 s",
+          "visual": "Una cría siguiendo a su madre",
+          "narracion": "(sin narración)",
+          "pantalla": "Las crías nunca se alejan de su familia 🐘"
+        },
+        {
+          "tiempo": "18–30 s",
+          "visual": "Elefantes bebiendo en un río",
+          "narracion": "(sin narración)",
+          "pantalla": "Se comunican con sonidos que no podemos oír, a kilómetros de distancia"
+        },
+        {
+          "tiempo": "30–40 s",
+          "visual": "Plano general de la sabana",
+          "narracion": "(sin narración)",
+          "pantalla": "La manada la guía la hembra más vieja: la matriarca 👑"
+        },
+        {
+          "tiempo": "40–45 s",
+          "visual": "Siluetas en el horizonte",
+          "narracion": "(sin narración)",
+          "pantalla": "Guarda este video para cuando necesites calma 🤍"
+        }
+      ]
+    },
+    "descripcion": "45 segundos de paz 🐘🌅 Guárdalo para cuando lo necesites. #relajante #elefantes #mundoincreible"
+  },
+  "2026-12-05 12:30": {
+    "formato": "carrusel",
+    "serie": "⭐ Fecha especial",
+    "tema": "Día Mundial del Suelo: lo que vive bajo tus pies",
+    "idea": "Hongos, lombrices, raíces y microorganismos: un mundo escondido.",
+    "hashtags": "#efemerides #naturaleza #diamundial #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Portada",
+        "texto": "LO QUE VIVE BAJO TUS PIES 🌱",
+        "imagen": "Corte de suelo mostrando raíces, lombrices y hongos"
+      },
+      {
+        "pieza": "Diapositiva 2",
+        "texto": "En una cucharada de suelo sano hay más seres vivos que personas en la Tierra.",
+        "imagen": "Cucharada de tierra en primer plano"
+      },
+      {
+        "pieza": "Diapositiva 3",
+        "texto": "🍄 Los hongos forman redes bajo tierra que conectan las raíces de los árboles y les ayudan a compartir nutrientes.",
+        "imagen": "Red de hongos (micelio) entre raíces"
+      },
+      {
+        "pieza": "Diapositiva 4",
+        "texto": "🪱 Las lombrices airean la tierra y la vuelven fértil. Son las \"jardineras\" del planeta.",
+        "imagen": "Lombriz en tierra húmeda"
+      },
+      {
+        "pieza": "Diapositiva 5",
+        "texto": "🍎 Casi toda la comida que comes depende del suelo.",
+        "imagen": "Cultivo de frutas y verduras"
+      },
+      {
+        "pieza": "Diapositiva 6",
+        "texto": "⏳ Formar unos pocos centímetros de suelo puede tardar cientos de años. Perderlo, solo unos días.",
+        "imagen": "Suelo erosionado vs. suelo sano"
+      },
+      {
+        "pieza": "Cierre",
+        "texto": "Cuida el suelo: es vida 🌍 · Guarda este post 📌 y síguenos para más",
+        "imagen": "Manos sosteniendo tierra con una planta"
+      }
+    ],
+    "descripcion": "Hoy es el Día Mundial del Suelo 🌱 Hay todo un mundo bajo tus pies. #diadelsuelo #naturaleza #mundoincreible"
+  },
+  "2026-12-05 19:30": {
+    "formato": "imagen",
+    "serie": "💬 Pregunta al público",
+    "tema": "¿Qué animal te gustaría ver en persona?",
+    "idea": "Imagen con 4 opciones numeradas; pide responder en comentarios.",
+    "hashtags": "#comunidad #naturaleza #opina #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Imagen",
+        "texto": "Título: ¿QUÉ ANIMAL TE GUSTARÍA VER EN PERSONA? · 1️⃣ Ballena jorobada · 2️⃣ Jaguar · 3️⃣ Oso polar · 4️⃣ Pingüino · Responde con el número 👇",
+        "imagen": "Cuadrícula de 4 fotos numeradas"
+      }
+    ],
+    "descripcion": "¿Cuál eliges? Responde con el número 👇 #comunidad #animales #mundoincreible"
+  },
+  "2026-12-06 12:30": {
+    "formato": "reel",
+    "serie": "🌌 Fenómeno natural",
+    "tema": "Bioluminiscencia",
+    "idea": "Playas que brillan de noche: por qué pasa (plancton) y dónde verlo.",
+    "hashtags": "#fenomenosnaturales #naturaleza #cielo #mundoincreible",
+    "reel": {
+      "titulo": "🌌 Bioluminiscencia",
+      "duracion": "40 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Olas azules brillando de noche",
+          "narracion": "Esto no tiene ningún efecto especial.",
+          "pantalla": "0% efectos ✨"
+        },
+        {
+          "tiempo": "3–12 s",
+          "visual": "Una mano moviendo el agua, que se ilumina",
+          "narracion": "Son millones de microorganismos llamados dinoflagelados que brillan cuando el agua se mueve.",
+          "pantalla": "Plancton que brilla 💙"
+        },
+        {
+          "tiempo": "12–22 s",
+          "visual": "Kayak dejando una estela azul",
+          "narracion": "Lo hacen para defenderse: la luz espanta a quien intenta comérselos y atrae a los depredadores de ese atacante.",
+          "pantalla": "Su alarma antirrobo 🚨"
+        },
+        {
+          "tiempo": "22–35 s",
+          "visual": "Montaje de 3 playas con su nombre",
+          "narracion": "Puedes verlo en Bahía Mosquito, en Puerto Rico; en las Maldivas, o en Holbox, México.",
+          "pantalla": "📍 Puerto Rico · Maldivas · México"
+        },
+        {
+          "tiempo": "35–40 s",
+          "visual": "Pies caminando sobre arena brillante",
+          "narracion": "¿Con quién irías a verlo? Etiquétalo.",
+          "pantalla": "Etiqueta a tu acompañante 👇"
+        }
+      ]
+    },
+    "descripcion": "Playas que brillan de noche 💙✨ #bioluminiscencia #naturaleza #mundoincreible"
+  },
+  "2026-12-06 19:30": {
+    "formato": "reel",
+    "serie": "🔬 Microscopio",
+    "tema": "El ojo de una mosca",
+    "idea": "Imagen ampliada de los miles de lentes del ojo compuesto.",
+    "hashtags": "#microscopio #ciencia #macro #mundoincreible",
+    "reel": {
+      "titulo": "🔬 El ojo de una mosca",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Zoom rápido desde una mosca hasta su ojo",
+          "narracion": "Esto es lo que ves si acercas el ojo de una mosca.",
+          "pantalla": "🔬 x500"
+        },
+        {
+          "tiempo": "3–12 s",
+          "visual": "Ojo compuesto al microscopio (hexágonos)",
+          "narracion": "Cada hexágono es un ojo diminuto. Una mosca común tiene miles en cada ojo.",
+          "pantalla": "Miles de ojos en uno 👁️"
+        },
+        {
+          "tiempo": "12–22 s",
+          "visual": "Mano en cámara lenta intentando atrapar una mosca",
+          "narracion": "Por eso es tan difícil atraparla: procesa las imágenes mucho más rápido que tú. Para ella, tu mano va en cámara lenta.",
+          "pantalla": "Te ve en cámara lenta 🐢"
+        },
+        {
+          "tiempo": "22–30 s",
+          "visual": "La mosca escapando",
+          "narracion": "Ahora ya sabes por qué siempre se escapa. ¿Sabías esto?",
+          "pantalla": "¿Lo sabías? 👇"
+        }
+      ]
+    },
+    "descripcion": "Por esto nunca puedes atrapar una mosca 🪰👁️ #microscopio #ciencia #mundoincreible"
+  },
+  "2026-12-07 12:30": {
+    "formato": "reel",
+    "serie": "🦎 Animal raro",
+    "tema": "Axolote",
+    "idea": "El animal que puede regenerar patas, corazón y partes del cerebro.",
+    "hashtags": "#animalesraros #fauna #naturaleza #mundoincreible",
+    "reel": {
+      "titulo": "🦎 Axolote",
+      "duracion": "40 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Axolote \"sonriendo\" a cámara",
+          "narracion": "Este animal puede regenerar partes de su cerebro.",
+          "pantalla": "🧠 Se regenera"
+        },
+        {
+          "tiempo": "3–12 s",
+          "visual": "Axolote nadando",
+          "narracion": "Es el axolote y solo vive en estado salvaje en los canales de Xochimilco, en Ciudad de México.",
+          "pantalla": "📍 México 🇲🇽"
+        },
+        {
+          "tiempo": "12–22 s",
+          "visual": "Primer plano de sus patas",
+          "narracion": "Si pierde una pata, le vuelve a crecer. También regenera la cola, la médula espinal y partes del corazón.",
+          "pantalla": "Patas, corazón, médula… 🔄"
+        },
+        {
+          "tiempo": "22–30 s",
+          "visual": "Primer plano de sus branquias rosadas",
+          "narracion": "Y nunca deja de ser una larva: pasa toda su vida con estas branquias en forma de plumas.",
+          "pantalla": "Eterno bebé 🍼"
+        },
+        {
+          "tiempo": "30–40 s",
+          "visual": "Canales de Xochimilco",
+          "narracion": "Lo malo es que en la naturaleza está en peligro crítico de extinción. Comparte para que más gente lo conozca.",
+          "pantalla": "🚨 En peligro · Comparte"
+        }
+      ]
+    },
+    "descripcion": "El animal que se regenera 🦎💗 #axolote #animalesraros #mundoincreible"
+  },
+  "2026-12-07 19:30": {
+    "formato": "reel",
+    "serie": "🐣 Animal bebé",
+    "tema": "Panda rojo bebé",
+    "idea": "Clip tierno + 1 dato: no es pariente del panda gigante.",
+    "hashtags": "#animalesbebes #tierno #fauna #mundoincreible",
+    "reel": {
+      "titulo": "🐣 Panda rojo bebé",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Cría de panda rojo bostezando",
+          "narracion": "Este fue el primer panda… y no es el que crees.",
+          "pantalla": "El panda ORIGINAL 🐼❌"
+        },
+        {
+          "tiempo": "3–12 s",
+          "visual": "Cría trepando un árbol",
+          "narracion": "Lo llamaron 'panda' décadas antes que al panda gigante, y no son parientes cercanos.",
+          "pantalla": "Ni siquiera son familia 🤯"
+        },
+        {
+          "tiempo": "12–22 s",
+          "visual": "Panda rojo comiendo bambú",
+          "narracion": "Pero los dos comen bambú y tienen un 'falso pulgar' para agarrarlo.",
+          "pantalla": "Falso pulgar 👍"
+        },
+        {
+          "tiempo": "22–30 s",
+          "visual": "Cría durmiendo en una rama",
+          "narracion": "Vive en las montañas del Himalaya y pasa casi todo el día en los árboles. ¿Del 1 al 10, qué tan tierno es?",
+          "pantalla": "Del 1 al 10 👇"
+        }
+      ]
+    },
+    "descripcion": "El panda original 🧡 ¿Del 1 al 10? #pandarojo #animalesbebes #mundoincreible"
+  },
+  "2026-12-08 12:30": {
+    "formato": "imagen",
+    "serie": "💡 ¿Sabías que…?",
+    "tema": "El pulpo tiene 3 corazones",
+    "idea": "Además tiene sangre azul y 9 \"cerebros\".",
+    "hashtags": "#sabiasque #datoscuriosos #animales #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Imagen",
+        "texto": "Título: ¿SABÍAS QUE EL PULPO TIENE 3 CORAZONES? 🐙 · 2 bombean sangre a las branquias y 1 al resto del cuerpo · Su sangre es azul por el cobre · Y casi 2/3 de sus neuronas están en sus brazos",
+        "imagen": "Pulpo en primer plano sobre fondo azul oscuro"
+      }
+    ],
+    "descripcion": "¿Sabías que el pulpo tiene 3 corazones y sangre azul? 🐙💙 #sabiasque #pulpo #mundoincreible"
+  },
+  "2026-12-08 19:30": {
+    "formato": "imagen",
+    "serie": "🏞️ Paisaje del día",
+    "tema": "Montañas arcoíris de Zhangye (China)",
+    "idea": "Foto + dato: los colores son capas de minerales de millones de años.",
+    "hashtags": "#paisajes #naturaleza #planetatierra #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Imagen",
+        "texto": "Texto pequeño: Montañas arcoíris de Zhangye, China 🇨🇳 · Los colores son capas de minerales y arenisca acumuladas durante millones de años",
+        "imagen": "Foto panorámica de las montañas al atardecer (sin filtros exagerados)"
+      }
+    ],
+    "descripcion": "Sí, estos colores son reales 🌈⛰️ #paisajes #china #mundoincreible"
+  },
+  "2026-12-09 12:30": {
+    "formato": "carrusel",
+    "serie": "🌍 Lugar increíble",
+    "tema": "Caño Cristales (Colombia)",
+    "idea": "El río de los 5 colores: por qué cambia de color y en qué meses verlo.",
+    "hashtags": "#lugaresincreibles #viajes #paisajes #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Portada",
+        "texto": "EL RÍO DE LOS 5 COLORES 🌈",
+        "imagen": "Caño Cristales con el rojo intenso"
+      },
+      {
+        "pieza": "Diapositiva 2",
+        "texto": "📍 Está en la Serranía de La Macarena, en el Meta, Colombia.",
+        "imagen": "Mapa de Colombia con el punto marcado"
+      },
+      {
+        "pieza": "Diapositiva 3",
+        "texto": "❤️ El rojo no es el agua: es una planta acuática llamada Macarenia clavigera.",
+        "imagen": "Primer plano de la planta roja bajo el agua"
+      },
+      {
+        "pieza": "Diapositiva 4",
+        "texto": "💛💚💙🖤 Amarillo de la arena, verde de las algas, azul del agua y negro de las rocas.",
+        "imagen": "Detalle con los distintos colores"
+      },
+      {
+        "pieza": "Diapositiva 5",
+        "texto": "📅 Los colores se ven mejor entre junio y noviembre, aproximadamente.",
+        "imagen": "Calendario sobre foto del río"
+      },
+      {
+        "pieza": "Diapositiva 6",
+        "texto": "⚠️ Para protegerlo: solo se visita con guía y está prohibido usar bloqueador o repelente al bañarse.",
+        "imagen": "Turistas con guía en el sendero"
+      },
+      {
+        "pieza": "Cierre",
+        "texto": "¿Ya lo conoces o está en tu lista? 👇 · Guarda este post 📌 y síguenos para más",
+        "imagen": "Vista aérea del río"
+      }
+    ],
+    "descripcion": "El río más hermoso del mundo está en Colombia 🇨🇴🌈 ¿Ya lo conoces? #cañocristales #colombia #mundoincreible"
+  },
+  "2026-12-09 19:30": {
+    "formato": "reel",
+    "serie": "🌊 Criatura del océano",
+    "tema": "Pez gota",
+    "idea": "Por qué se ve \"derretido\" fuera del agua y cómo luce en su hábitat real.",
+    "hashtags": "#oceano #vidamarina #marprofundo #mundoincreible",
+    "reel": {
+      "titulo": "🌊 Pez gota",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "La famosa foto del pez gota \"derretido\"",
+          "narracion": "Lo eligieron el animal más feo del mundo… pero no es justo.",
+          "pantalla": "😬 ¿El más feo?"
+        },
+        {
+          "tiempo": "3–12 s",
+          "visual": "Transición al océano profundo y oscuro",
+          "narracion": "Vive en las profundidades frente a Australia y Nueva Zelanda, a cientos de metros bajo el mar.",
+          "pantalla": "Hasta 1.200 m de profundidad 🌊"
+        },
+        {
+          "tiempo": "12–22 s",
+          "visual": "Pez gota en su hábitat (aspecto normal)",
+          "narracion": "Allá abajo se ve como un pez normal. Su carne gelatinosa lo ayuda a flotar sin gastar energía.",
+          "pantalla": "Así se ve en su casa 🐟"
+        },
+        {
+          "tiempo": "22–30 s",
+          "visual": "Comparación lado a lado",
+          "narracion": "La foto famosa es de un pez dañado por el cambio de presión al sacarlo del agua.",
+          "pantalla": "Antes vs. después 🔄"
+        },
+        {
+          "tiempo": "30–35 s",
+          "visual": "Pez gota \"sonriendo\"",
+          "narracion": "Así que no es feo… es incomprendido. ¿Le das otra oportunidad?",
+          "pantalla": "¿Feo o incomprendido? 👇"
+        }
+      ]
+    },
+    "descripcion": "El pez gota NO es feo, es incomprendido 🐟💔 #pezgota #oceano #mundoincreible"
+  },
+  "2026-12-10 12:30": {
+    "formato": "reel",
+    "serie": "🌿 Planta extraña",
+    "tema": "Plantas carnívoras",
+    "idea": "Venus atrapamoscas, nepenthes y drosera: cómo cazan.",
+    "hashtags": "#plantas #flora #botanica #mundoincreible",
+    "reel": {
+      "titulo": "🌿 Plantas carnívoras",
+      "duracion": "40 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Venus atrapamoscas cerrándose sobre una mosca (cámara lenta)",
+          "narracion": "Esta planta sabe contar… y lo usa para cazar.",
+          "pantalla": "🪤 Sabe contar"
+        },
+        {
+          "tiempo": "3–14 s",
+          "visual": "Primer plano de los pelitos dentro de la trampa",
+          "narracion": "La Venus atrapamoscas tiene pelitos sensores. Si un insecto toca dos en pocos segundos, la trampa se cierra en una fracción de segundo.",
+          "pantalla": "2 toques = trampa cerrada"
+        },
+        {
+          "tiempo": "14–22 s",
+          "visual": "Nepenthes (planta jarra) con un insecto resbalando",
+          "narracion": "La planta jarra tiene un borde resbaloso: el insecto cae a un líquido que lo digiere.",
+          "pantalla": "Un tobogán sin salida 🫙"
+        },
+        {
+          "tiempo": "22–32 s",
+          "visual": "Drosera con gotas brillantes atrapando un mosquito",
+          "narracion": "Y la drosera atrapa con gotas pegajosas que parecen rocío.",
+          "pantalla": "Rocío pegajoso 💧"
+        },
+        {
+          "tiempo": "32–40 s",
+          "visual": "Pantano con varias plantas carnívoras",
+          "narracion": "¿Por qué comen insectos? Porque viven en suelos pobres y así consiguen los nutrientes que les faltan. ¿Tendrías una en casa?",
+          "pantalla": "¿Tendrías una? 👇"
+        }
+      ]
+    },
+    "descripcion": "Plantas que comen animales 🌿🪰 ¿Tendrías una en casa? #plantascarnivoras #flora #mundoincreible"
+  },
+  "2026-12-10 19:30": {
+    "formato": "carrusel",
+    "serie": "🦣 Animal extinto",
+    "tema": "Dodo",
+    "idea": "Cómo era y por qué desapareció en menos de 100 años tras la llegada del ser humano.",
+    "hashtags": "#animalesextintos #prehistoria #historia #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Portada",
+        "texto": "EL DODO: DESAPARECIÓ EN MENOS DE 100 AÑOS 🦤",
+        "imagen": "Ilustración del dodo"
+      },
+      {
+        "pieza": "Diapositiva 2",
+        "texto": "📍 Vivía solo en la isla Mauricio, en el océano Índico. Medía alrededor de 1 metro y no podía volar.",
+        "imagen": "Dodo junto a la silueta de una persona"
+      },
+      {
+        "pieza": "Diapositiva 3",
+        "texto": "Nunca había visto humanos, así que no les tenía miedo.",
+        "imagen": "Ilustración de marineros y dodos"
+      },
+      {
+        "pieza": "Diapositiva 4",
+        "texto": "Los marineros llegaron en 1598. Además de cazarlo, trajeron ratas, cerdos y monos que se comían sus huevos.",
+        "imagen": "Barco antiguo llegando a la isla"
+      },
+      {
+        "pieza": "Diapositiva 5",
+        "texto": "El último avistamiento confirmado fue en el siglo XVII.",
+        "imagen": "Grabado antiguo del dodo"
+      },
+      {
+        "pieza": "Diapositiva 6",
+        "texto": "🐦 Su pariente vivo más cercano es la paloma de Nicobar.",
+        "imagen": "Paloma de Nicobar con plumas brillantes"
+      },
+      {
+        "pieza": "Cierre",
+        "texto": "¿Qué animal extinto te gustaría que volviera? 👇",
+        "imagen": "Fondo con logo"
+      }
+    ],
+    "descripcion": "El dodo: la historia de una extinción muy rápida 🦤 #dodo #animalesextintos #mundoincreible"
+  },
+  "2026-12-11 12:30": {
+    "formato": "carrusel",
+    "serie": "⭐ Fecha especial",
+    "tema": "Día Internacional de las Montañas: animales de altura",
+    "idea": "Cóndor andino, yak, leopardo de las nieves: viven a más de 4.000 m.",
+    "hashtags": "#efemerides #naturaleza #diamundial #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Portada",
+        "texto": "ANIMALES QUE VIVEN DONDE CASI NO HAY OXÍGENO ⛰️",
+        "imagen": "Leopardo de las nieves en una roca"
+      },
+      {
+        "pieza": "Diapositiva 2",
+        "texto": "🦅 Cóndor andino: sus alas abiertas pueden medir más de 3 metros. Planea horas casi sin aletear.",
+        "imagen": "Cóndor volando sobre los Andes"
+      },
+      {
+        "pieza": "Diapositiva 3",
+        "texto": "🐂 Yak: vive en el Himalaya a más de 4.000 m. Su pelo largo lo protege del frío y tiene pulmones grandes.",
+        "imagen": "Yak en la nieve"
+      },
+      {
+        "pieza": "Diapositiva 4",
+        "texto": "🐆 Leopardo de las nieves: usa su cola larga como bufanda para dormir.",
+        "imagen": "Leopardo enrollado con su cola"
+      },
+      {
+        "pieza": "Diapositiva 5",
+        "texto": "🦙 Vicuña: su sangre capta el oxígeno mejor que la nuestra, y su lana es de las más finas del mundo.",
+        "imagen": "Vicuñas en el altiplano"
+      },
+      {
+        "pieza": "Diapositiva 6",
+        "texto": "🐐 Íbice: escala paredes casi verticales para lamer la sal de las rocas.",
+        "imagen": "Íbices en una pared de roca"
+      },
+      {
+        "pieza": "Cierre",
+        "texto": "¿Cuál te sorprendió más? 👇 · Guarda este post 📌 y síguenos para más",
+        "imagen": "Paisaje de montaña"
+      }
+    ],
+    "descripcion": "Hoy es el Día Internacional de las Montañas ⛰️ Estos animales viven donde casi no hay oxígeno. #montañas #fauna #mundoincreible"
+  },
+  "2026-12-11 19:30": {
+    "formato": "reel",
+    "serie": "🎧 Video relajante",
+    "tema": "Cascadas de montaña",
+    "idea": "Video relajante con sonido de agua.",
+    "hashtags": "#relajante #sonidosdelanaturaleza #asmr #mundoincreible",
+    "reel": {
+      "titulo": "🎧 Cascadas de montaña (relajante · Día de las Montañas)",
+      "duracion": "45 s",
+      "escenas": [
+        {
+          "tiempo": "0–8 s",
+          "visual": "Cascada alta entre montañas verdes",
+          "narracion": "(sin narración)",
+          "pantalla": "Hoy es el Día de las Montañas ⛰️"
+        },
+        {
+          "tiempo": "8–18 s",
+          "visual": "Agua cayendo en cámara lenta",
+          "narracion": "(sin narración)",
+          "pantalla": "Las montañas dan agua dulce a gran parte de la humanidad 💧"
+        },
+        {
+          "tiempo": "18–30 s",
+          "visual": "Río bajando entre rocas con musgo",
+          "narracion": "(sin narración)",
+          "pantalla": "El Salto Ángel, en Venezuela, cae casi 1 km sin interrupción"
+        },
+        {
+          "tiempo": "30–40 s",
+          "visual": "Niebla sobre picos al amanecer",
+          "narracion": "(sin narración)",
+          "pantalla": "Cuidarlas es cuidar el agua que bebes 🌱"
+        },
+        {
+          "tiempo": "40–45 s",
+          "visual": "Plano general del valle",
+          "narracion": "(sin narración)",
+          "pantalla": "Guárdalo para cuando necesites calma 🤍"
+        }
+      ]
+    },
+    "descripcion": "Hoy es el Día Internacional de las Montañas ⛰️💧 Respira. #relajante #montañas #mundoincreible"
+  },
+  "2026-12-12 12:30": {
+    "formato": "carrusel",
+    "serie": "🏆 Top 5 / Récords",
+    "tema": "Top 5 animales más rápidos",
+    "idea": "Halcón peregrino, guepardo, pez vela, berrendo, gacela.",
+    "hashtags": "#top5 #records #animales #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Portada",
+        "texto": "LOS 5 ANIMALES MÁS RÁPIDOS DEL PLANETA ⚡",
+        "imagen": "Guepardo corriendo"
+      },
+      {
+        "pieza": "#5",
+        "texto": "🦌 Gacela: hasta unos 80 km/h y cambia de dirección en un instante.",
+        "imagen": "Gacela saltando"
+      },
+      {
+        "pieza": "#4",
+        "texto": "🦌 Berrendo: unos 88 km/h, y puede mantener la velocidad por kilómetros.",
+        "imagen": "Berrendo corriendo en la pradera"
+      },
+      {
+        "pieza": "#3",
+        "texto": "🐟 Pez vela: se estima que supera los 100 km/h en ráfagas cortas.",
+        "imagen": "Pez vela con la aleta abierta"
+      },
+      {
+        "pieza": "#2",
+        "texto": "🐆 Guepardo: unos 100–110 km/h. Pasa de 0 a 100 km/h en unos 3 segundos.",
+        "imagen": "Guepardo a toda velocidad"
+      },
+      {
+        "pieza": "#1",
+        "texto": "🦅 Halcón peregrino: más de 300 km/h en picada. ¡El animal más rápido del mundo!",
+        "imagen": "Halcón en picada"
+      },
+      {
+        "pieza": "Cierre",
+        "texto": "¿Cuál te sorprendió más? 👇 · Guarda este post 📌 y síguenos para más",
+        "imagen": "Collage de los 5"
+      }
+    ],
+    "descripcion": "Los 5 animales más rápidos del planeta 🏆⚡ ¿Cuál es tu favorito? #top5 #animales #mundoincreible"
+  },
+  "2026-12-12 19:30": {
+    "formato": "imagen",
+    "serie": "💬 Pregunta al público",
+    "tema": "¿Selva, desierto, océano o montaña?",
+    "idea": "¿Dónde vivirías si fueras un animal? Pide comentarios.",
+    "hashtags": "#comunidad #naturaleza #opina #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Imagen",
+        "texto": "Título: SI FUERAS UN ANIMAL, ¿DÓNDE VIVIRÍAS? · 🌿 Selva · 🏜️ Desierto · 🌊 Océano · ⛰️ Montaña · Cuéntanos qué animal serías 👇",
+        "imagen": "Imagen dividida en 4 cuadros con cada paisaje"
+      }
+    ],
+    "descripcion": "Si fueras un animal, ¿dónde vivirías? 👇 #comunidad #naturaleza #mundoincreible"
+  },
+  "2026-12-13 12:30": {
+    "formato": "reel",
+    "serie": "🌌 Fenómeno natural",
+    "tema": "Lluvia de estrellas Gemínidas",
+    "idea": "Pico 13–14 de diciembre: a qué hora y cómo verla sin telescopio.",
+    "hashtags": "#fenomenosnaturales #naturaleza #cielo #mundoincreible",
+    "reel": {
+      "titulo": "🌌 Lluvia de estrellas Gemínidas",
+      "duracion": "40 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Cielo nocturno con varias estrellas fugaces",
+          "narracion": "Esta noche puedes ver decenas de estrellas fugaces por hora.",
+          "pantalla": "☄️ ESTA NOCHE"
+        },
+        {
+          "tiempo": "3–12 s",
+          "visual": "Animación de la Tierra cruzando una nube de restos",
+          "narracion": "Son las Gemínidas, una de las lluvias de estrellas más intensas del año. Con cielo muy oscuro se ven más de 100 por hora.",
+          "pantalla": "Hasta 100+ por hora"
+        },
+        {
+          "tiempo": "12–22 s",
+          "visual": "Asteroide rocoso girando",
+          "narracion": "Y son raras: casi todas las lluvias vienen de cometas, pero estas vienen de un asteroide llamado Faetón.",
+          "pantalla": "Vienen de un asteroide 🪨"
+        },
+        {
+          "tiempo": "22–34 s",
+          "visual": "Persona acostada en el pasto mirando el cielo",
+          "narracion": "Cómo verla: busca un lugar lejos de las luces de la ciudad, espera 20 minutos a que tus ojos se acostumbren y mira el cielo completo. No necesitas telescopio.",
+          "pantalla": "🌃 Lejos de luces · ⏱ 20 min · 🔭 No hace falta"
+        },
+        {
+          "tiempo": "34–40 s",
+          "visual": "Estrella fugaz brillante",
+          "narracion": "La mejor hora es después de la medianoche. ¿Qué deseo vas a pedir?",
+          "pantalla": "¿Qué deseo pedirás? 👇"
+        }
+      ]
+    },
+    "descripcion": "Esta noche: lluvia de estrellas Gemínidas ☄️ ¿La vas a ver? #geminidas #lluviadeestrellas #mundoincreible"
+  },
+  "2026-12-13 19:30": {
+    "formato": "reel",
+    "serie": "🔬 Microscopio",
+    "tema": "Polen ampliado",
+    "idea": "Granos de polen al microscopio: parecen pequeños planetas.",
+    "hashtags": "#microscopio #ciencia #macro #mundoincreible",
+    "reel": {
+      "titulo": "🔬 Polen ampliado",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Flor → zoom hasta granos de polen de colores",
+          "narracion": "Esto que parece de otro planeta… está en tus flores.",
+          "pantalla": "🔬 Polen x1000"
+        },
+        {
+          "tiempo": "3–12 s",
+          "visual": "Granos con púas, con rayas y lisos",
+          "narracion": "Cada especie de planta tiene un polen con una forma diferente: con púas, con surcos, como pelotas de golf.",
+          "pantalla": "Cada planta, una forma"
+        },
+        {
+          "tiempo": "12–22 s",
+          "visual": "Abeja cubierta de polen",
+          "narracion": "Las púas le sirven para pegarse a las abejas y viajar de flor en flor.",
+          "pantalla": "Velcro natural 🐝"
+        },
+        {
+          "tiempo": "22–30 s",
+          "visual": "Persona estornudando entre flores",
+          "narracion": "Y es tan pequeño que lo respiras sin darte cuenta… por eso causa alergias. ¿Tú sufres de alergia al polen?",
+          "pantalla": "¿Te da alergia? 🤧👇"
+        }
+      ]
+    },
+    "descripcion": "Esto es lo que respiras en primavera 🌼🔬 #polen #microscopio #mundoincreible"
+  },
+  "2026-12-14 12:30": {
+    "formato": "reel",
+    "serie": "⭐ Fecha especial",
+    "tema": "Día del Mono: el aye-aye",
+    "idea": "El primate más extraño: usa un dedo largo para buscar larvas en la madera.",
+    "hashtags": "#efemerides #naturaleza #diamundial #mundoincreible",
+    "reel": {
+      "titulo": "🐒 Aye-aye (Día del Mono)",
+      "duracion": "40 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Aye-aye mirando a cámara de noche, ojos enormes",
+          "narracion": "Este también es un primate… aunque no lo parezca.",
+          "pantalla": "🐒 ¿Un primate?"
+        },
+        {
+          "tiempo": "3–12 s",
+          "visual": "Aye-aye en un árbol de Madagascar",
+          "narracion": "Es el aye-aye, vive solo en Madagascar y sale únicamente de noche.",
+          "pantalla": "📍 Solo en Madagascar"
+        },
+        {
+          "tiempo": "12–24 s",
+          "visual": "Primer plano de su dedo largo golpeando la madera",
+          "narracion": "Golpea los troncos con un dedo larguísimo y escucha con sus orejas gigantes dónde hay larvas escondidas.",
+          "pantalla": "Caza con el oído 👂"
+        },
+        {
+          "tiempo": "24–32 s",
+          "visual": "Muerde la corteza y saca una larva con el dedo",
+          "narracion": "Luego roe la madera con dientes que nunca dejan de crecer y saca la larva con ese mismo dedo.",
+          "pantalla": "Dientes que siempre crecen 🦷"
+        },
+        {
+          "tiempo": "32–40 s",
+          "visual": "Aye-aye alejándose entre ramas",
+          "narracion": "Por supersticiones lo consideraban de mala suerte y hoy está en peligro. ¿Te parece feo o fascinante?",
+          "pantalla": "¿Feo o fascinante? 👇"
+        }
+      ]
+    },
+    "descripcion": "Hoy es el Día del Mono 🐒 y te presento al primate más raro del mundo. #ayeaye #animalesraros #mundoincreible"
+  },
+  "2026-12-14 19:30": {
+    "formato": "reel",
+    "serie": "🐣 Animal bebé",
+    "tema": "Mono tití bebé",
+    "idea": "Clip tierno + dato: los papás cargan a las crías.",
+    "hashtags": "#animalesbebes #tierno #fauna #mundoincreible",
+    "reel": {
+      "titulo": "🐣 Tití cabeciblanco bebé",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Bebé tití con su cresta blanca",
+          "narracion": "Este peinado es natural… y solo existe en Colombia.",
+          "pantalla": "Peinado 100% natural 🤍"
+        },
+        {
+          "tiempo": "3–12 s",
+          "visual": "Tití adulto en una rama",
+          "narracion": "Es el tití cabeciblanco, un mono tan pequeño que cabe en una mano.",
+          "pantalla": "📍 Solo en Colombia 🇨🇴"
+        },
+        {
+          "tiempo": "12–22 s",
+          "visual": "Papá cargando a dos crías en la espalda",
+          "narracion": "Casi siempre nacen gemelos, y quien los carga todo el día es el papá. A la mamá se los pasa solo para que tomen leche.",
+          "pantalla": "Papá del año 🏆"
+        },
+        {
+          "tiempo": "22–30 s",
+          "visual": "Crías jugando",
+          "narracion": "Está en peligro crítico de extinción. Comparte para que más gente lo conozca.",
+          "pantalla": "🚨 En peligro · Comparte"
+        }
+      ]
+    },
+    "descripcion": "El papá del año 🐒🤍 Este monito solo vive en Colombia. #titi #animalesbebes #mundoincreible"
+  },
+  "2026-12-15 12:30": {
+    "formato": "imagen",
+    "serie": "💡 ¿Sabías que…?",
+    "tema": "Los flamencos son rosados por lo que comen",
+    "idea": "Nacen grises; el color viene de los camarones y algas de su dieta.",
+    "hashtags": "#sabiasque #datoscuriosos #animales #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Imagen",
+        "texto": "Título: ¿SABÍAS QUE LOS FLAMENCOS NACEN GRISES? 🦩 · Su color rosa viene de las algas y pequeños crustáceos que comen · Si cambian de dieta, pierden el color · Por eso en los zoológicos les dan alimentos especiales",
+        "imagen": "Flamenco adulto rosado junto a una cría gris"
+      }
+    ],
+    "descripcion": "¿Sabías que los flamencos nacen grises? 🦩 #sabiasque #flamencos #mundoincreible"
+  },
+  "2026-12-15 19:30": {
+    "formato": "imagen",
+    "serie": "🏞️ Paisaje del día",
+    "tema": "Lagos de Plitvice (Croacia)",
+    "idea": "Foto del agua turquesa y las cascadas.",
+    "hashtags": "#paisajes #naturaleza #planetatierra #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Imagen",
+        "texto": "Texto pequeño: Lagos de Plitvice, Croacia 🇭🇷 · 16 lagos conectados por cascadas · Su color cambia según los minerales y la luz del sol",
+        "imagen": "Foto de lagos turquesa con cascadas y pasarelas de madera"
+      }
+    ],
+    "descripcion": "Agua de este color existe 💙 Lagos de Plitvice, Croacia. #paisajes #croacia #mundoincreible"
+  },
+  "2026-12-16 12:30": {
+    "formato": "carrusel",
+    "serie": "🌍 Lugar increíble",
+    "tema": "Salar de Uyuni (Bolivia)",
+    "idea": "El espejo natural más grande del mundo en temporada de lluvias.",
+    "hashtags": "#lugaresincreibles #viajes #paisajes #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Portada",
+        "texto": "EL ESPEJO MÁS GRANDE DEL MUNDO ✨",
+        "imagen": "Salar inundado reflejando el cielo"
+      },
+      {
+        "pieza": "Diapositiva 2",
+        "texto": "📍 Salar de Uyuni, Bolivia. Es el desierto de sal más grande del planeta: unos 10.000 km².",
+        "imagen": "Vista aérea del salar"
+      },
+      {
+        "pieza": "Diapositiva 3",
+        "texto": "🪞 En temporada de lluvias (aprox. enero a abril), una capa fina de agua lo convierte en un espejo gigante.",
+        "imagen": "Persona caminando sobre el reflejo"
+      },
+      {
+        "pieza": "Diapositiva 4",
+        "texto": "⛰️ Está a más de 3.600 metros de altura.",
+        "imagen": "Montañas al fondo del salar"
+      },
+      {
+        "pieza": "Diapositiva 5",
+        "texto": "🔋 Bajo su sal hay una de las mayores reservas de litio del mundo, el material de las baterías.",
+        "imagen": "Pozas de salmuera de colores"
+      },
+      {
+        "pieza": "Diapositiva 6",
+        "texto": "🏨 Hay hoteles construidos con bloques de sal.",
+        "imagen": "Interior de un hotel de sal"
+      },
+      {
+        "pieza": "Cierre",
+        "texto": "¿Irías? Etiqueta con quién 👇 · Guarda este post 📌 y síguenos para más",
+        "imagen": "Atardecer en el salar"
+      }
+    ],
+    "descripcion": "El espejo más grande del mundo está en Bolivia 🇧🇴✨ ¿Irías? #uyuni #bolivia #mundoincreible"
+  },
+  "2026-12-16 19:30": {
+    "formato": "reel",
+    "serie": "🌊 Criatura del océano",
+    "tema": "Pulpo mimo",
+    "idea": "El pulpo que imita a peces león, serpientes marinas y lenguados.",
+    "hashtags": "#oceano #vidamarina #marprofundo #mundoincreible",
+    "reel": {
+      "titulo": "🌊 Pulpo mimo",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Pulpo en la arena que de repente parece un pez",
+          "narracion": "Este pulpo tiene más disfraces que tú.",
+          "pantalla": "🎭 Maestro del disfraz"
+        },
+        {
+          "tiempo": "3–12 s",
+          "visual": "Pulpo mimo nadando plano",
+          "narracion": "Es el pulpo mimo y fue descubierto en 1998 en Indonesia.",
+          "pantalla": "📍 Indonesia · 1998"
+        },
+        {
+          "tiempo": "12–25 s",
+          "visual": "Montaje: imita pez león, serpiente marina y lenguado",
+          "narracion": "Puede imitar a un pez león venenoso, a una serpiente marina o a un pez plano, cambiando la forma y el color de su cuerpo.",
+          "pantalla": "Pez león 🐠 · Serpiente 🐍 · Lenguado 🐟"
+        },
+        {
+          "tiempo": "25–35 s",
+          "visual": "Pulpo escondiéndose en un agujero",
+          "narracion": "Y parece elegir el disfraz según quién lo amenaza. ¿Cuál fue tu disfraz favorito?",
+          "pantalla": "¿Cuál te gustó más? 👇"
+        }
+      ]
+    },
+    "descripcion": "El maestro del disfraz 🐙🎭 #pulpomimo #oceano #mundoincreible"
+  },
+  "2026-12-17 12:30": {
+    "formato": "reel",
+    "serie": "🌿 Planta extraña",
+    "tema": "Árbol de sangre de dragón (Socotra)",
+    "idea": "Forma de sombrilla y savia roja; solo existe en una isla de Yemen.",
+    "hashtags": "#plantas #flora #botanica #mundoincreible",
+    "reel": {
+      "titulo": "🌿 Árbol de sangre de dragón",
+      "duracion": "40 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Bosque de árboles con forma de sombrilla",
+          "narracion": "Este árbol parece de otro planeta… y sangra.",
+          "pantalla": "🩸 Un árbol que sangra"
+        },
+        {
+          "tiempo": "3–12 s",
+          "visual": "Isla de Socotra, paisaje árido",
+          "narracion": "Es el árbol de sangre de dragón y solo crece en la isla de Socotra, en Yemen.",
+          "pantalla": "📍 Isla de Socotra"
+        },
+        {
+          "tiempo": "12–22 s",
+          "visual": "Corte en la corteza saliendo resina roja",
+          "narracion": "Su resina es roja como la sangre. Durante siglos se usó como tinte, medicina y barniz.",
+          "pantalla": "Resina roja 🔴"
+        },
+        {
+          "tiempo": "22–32 s",
+          "visual": "Vista desde abajo de la copa",
+          "narracion": "Su forma de sombrilla le da sombra a sus raíces y atrapa la humedad de la niebla para sobrevivir en un lugar muy seco.",
+          "pantalla": "Sombrilla natural ☂️"
+        },
+        {
+          "tiempo": "32–40 s",
+          "visual": "Árboles al atardecer",
+          "narracion": "Muchas plantas de esa isla no existen en ningún otro lugar del mundo. ¿Te gustaría visitarla?",
+          "pantalla": "¿Irías? 👇"
+        }
+      ]
+    },
+    "descripcion": "Un árbol que \"sangra\" 🌳🩸 Solo existe en una isla. #sangrededragon #socotra #mundoincreible"
+  },
+  "2026-12-17 19:30": {
+    "formato": "carrusel",
+    "serie": "🦣 Animal extinto",
+    "tema": "Tigre de Tasmania",
+    "idea": "El último murió en 1936; existe video real de él.",
+    "hashtags": "#animalesextintos #prehistoria #historia #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Portada",
+        "texto": "NO ERA UN TIGRE… Y LO PERDIMOS EN 1936",
+        "imagen": "Foto antigua en blanco y negro del tilacino"
+      },
+      {
+        "pieza": "Diapositiva 2",
+        "texto": "Se llamaba tilacino. Tenía rayas como un tigre, pero era un marsupial, como el canguro.",
+        "imagen": "Comparación tilacino vs. tigre"
+      },
+      {
+        "pieza": "Diapositiva 3",
+        "texto": "👶 Las hembras llevaban a sus crías en una bolsa.",
+        "imagen": "Ilustración de hembra con su bolsa"
+      },
+      {
+        "pieza": "Diapositiva 4",
+        "texto": "😮 Podía abrir la boca muchísimo, mucho más que un perro.",
+        "imagen": "Foto histórica del tilacino bostezando"
+      },
+      {
+        "pieza": "Diapositiva 5",
+        "texto": "Se pagaban recompensas por cazarlo porque lo culpaban de atacar ovejas.",
+        "imagen": "Recorte de periódico antiguo"
+      },
+      {
+        "pieza": "Diapositiva 6",
+        "texto": "El último conocido murió en un zoológico de Tasmania en 1936. Hoy hay científicos intentando \"revivirlo\" con genética.",
+        "imagen": "Laboratorio / ADN"
+      },
+      {
+        "pieza": "Cierre",
+        "texto": "¿Crees que deberían intentar revivirlo? 👇",
+        "imagen": "Fondo con logo"
+      }
+    ],
+    "descripcion": "El tigre de Tasmania no era un tigre 🐾 #tigredetasmania #animalesextintos #mundoincreible"
+  },
+  "2026-12-18 12:30": {
+    "formato": "imagen",
+    "serie": "🎯 Juego: ¿Real o IA? / Encuentra",
+    "tema": "Encuentra al animal camuflado",
+    "idea": "Foto difícil; revela la respuesta en las historias al día siguiente.",
+    "hashtags": "#realoia #reto #camuflaje #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Imagen",
+        "texto": "Título: ¿PUEDES ENCONTRAR AL ANIMAL? 🔍 · Comenta cuántos segundos tardaste",
+        "imagen": "Foto de un nictibio (pájaro que parece rama) o un gecko cola de hoja sobre corteza"
+      }
+    ],
+    "descripcion": "¿Lo encontraste? 🔍 Comenta cuántos segundos tardaste. La respuesta, mañana en historias 👀 #reto #camuflaje #mundoincreible"
+  },
+  "2026-12-18 19:30": {
+    "formato": "reel",
+    "serie": "🎧 Video relajante",
+    "tema": "Lluvia en la selva amazónica",
+    "idea": "Video relajante de 30–60 s con sonido ambiente.",
+    "hashtags": "#relajante #sonidosdelanaturaleza #asmr #mundoincreible",
+    "reel": {
+      "titulo": "🎧 Lluvia en la selva amazónica (relajante)",
+      "duracion": "45 s",
+      "escenas": [
+        {
+          "tiempo": "0–8 s",
+          "visual": "Gotas cayendo sobre hojas gigantes",
+          "narracion": "(sin narración)",
+          "pantalla": "Ponte audífonos 🎧"
+        },
+        {
+          "tiempo": "8–18 s",
+          "visual": "Copa de los árboles bajo la lluvia",
+          "narracion": "(sin narración)",
+          "pantalla": "La Amazonía produce parte de su propia lluvia 🌧️"
+        },
+        {
+          "tiempo": "18–30 s",
+          "visual": "Rana sobre una hoja mojada",
+          "narracion": "(sin narración)",
+          "pantalla": "Aquí vive aproximadamente 1 de cada 10 especies conocidas del planeta"
+        },
+        {
+          "tiempo": "30–40 s",
+          "visual": "Río amazónico con neblina",
+          "narracion": "(sin narración)",
+          "pantalla": "Se extiende por 9 países 🌎"
+        },
+        {
+          "tiempo": "40–45 s",
+          "visual": "Lluvia sobre el río",
+          "narracion": "(sin narración)",
+          "pantalla": "Guárdalo para dormir 🤍"
+        }
+      ]
+    },
+    "descripcion": "Lluvia en la Amazonía 🌧️🌿 Ponte audífonos. #relajante #amazonas #mundoincreible"
+  },
+  "2026-12-19 12:30": {
+    "formato": "carrusel",
+    "serie": "🏆 Top 5 / Récords",
+    "tema": "Top 5 animales más venenosos",
+    "idea": "Medusa caja, rana dardo dorada, taipán, pez piedra, cono geográfico.",
+    "hashtags": "#top5 #records #animales #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Portada",
+        "texto": "LOS 5 ANIMALES MÁS VENENOSOS DEL MUNDO ☠️",
+        "imagen": "Rana dorada sobre hoja"
+      },
+      {
+        "pieza": "#5",
+        "texto": "🐌 Caracol cono geográfico: dispara un \"arpón\" con veneno. No existe antídoto.",
+        "imagen": "Caracol cono en la arena"
+      },
+      {
+        "pieza": "#4",
+        "texto": "🐟 Pez piedra: el pez más venenoso. Se camufla como una roca y sus espinas son peligrosísimas si lo pisas.",
+        "imagen": "Pez piedra camuflado"
+      },
+      {
+        "pieza": "#3",
+        "texto": "🐍 Taipán del interior: la serpiente terrestre con el veneno más potente… pero es muy tímida.",
+        "imagen": "Taipán en el desierto australiano"
+      },
+      {
+        "pieza": "#2",
+        "texto": "🐸 Rana dorada dardo venenosa: vive en Colombia 🇨🇴. Su piel tiene veneno suficiente para matar a varias personas.",
+        "imagen": "Rana dorada en primer plano"
+      },
+      {
+        "pieza": "#1",
+        "texto": "🪼 Medusa caja (avispa de mar): su veneno puede matar a una persona en minutos.",
+        "imagen": "Medusa caja transparente"
+      },
+      {
+        "pieza": "Cierre",
+        "texto": "¿Cuál te da más miedo? 👇 · Guarda este post 📌 y síguenos para más",
+        "imagen": "Collage de los 5"
+      }
+    ],
+    "descripcion": "Los 5 animales más venenosos del mundo ☠️ ¿Sabías que uno vive en Colombia? #top5 #venenosos #mundoincreible"
+  },
+  "2026-12-19 19:30": {
+    "formato": "imagen",
+    "serie": "💬 Pregunta al público",
+    "tema": "¿Qué animal te da más miedo?",
+    "idea": "Imagen con 4 opciones; pide votar en comentarios.",
+    "hashtags": "#comunidad #naturaleza #opina #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Imagen",
+        "texto": "Título: ¿QUÉ ANIMAL TE DA MÁS MIEDO? · 1️⃣ Tiburón · 2️⃣ Araña · 3️⃣ Serpiente · 4️⃣ Cocodrilo · Vota con el número 👇",
+        "imagen": "Cuadrícula de 4 fotos numeradas"
+      }
+    ],
+    "descripcion": "Sé sincero 😅👇 #comunidad #animales #mundoincreible"
+  },
+  "2026-12-20 12:30": {
+    "formato": "reel",
+    "serie": "🌌 Fenómeno natural",
+    "tema": "Auroras boreales",
+    "idea": "Por qué ocurren y en qué países se ven mejor.",
+    "hashtags": "#fenomenosnaturales #naturaleza #cielo #mundoincreible",
+    "reel": {
+      "titulo": "🌌 Auroras boreales",
+      "duracion": "40 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Aurora verde moviéndose en el cielo",
+          "narracion": "Lo que ves es el Sol chocando con nuestra atmósfera.",
+          "pantalla": "☀️ + 🌍 = 💚"
+        },
+        {
+          "tiempo": "3–14 s",
+          "visual": "Animación: viento solar llegando a la Tierra",
+          "narracion": "El Sol lanza partículas que viajan por el espacio. El campo magnético de la Tierra las desvía hacia los polos.",
+          "pantalla": "Viento solar ➡️ polos"
+        },
+        {
+          "tiempo": "14–24 s",
+          "visual": "Aurora verde, roja y morada",
+          "narracion": "Al chocar con el oxígeno brillan verde o rojo, y con el nitrógeno, azul o morado.",
+          "pantalla": "Oxígeno 💚❤️ · Nitrógeno 💙💜"
+        },
+        {
+          "tiempo": "24–34 s",
+          "visual": "Montaje: Noruega, Islandia, Finlandia, Canadá",
+          "narracion": "Los mejores lugares para verlas son Noruega, Islandia, Finlandia, Canadá y Alaska, en las noches largas de invierno.",
+          "pantalla": "📍 Noruega · Islandia · Finlandia · Canadá"
+        },
+        {
+          "tiempo": "34–40 s",
+          "visual": "Persona frente a una aurora",
+          "narracion": "En el sur también existen: se llaman auroras australes. ¿Dónde te gustaría verlas?",
+          "pantalla": "¿Dónde las verías? 👇"
+        }
+      ]
+    },
+    "descripcion": "Así se forman las auroras 💚✨ ¿Cuál es tu destino soñado para verlas? #auroraboreal #naturaleza #mundoincreible"
+  },
+  "2026-12-20 19:30": {
+    "formato": "reel",
+    "serie": "🔬 Microscopio",
+    "tema": "Ala de mariposa al microscopio",
+    "idea": "Las \"escamas\" que crean los colores.",
+    "hashtags": "#microscopio #ciencia #macro #mundoincreible",
+    "reel": {
+      "titulo": "🔬 Ala de mariposa al microscopio",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Mariposa → zoom hasta sus escamas",
+          "narracion": "Esto es un ala de mariposa vista de muy cerca.",
+          "pantalla": "🔬 Ala x500"
+        },
+        {
+          "tiempo": "3–12 s",
+          "visual": "Escamas ordenadas como tejas",
+          "narracion": "Está cubierta de miles de escamas diminutas, ordenadas como las tejas de un techo.",
+          "pantalla": "Miles de escamas 🦋"
+        },
+        {
+          "tiempo": "12–22 s",
+          "visual": "Mariposa morfo azul brillando",
+          "narracion": "Y algunos colores no son pigmentos: el azul de la mariposa morfo es luz que rebota en estructuras microscópicas.",
+          "pantalla": "Un azul sin pigmento 💙"
+        },
+        {
+          "tiempo": "22–30 s",
+          "visual": "Dedo con \"polvo\" de colores",
+          "narracion": "Ese polvo que queda en tus dedos al tocarlas son sus escamas. Por eso es mejor no tocarlas. ¿Lo sabías?",
+          "pantalla": "¿Lo sabías? 👇"
+        }
+      ]
+    },
+    "descripcion": "Por qué no debes tocar las alas de una mariposa 🦋🔬 #mariposas #microscopio #mundoincreible"
+  },
+  "2026-12-21 12:30": {
+    "formato": "carrusel",
+    "serie": "⭐ Fecha especial",
+    "tema": "Solsticio de invierno: animales que hibernan",
+    "idea": "Oso, marmota, erizo, murciélago: cómo sobreviven meses sin comer.",
+    "hashtags": "#efemerides #naturaleza #diamundial #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Portada",
+        "texto": "ANIMALES QUE DUERMEN TODO EL INVIERNO ❄️😴",
+        "imagen": "Marmota dormida enrollada"
+      },
+      {
+        "pieza": "Diapositiva 2",
+        "texto": "🐻 Oso: pasa meses en su guarida sin comer, beber ni ir al baño.",
+        "imagen": "Oso en su cueva"
+      },
+      {
+        "pieza": "Diapositiva 3",
+        "texto": "🐿️ Marmota: su corazón baja de unos 80 latidos por minuto a solo unos 5.",
+        "imagen": "Marmota dormida"
+      },
+      {
+        "pieza": "Diapositiva 4",
+        "texto": "🦇 Murciélago: cuelga inmóvil en cuevas y baja su temperatura casi a la del ambiente.",
+        "imagen": "Murciélagos colgando en una cueva"
+      },
+      {
+        "pieza": "Diapositiva 5",
+        "texto": "🐿️ Ardilla ártica: su cuerpo puede bajar a menos de 0 °C sin congelarse.",
+        "imagen": "Ardilla ártica en la tundra"
+      },
+      {
+        "pieza": "Diapositiva 6",
+        "texto": "🐸 Rana de bosque: se congela casi por completo… y en primavera se descongela y vuelve a saltar.",
+        "imagen": "Rana cubierta de escarcha"
+      },
+      {
+        "pieza": "Cierre",
+        "texto": "¿Tú también hibernarías? 😴👇 · Guarda este post 📌 y síguenos para más",
+        "imagen": "Paisaje nevado"
+      }
+    ],
+    "descripcion": "Hoy empieza el invierno en el norte ❄️ Así sobreviven estos animales. #hibernacion #animales #mundoincreible"
+  },
+  "2026-12-21 19:30": {
+    "formato": "reel",
+    "serie": "🐣 Animal bebé",
+    "tema": "Foca bebé",
+    "idea": "Clip tierno en la nieve.",
+    "hashtags": "#animalesbebes #tierno #fauna #mundoincreible",
+    "reel": {
+      "titulo": "🐣 Foca bebé",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Cría de foca blanca sobre el hielo",
+          "narracion": "Este bebé engorda más de 2 kilos al día.",
+          "pantalla": "📈 +2 kg diarios"
+        },
+        {
+          "tiempo": "3–12 s",
+          "visual": "Cría junto a su mamá",
+          "narracion": "Es una cría de foca arpa. Nace sobre el hielo con un pelaje blanco que la ayuda a camuflarse.",
+          "pantalla": "Camuflaje blanco ❄️"
+        },
+        {
+          "tiempo": "12–22 s",
+          "visual": "Cría tomando leche",
+          "narracion": "Su mamá la alimenta con una leche muy grasa durante unos 12 días.",
+          "pantalla": "Solo 12 días de leche 🍼"
+        },
+        {
+          "tiempo": "22–30 s",
+          "visual": "Cría rodando en el hielo",
+          "narracion": "Después ya puede sobrevivir sola gracias a su capa de grasa. ¿Del 1 al 10, qué tan tierna es?",
+          "pantalla": "Del 1 al 10 👇"
+        }
+      ]
+    },
+    "descripcion": "La foca bebé que engorda 2 kilos al día 🦭🤍 #focas #animalesbebes #mundoincreible"
+  },
+  "2026-12-22 12:30": {
+    "formato": "imagen",
+    "serie": "💡 ¿Sabías que…?",
+    "tema": "Los renos cambian el color de sus ojos",
+    "idea": "Dorados en verano y azules en invierno para ver mejor en la oscuridad.",
+    "hashtags": "#sabiasque #datoscuriosos #animales #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Imagen",
+        "texto": "Título: ¿SABÍAS QUE LOS RENOS CAMBIAN EL COLOR DE SUS OJOS? 🦌 · Dorados en verano ☀️ · Azules en invierno ❄️ · Así captan más luz en los largos inviernos oscuros del Ártico",
+        "imagen": "Dos fotos del ojo de reno: dorado y azul"
+      }
+    ],
+    "descripcion": "¿Sabías que los ojos de los renos cambian de color? 🦌👀 #sabiasque #renos #mundoincreible"
+  },
+  "2026-12-22 19:30": {
+    "formato": "imagen",
+    "serie": "🏞️ Paisaje del día",
+    "tema": "Laponia nevada",
+    "idea": "Foto de paisaje invernal.",
+    "hashtags": "#paisajes #naturaleza #planetatierra #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Imagen",
+        "texto": "Texto pequeño: Laponia, Finlandia 🇫🇮 · En pleno invierno hay semanas en las que el sol no sale",
+        "imagen": "Bosque de árboles cubiertos de nieve bajo cielo rosado"
+      }
+    ],
+    "descripcion": "Laponia en invierno ❄️ Un lugar de cuento. #paisajes #laponia #mundoincreible"
+  },
+  "2026-12-23 12:30": {
+    "formato": "carrusel",
+    "serie": "🌍 Lugar increíble",
+    "tema": "Los bosques nevados más bonitos del mundo",
+    "idea": "Hokkaido, Laponia, Montañas Rocosas, Selva Negra.",
+    "hashtags": "#lugaresincreibles #viajes #paisajes #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Portada",
+        "texto": "5 BOSQUES NEVADOS QUE PARECEN DE CUENTO ❄️",
+        "imagen": "Bosque nevado al amanecer"
+      },
+      {
+        "pieza": "Diapositiva 2",
+        "texto": "🇯🇵 Monte Zao, Japón: los árboles cubiertos de hielo se llaman \"monstruos de nieve\".",
+        "imagen": "Árboles congelados con formas extrañas"
+      },
+      {
+        "pieza": "Diapositiva 3",
+        "texto": "🇫🇮 Laponia, Finlandia: bosques blancos bajo auroras boreales.",
+        "imagen": "Bosque con aurora"
+      },
+      {
+        "pieza": "Diapositiva 4",
+        "texto": "🇨🇦 Banff, Canadá: pinos nevados y lagos congelados en las Montañas Rocosas.",
+        "imagen": "Lago congelado con montañas"
+      },
+      {
+        "pieza": "Diapositiva 5",
+        "texto": "🇩🇪 Selva Negra, Alemania: el bosque que inspiró muchos cuentos de los hermanos Grimm.",
+        "imagen": "Bosque oscuro con nieve"
+      },
+      {
+        "pieza": "Diapositiva 6",
+        "texto": "🇯🇵 Hokkaido, Japón: una de las zonas con más nieve del mundo.",
+        "imagen": "Bosque de abedules nevados"
+      },
+      {
+        "pieza": "Cierre",
+        "texto": "¿Cuál visitarías? 👇 · Guarda este post 📌 y síguenos para más",
+        "imagen": "Collage de los 5"
+      }
+    ],
+    "descripcion": "5 bosques nevados que parecen de cuento ❄️🌲 ¿Cuál visitarías? #bosques #nieve #mundoincreible"
+  },
+  "2026-12-23 19:30": {
+    "formato": "reel",
+    "serie": "🌊 Criatura del océano",
+    "tema": "Narval: el unicornio del mar",
+    "idea": "Su \"cuerno\" es en realidad un diente.",
+    "hashtags": "#oceano #vidamarina #marprofundo #mundoincreible",
+    "reel": {
+      "titulo": "🌊 Narval: el unicornio del mar",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Grupo de narvales con sus colmillos asomando",
+          "narracion": "Los unicornios existen… pero viven en el mar.",
+          "pantalla": "🦄 Unicornios reales"
+        },
+        {
+          "tiempo": "3–12 s",
+          "visual": "Narval nadando bajo el hielo del Ártico",
+          "narracion": "Es el narval y vive en las aguas heladas del Ártico.",
+          "pantalla": "📍 Ártico ❄️"
+        },
+        {
+          "tiempo": "12–22 s",
+          "visual": "Primer plano del colmillo en espiral",
+          "narracion": "Ese cuerno es en realidad un diente que atraviesa su labio y puede medir hasta 3 metros.",
+          "pantalla": "Es un DIENTE 🦷"
+        },
+        {
+          "tiempo": "22–30 s",
+          "visual": "Grabado antiguo de un unicornio",
+          "narracion": "En la Edad Media se vendían como cuernos de unicornio y valían más que el oro.",
+          "pantalla": "Valía más que el oro 💰"
+        },
+        {
+          "tiempo": "30–35 s",
+          "visual": "Narvales saliendo a respirar",
+          "narracion": "¿Sabías que el unicornio de los cuentos podría venir de aquí?",
+          "pantalla": "¿Lo sabías? 👇"
+        }
+      ]
+    },
+    "descripcion": "El unicornio sí existe… y vive en el mar 🦄🌊 #narval #oceano #mundoincreible"
+  },
+  "2026-12-24 12:30": {
+    "formato": "carrusel",
+    "serie": "⭐ Fecha especial",
+    "tema": "Nochebuena: la flor de pascua",
+    "idea": "La planta navideña es originaria de México; las \"flores\" rojas son hojas.",
+    "hashtags": "#efemerides #naturaleza #diamundial #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Portada",
+        "texto": "LA FLOR DE NAVIDAD ESCONDE UN SECRETO 🌺",
+        "imagen": "Flor de pascua roja"
+      },
+      {
+        "pieza": "Diapositiva 2",
+        "texto": "🇲🇽 Es originaria de México. Los aztecas la llamaban cuetlaxóchitl.",
+        "imagen": "Flor de pascua silvestre en México"
+      },
+      {
+        "pieza": "Diapositiva 3",
+        "texto": "🔴 Lo rojo NO son pétalos: son hojas que cambian de color.",
+        "imagen": "Detalle de las hojas rojas"
+      },
+      {
+        "pieza": "Diapositiva 4",
+        "texto": "🟡 Las flores de verdad son esos puntitos amarillos del centro.",
+        "imagen": "Primer plano del centro amarillo"
+      },
+      {
+        "pieza": "Diapositiva 5",
+        "texto": "🌙 Para ponerse roja necesita noches largas, por eso florece en diciembre.",
+        "imagen": "Flor de pascua de noche"
+      },
+      {
+        "pieza": "Diapositiva 6",
+        "texto": "🌳 En la naturaleza puede ser un arbusto de varios metros de alto.",
+        "imagen": "Arbusto grande de flor de pascua"
+      },
+      {
+        "pieza": "Cierre",
+        "texto": "¡Feliz Nochebuena! 🎄 ¿Tienes una en casa? 👇",
+        "imagen": "Flor de pascua con luces navideñas"
+      }
+    ],
+    "descripcion": "La flor de Navidad es mexicana 🇲🇽🌺 ¡Feliz Nochebuena! #flordepascua #navidad #mundoincreible"
+  },
+  "2026-12-24 19:30": {
+    "formato": "carrusel",
+    "serie": "🦣 Animal extinto",
+    "tema": "Mamut lanudo",
+    "idea": "Convivió con humanos; los últimos vivieron hace unos 4.000 años.",
+    "hashtags": "#animalesextintos #prehistoria #historia #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Portada",
+        "texto": "LOS MAMUTS VIVIERON HASTA DESPUÉS DE LAS PIRÁMIDES 🦣",
+        "imagen": "Mamut en la tundra"
+      },
+      {
+        "pieza": "Diapositiva 2",
+        "texto": "Los últimos vivieron en la isla Wrangel, en el Ártico, hasta hace unos 4.000 años.",
+        "imagen": "Mapa del Ártico con la isla marcada"
+      },
+      {
+        "pieza": "Diapositiva 3",
+        "texto": "Para entonces, la Gran Pirámide de Egipto ya estaba construida.",
+        "imagen": "Pirámide junto a un mamut (ilustración)"
+      },
+      {
+        "pieza": "Diapositiva 4",
+        "texto": "📏 Medía unos 3 metros, parecido a un elefante africano.",
+        "imagen": "Comparación de siluetas"
+      },
+      {
+        "pieza": "Diapositiva 5",
+        "texto": "🧥 Su pelo podía medir casi 1 metro. Tenía orejas y cola pequeñas para no perder calor.",
+        "imagen": "Detalle del pelaje"
+      },
+      {
+        "pieza": "Diapositiva 6",
+        "texto": "🧊 En Siberia se han encontrado mamuts congelados casi completos.",
+        "imagen": "Cría de mamut congelada en un museo"
+      },
+      {
+        "pieza": "Cierre",
+        "texto": "¿Te gustaría ver uno vivo? 👇 · Guarda este post 📌 y síguenos para más",
+        "imagen": "Fondo con logo"
+      }
+    ],
+    "descripcion": "Los mamuts vivieron hasta después de las pirámides 🦣🤯 #mamut #animalesextintos #mundoincreible"
+  },
+  "2026-12-25 12:30": {
+    "formato": "reel",
+    "serie": "⭐ Fecha especial",
+    "tema": "Navidad: el reno real vs. el de los cuentos",
+    "idea": "Datos reales: machos y hembras tienen cuernos y recorren miles de km.",
+    "hashtags": "#efemerides #naturaleza #diamundial #mundoincreible",
+    "reel": {
+      "titulo": "🦌 Navidad: el reno real vs. el de los cuentos",
+      "duracion": "40 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Reno con cuernos en la nieve",
+          "narracion": "Los renos de Papá Noel probablemente son hembras.",
+          "pantalla": "🎄 ¿Hembras?"
+        },
+        {
+          "tiempo": "3–14 s",
+          "visual": "Machos y hembras con cuernos",
+          "narracion": "Los renos son los únicos venados en los que machos y hembras tienen cuernos. Los machos los pierden a inicios del invierno… y las hembras los conservan.",
+          "pantalla": "En diciembre, solo ellas tienen cuernos 👑"
+        },
+        {
+          "tiempo": "14–24 s",
+          "visual": "Manada migrando por la tundra",
+          "narracion": "Recorren miles de kilómetros al año: son de los mamíferos terrestres que más viajan.",
+          "pantalla": "Miles de km al año 🗺️"
+        },
+        {
+          "tiempo": "24–33 s",
+          "visual": "Primer plano de la nariz de un reno",
+          "narracion": "Y la nariz roja tiene algo de verdad: está llena de vasos sanguíneos que calientan el aire helado.",
+          "pantalla": "Nariz roja = real ❤️"
+        },
+        {
+          "tiempo": "33–40 s",
+          "visual": "Renos bajo la nieve cayendo",
+          "narracion": "¡Feliz Navidad de parte de Mundo Increíble! ¿Sabías esto?",
+          "pantalla": "🎄 ¡Feliz Navidad!"
+        }
+      ]
+    },
+    "descripcion": "¿Los renos de Papá Noel son hembras? 🦌🎄 ¡Feliz Navidad! #renos #navidad #mundoincreible"
+  },
+  "2026-12-25 19:30": {
+    "formato": "reel",
+    "serie": "🎧 Video relajante",
+    "tema": "Nieve cayendo en el bosque",
+    "idea": "Video relajante navideño.",
+    "hashtags": "#relajante #sonidosdelanaturaleza #asmr #mundoincreible",
+    "reel": {
+      "titulo": "🎧 Nieve cayendo en el bosque (relajante navideño)",
+      "duracion": "45 s",
+      "escenas": [
+        {
+          "tiempo": "0–8 s",
+          "visual": "Copos cayendo entre pinos",
+          "narracion": "(sin narración)",
+          "pantalla": "Feliz Navidad 🎄"
+        },
+        {
+          "tiempo": "8–18 s",
+          "visual": "Bosque cubierto de nieve en silencio",
+          "narracion": "(sin narración)",
+          "pantalla": "La nieve absorbe el sonido: por eso el bosque nevado es tan silencioso 🤫"
+        },
+        {
+          "tiempo": "18–30 s",
+          "visual": "Primer plano de copos sobre una rama",
+          "narracion": "(sin narración)",
+          "pantalla": "El hielo es transparente, pero la nieve se ve blanca porque refleja toda la luz"
+        },
+        {
+          "tiempo": "30–40 s",
+          "visual": "Cabaña con luz cálida a lo lejos",
+          "narracion": "(sin narración)",
+          "pantalla": "Comparte este momento con alguien especial 🤍"
+        },
+        {
+          "tiempo": "40–45 s",
+          "visual": "Plano general del bosque",
+          "narracion": "(sin narración)",
+          "pantalla": "Guárdalo para cuando necesites calma ❄️"
+        }
+      ]
+    },
+    "descripcion": "Silencio de Navidad ❄️🌲 #relajante #nieve #mundoincreible"
+  },
+  "2026-12-26 12:30": {
+    "formato": "carrusel",
+    "serie": "🏆 Top 5 / Récords",
+    "tema": "Top 5 animales del frío extremo",
+    "idea": "Oso polar, pingüino emperador, zorro ártico, buey almizclero, foca de Weddell.",
+    "hashtags": "#top5 #records #animales #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Portada",
+        "texto": "5 ANIMALES QUE AGUANTAN EL FRÍO EXTREMO ❄️",
+        "imagen": "Zorro ártico en la nieve"
+      },
+      {
+        "pieza": "#5",
+        "texto": "🦭 Foca de Weddell: el mamífero que vive más al sur. Usa sus dientes para mantener abiertos agujeros en el hielo.",
+        "imagen": "Foca asomando por un agujero en el hielo"
+      },
+      {
+        "pieza": "#4",
+        "texto": "🐂 Buey almizclero: su lana interna es mucho más abrigadora que la de oveja.",
+        "imagen": "Buey almizclero en tormenta de nieve"
+      },
+      {
+        "pieza": "#3",
+        "texto": "🦊 Zorro ártico: su pelaje es tan bueno que aguanta temperaturas extremas sin temblar.",
+        "imagen": "Zorro ártico enrollado"
+      },
+      {
+        "pieza": "#2",
+        "texto": "🐧 Pingüino emperador: soporta inviernos de −40 °C con vientos fortísimos.",
+        "imagen": "Colonia de pingüinos en tormenta"
+      },
+      {
+        "pieza": "#1",
+        "texto": "🐻‍❄️ Oso polar: su piel es negra y su pelo es transparente, aunque lo veamos blanco.",
+        "imagen": "Oso polar sobre el hielo"
+      },
+      {
+        "pieza": "Cierre",
+        "texto": "¿Cuál te sorprendió más? 👇 · Guarda este post 📌 y síguenos para más",
+        "imagen": "Collage de los 5"
+      }
+    ],
+    "descripcion": "5 animales que viven donde tú no aguantarías ni un minuto ❄️ #top5 #frio #mundoincreible"
+  },
+  "2026-12-26 19:30": {
+    "formato": "imagen",
+    "serie": "💬 Pregunta al público",
+    "tema": "Comparte la naturaleza de tu ciudad",
+    "idea": "Pide fotos en comentarios para repostear las mejores.",
+    "hashtags": "#comunidad #naturaleza #opina #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Imagen",
+        "texto": "Título: COMPARTE LA NATURALEZA DE TU CIUDAD 📸 · Sube tu foto en los comentarios · Las mejores aparecerán en nuestra página",
+        "imagen": "Collage de paisajes de varias ciudades o una cámara sobre un paisaje"
+      }
+    ],
+    "descripcion": "📸 Comparte en comentarios una foto de la naturaleza de tu ciudad. ¡Las mejores las publicaremos! #comunidad #naturaleza #mundoincreible"
+  },
+  "2026-12-27 12:30": {
+    "formato": "reel",
+    "serie": "🌌 Fenómeno natural",
+    "tema": "Rayos volcánicos",
+    "idea": "Tormentas eléctricas dentro de las nubes de ceniza de un volcán.",
+    "hashtags": "#fenomenosnaturales #naturaleza #cielo #mundoincreible",
+    "reel": {
+      "titulo": "🌌 Rayos volcánicos",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Volcán en erupción con rayos dentro de la nube",
+          "narracion": "Un volcán puede crear su propia tormenta eléctrica.",
+          "pantalla": "⚡🌋 Tormenta volcánica"
+        },
+        {
+          "tiempo": "3–14 s",
+          "visual": "Nube de ceniza en cámara lenta",
+          "narracion": "Las partículas de ceniza chocan entre ellas a gran velocidad y se cargan de electricidad, como cuando frotas un globo.",
+          "pantalla": "Ceniza + choques = electricidad"
+        },
+        {
+          "tiempo": "14–25 s",
+          "visual": "Rayos en la erupción del Calbuco (Chile)",
+          "narracion": "Se ha visto en volcanes como el Calbuco en Chile o el Eyjafjallajökull en Islandia.",
+          "pantalla": "📍 Chile · Islandia"
+        },
+        {
+          "tiempo": "25–35 s",
+          "visual": "Imagen satelital de la erupción de Tonga",
+          "narracion": "Y en 2022, el volcán Hunga Tonga produjo más de 2.500 rayos por minuto en su punto máximo. ¿Lo habías visto?",
+          "pantalla": "Más de 2.500 rayos/min 🤯👇"
+        }
+      ]
+    },
+    "descripcion": "Cuando un volcán crea su propia tormenta ⚡🌋 #volcanes #fenomenosnaturales #mundoincreible"
+  },
+  "2026-12-27 19:30": {
+    "formato": "reel",
+    "serie": "🔬 Microscopio",
+    "tema": "Copos de nieve al microscopio",
+    "idea": "Ningún copo es igual: formas hexagonales perfectas.",
+    "hashtags": "#microscopio #ciencia #macro #mundoincreible",
+    "reel": {
+      "titulo": "🔬 Copos de nieve al microscopio",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Copo cayendo → zoom",
+          "narracion": "Así se ve un copo de nieve de muy cerca.",
+          "pantalla": "🔬 ❄️"
+        },
+        {
+          "tiempo": "3–12 s",
+          "visual": "Montaje de copos de seis brazos",
+          "narracion": "Casi siempre tienen seis brazos, porque así se ordenan las moléculas del agua al congelarse.",
+          "pantalla": "Siempre 6 brazos ✳️"
+        },
+        {
+          "tiempo": "12–22 s",
+          "visual": "Copos de formas distintas: estrellas, placas, agujas",
+          "narracion": "Su forma cambia según la temperatura y la humedad del aire mientras caen.",
+          "pantalla": "Estrellas · placas · agujas"
+        },
+        {
+          "tiempo": "22–30 s",
+          "visual": "Foto antigua en blanco y negro de copos",
+          "narracion": "En 1885 un granjero llamado Wilson Bentley fue el primero en fotografiarlos. ¿Cuál es tu favorito?",
+          "pantalla": "¿Cuál te gusta más? 👇"
+        }
+      ]
+    },
+    "descripcion": "Ningún copo de nieve es igual ❄️🔬 #copodenieve #microscopio #mundoincreible"
+  },
+  "2026-12-28 12:30": {
+    "formato": "reel",
+    "serie": "🦎 Animal raro",
+    "tema": "Tardígrado",
+    "idea": "El animal casi indestructible: sobrevive al vacío del espacio, al hielo y a la radiación.",
+    "hashtags": "#animalesraros #fauna #naturaleza #mundoincreible",
+    "reel": {
+      "titulo": "🦎 Tardígrado",
+      "duracion": "40 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Tardígrado al microscopio caminando",
+          "narracion": "Este animal sobrevivió en el espacio sin traje.",
+          "pantalla": "🚀 Sobrevivió al espacio"
+        },
+        {
+          "tiempo": "3–12 s",
+          "visual": "Tardígrado entre musgo",
+          "narracion": "Es el tardígrado u oso de agua. Mide menos de un milímetro y vive casi en cualquier lugar, hasta en el musgo de tu jardín.",
+          "pantalla": "Menos de 1 mm · Está en todas partes"
+        },
+        {
+          "tiempo": "12–24 s",
+          "visual": "Animación: se seca y se encoge como una bolita",
+          "narracion": "Cuando las condiciones son extremas, pierde casi toda su agua, se convierte en una bolita y apaga su cuerpo.",
+          "pantalla": "Modo pausa ⏸️"
+        },
+        {
+          "tiempo": "24–34 s",
+          "visual": "Montaje: hielo, satélite, radiación",
+          "narracion": "Así ha resistido temperaturas cercanas al cero absoluto, radiación altísima y el vacío del espacio.",
+          "pantalla": "❄️ Frío extremo · ☢️ Radiación · 🌌 Espacio"
+        },
+        {
+          "tiempo": "34–40 s",
+          "visual": "Tardígrado \"revive\" al recibir agua",
+          "narracion": "Y cuando vuelve a tener agua… revive. ¿El animal más resistente del planeta?",
+          "pantalla": "¿El más resistente? 👇"
+        }
+      ]
+    },
+    "descripcion": "El animal que sobrevivió al espacio 🐻🚀 #tardigrado #animalesraros #mundoincreible"
+  },
+  "2026-12-28 19:30": {
+    "formato": "reel",
+    "serie": "🐣 Animal bebé",
+    "tema": "Pingüino emperador bebé",
+    "idea": "Clip tierno + dato: el papá incuba el huevo sobre sus patas.",
+    "hashtags": "#animalesbebes #tierno #fauna #mundoincreible",
+    "reel": {
+      "titulo": "🐣 Pingüino emperador bebé",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Pollito gris esponjoso sobre las patas del papá",
+          "narracion": "Este papá no comió durante meses por su hijo.",
+          "pantalla": "🐧 Papá héroe"
+        },
+        {
+          "tiempo": "3–14 s",
+          "visual": "Macho con el huevo sobre las patas en una tormenta",
+          "narracion": "El papá pingüino emperador cuida el huevo sobre sus patas unos dos meses, en pleno invierno de la Antártida y sin comer.",
+          "pantalla": "2 meses sin comer ❄️"
+        },
+        {
+          "tiempo": "14–22 s",
+          "visual": "Grupo de pingüinos apretados",
+          "narracion": "Para no congelarse, se juntan en grupos y se turnan para estar en el centro, donde hace menos frío.",
+          "pantalla": "Abrazo grupal 🫂"
+        },
+        {
+          "tiempo": "22–30 s",
+          "visual": "Mamá regresando y alimentando al pollito",
+          "narracion": "Cuando la mamá vuelve del mar, alimenta al pollito. ¿Del 1 al 10, qué tan tierno?",
+          "pantalla": "Del 1 al 10 👇"
+        }
+      ]
+    },
+    "descripcion": "El papá que no come durante meses por su hijo 🐧🤍 #pinguinos #animalesbebes #mundoincreible"
+  },
+  "2026-12-29 12:30": {
+    "formato": "imagen",
+    "serie": "💡 ¿Sabías que…?",
+    "tema": "Hay árboles con más de 4.800 años",
+    "idea": "Pino \"Matusalén\" (EE. UU.): ya existía cuando se construían las pirámides.",
+    "hashtags": "#sabiasque #datoscuriosos #animales #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Imagen",
+        "texto": "Título: ¿SABÍAS QUE HAY ÁRBOLES CON MÁS DE 4.800 AÑOS? 🌳 · El pino \"Matusalén\" vive en California, EE. UU. · Ya existía cuando se construían las pirámides de Egipto · Su ubicación exacta es secreta para protegerlo",
+        "imagen": "Pino longevo retorcido en la montaña (pino de Great Basin)"
+      }
+    ],
+    "descripcion": "Este árbol ya existía cuando se construían las pirámides 🌳🤯 #sabiasque #arboles #mundoincreible"
+  },
+  "2026-12-29 19:30": {
+    "formato": "imagen",
+    "serie": "🏞️ Paisaje del día",
+    "tema": "Fiordos de Noruega",
+    "idea": "Foto de paisaje.",
+    "hashtags": "#paisajes #naturaleza #planetatierra #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Imagen",
+        "texto": "Texto pequeño: Fiordos de Noruega 🇳🇴 · Valles tallados por glaciares que luego inundó el mar",
+        "imagen": "Fiordo con montañas verticales y agua quieta (p. ej., Geiranger)"
+      }
+    ],
+    "descripcion": "Fiordos de Noruega 🇳🇴 Esculpidos por glaciares. #paisajes #noruega #mundoincreible"
+  },
+  "2026-12-30 12:30": {
+    "formato": "carrusel",
+    "serie": "⭐ Fecha especial",
+    "tema": "Las 10 publicaciones favoritas del año",
+    "idea": "Recopilación con las de más alcance en 2026.",
+    "hashtags": "#efemerides #naturaleza #diamundial #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Portada",
+        "texto": "SUS 10 PUBLICACIONES FAVORITAS DE 2026 💚",
+        "imagen": "Collage de las 10 publicaciones"
+      },
+      {
+        "pieza": "#10 a #6",
+        "texto": "Una diapositiva por publicación: [imagen de la publicación] + \"#10 [nombre del tema]\"",
+        "imagen": "La imagen original de cada publicación"
+      },
+      {
+        "pieza": "#5 a #2",
+        "texto": "Igual: [imagen] + \"#5 [tema]\" … \"#2 [tema]\"",
+        "imagen": "La imagen original de cada publicación"
+      },
+      {
+        "pieza": "#1",
+        "texto": "🏆 LA FAVORITA DEL AÑO: [tema] · [número de reacciones o vistas]",
+        "imagen": "La publicación más vista con un marco dorado"
+      },
+      {
+        "pieza": "Cierre",
+        "texto": "Gracias por acompañarnos este año 💚 ¿Cuál fue tu favorita? 👇",
+        "imagen": "Logo de la página"
+      }
+    ],
+    "descripcion": "Sus 10 publicaciones favoritas de 2026 🌍💚 ¿Cuál fue la tuya? #findeaño #naturaleza #mundoincreible"
+  },
+  "2026-12-30 19:30": {
+    "formato": "reel",
+    "serie": "🌊 Criatura del océano",
+    "tema": "Medusa inmortal",
+    "idea": "La medusa que puede volver a su etapa juvenil una y otra vez.",
+    "hashtags": "#oceano #vidamarina #marprofundo #mundoincreible",
+    "reel": {
+      "titulo": "🌊 Medusa inmortal",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Medusa diminuta y transparente",
+          "narracion": "Esta medusa puede volver a ser joven… una y otra vez.",
+          "pantalla": "♾️ ¿Inmortal?"
+        },
+        {
+          "tiempo": "3–12 s",
+          "visual": "Medusa junto a una regla (unos milímetros)",
+          "narracion": "Se llama Turritopsis dohrnii y mide apenas unos milímetros.",
+          "pantalla": "Del tamaño de una uña 💅"
+        },
+        {
+          "tiempo": "12–24 s",
+          "visual": "Animación: medusa → pólipo → nuevas medusas",
+          "narracion": "Cuando está herida o envejece, en lugar de morir regresa a su etapa de pólipo, como si volviera a ser bebé, y empieza su vida de nuevo.",
+          "pantalla": "Botón de reinicio 🔄"
+        },
+        {
+          "tiempo": "24–35 s",
+          "visual": "Medusa siendo atrapada por un pez",
+          "narracion": "Pero no es indestructible: se la pueden comer o puede enfermar. ¿Te gustaría poder hacer lo mismo?",
+          "pantalla": "¿Te gustaría? 👇"
+        }
+      ]
+    },
+    "descripcion": "La medusa que puede volver a ser joven 🪼♾️ #medusa #oceano #mundoincreible"
+  },
+  "2026-12-31 12:30": {
+    "formato": "imagen",
+    "serie": "⭐ Fecha especial",
+    "tema": "Fin de año: ¿qué quieres ver en 2027?",
+    "idea": "Pregunta a la audiencia para generar comentarios e ideas.",
+    "hashtags": "#efemerides #naturaleza #diamundial #mundoincreible",
+    "diapositivas": [
+      {
+        "pieza": "Imagen",
+        "texto": "Título: ¿QUÉ QUIERES VER EN 2027? 🎆 · 🦎 Más animales raros · 🌊 Más océano · 🌍 Más lugares increíbles · 🌌 Más fenómenos naturales · Comenta tu opción 👇",
+        "imagen": "Fondo de paisaje nocturno con fuegos artificiales"
+      }
+    ],
+    "descripcion": "¿Qué quieres ver en 2027? Tus respuestas deciden el contenido 👇🎆 #findeaño #comunidad #mundoincreible"
+  },
+  "2026-12-31 19:30": {
+    "formato": "reel",
+    "serie": "⭐ Fecha especial",
+    "tema": "Lo más increíble de 2026",
+    "idea": "Reel resumen con los mejores clips del año + mensaje de feliz año.",
+    "hashtags": "#efemerides #naturaleza #diamundial #mundoincreible",
+    "reel": {
+      "titulo": "🎆 Lo más increíble de 2026",
+      "duracion": "40 s",
+      "escenas": [
+        {
+          "tiempo": "0–3 s",
+          "visual": "Cortes rápidos de los mejores clips",
+          "narracion": "Este año descubrimos juntos un mundo increíble.",
+          "pantalla": "🌍 2026"
+        },
+        {
+          "tiempo": "3–15 s",
+          "visual": "Clips: axolote, bioluminiscencia, aurora",
+          "narracion": "Conocimos animales que se regeneran, playas que brillan y cielos que bailan.",
+          "pantalla": "[tus clips más vistos]"
+        },
+        {
+          "tiempo": "15–27 s",
+          "visual": "Clips: tardígrado, narval, pez gota",
+          "narracion": "Animales que sobreviven al espacio, unicornios reales… y un pez incomprendido.",
+          "pantalla": "[más clips]"
+        },
+        {
+          "tiempo": "27–35 s",
+          "visual": "Pantalla con el número de seguidores o comentarios del año",
+          "narracion": "Y todo esto fue gracias a ti.",
+          "pantalla": "🤍 Gracias"
+        },
+        {
+          "tiempo": "35–40 s",
+          "visual": "Fuegos artificiales sobre un paisaje natural",
+          "narracion": "¡Feliz 2027! ¿Qué quieres descubrir el próximo año?",
+          "pantalla": "🎆 ¡Feliz 2027! 👇"
+        }
+      ]
+    },
+    "descripcion": "Gracias por un año increíble 🌍🎆 ¡Feliz 2027! #findeaño #naturaleza #mundoincreible"
+  }
+}
