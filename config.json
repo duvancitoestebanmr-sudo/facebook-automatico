@@ -1,9 +1,11 @@
 {
   "horas": [
+    "07:30",
     "12:30",
     "19:30"
   ],
   "zonaUTC": -5,
+  "soloReels": true,
   "paginas": [
     {
       "clave": "mundo",

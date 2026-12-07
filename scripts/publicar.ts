@@ -11,8 +11,7 @@
 import { existsSync } from "node:fs";
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
-import Anthropic from "@anthropic-ai/sdk";
-import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
+import { pedirJSON } from "./ia";
 import { z } from "zod";
 import { bundle } from "@remotion/bundler";
 import { renderMedia, renderStill, selectComposition } from "@remotion/renderer";
@@ -40,7 +39,7 @@ type Pagina = {
   reel?: "animado" | "video";
   descripcion: string;
 };
-type Config = { horas: string[]; zonaUTC: number; paginas: Pagina[] };
+type Config = { horas: string[]; zonaUTC: number; paginas: Pagina[]; soloReels?: boolean };
 type Diapo = { pieza?: string; texto: string; imagen?: string };
 type EscenaParrilla = { tiempo?: string; visual?: string; narracion: string; pantalla?: string };
 type Publicacion = {
@@ -52,6 +51,7 @@ type Publicacion = {
   descripcion?: string;
   diapositivas?: Diapo[];
   reel?: { titulo?: string; materiales?: string; escenas: EscenaParrilla[] };
+  desarrollo?: string;
 };
 type Registro = { pagina: string; fecha: string; hora: string; formato: Formato; tema: string; origen: "parrilla" | "claude"; facebookId: string | null; publicarEn: string | null; creado: string };
 
@@ -82,7 +82,47 @@ function horaSiguiente(cfg: Config): string {
 }
 const numeroDia = (fecha: string) => Math.floor(Date.UTC(+fecha.slice(0, 4), +fecha.slice(5, 7) - 1, +fecha.slice(8, 10)) / 86400_000);
 
-// ---------- Claude: publicación nueva de imagen o carrusel ----------
+// ---------- Ganchos: lo que hace que la gente se detenga en el feed ----------
+const REGLAS_GANCHO = `Cómo escribir el gancho (la primera frase que se oye o se lee):
+- Máximo 15 palabras. Nada de saludos, "hola", "hoy te traigo" ni "¿sabías que...?" genéricos.
+- Plantea el misterio o la emoción, pero NO da la explicación: di QUÉ pasa, no POR QUÉ. La respuesta llega después, para que haya que seguir viendo o leyendo.
+- Fórmulas que funcionan: contradecir algo que todos creen ("El pez gota no es feo: es incomprendido"), hablarle directo a la persona ("Esto te va a cambiar cómo ves a tu mamá"), una cifra o un dato increíble ("Este animal tiene 3 corazones… y sangre azul"), un contraste con "pero", o un resultado antes del cómo ("Este lazo perfecto lo hice con un tenedor").
+- En reflexiones, el gancho toca el corazón con algo que la persona ha vivido, sin sonar a frase de calendario.`;
+
+// Mejora el texto que acompaña la publicación: en Facebook solo se ve la primera línea antes de "Ver más"
+const TextoSchema = z.object({ texto: z.string() });
+async function mejorarTexto(p: Pagina, formato: Formato, tema: string, base: string, hashtags?: string): Promise<string> {
+  const original = conHashtags(base, hashtags);
+  try {
+    const r = await pedirJSON(TextoSchema, `Eres el community manager de la página de Facebook "${p.nombre}". ${p.descripcion}
+
+Reescribe el texto que acompaña una publicación (${formato}) para que más gente nueva se detenga, lea y comente. En Facebook solo se ve la primera línea antes de "Ver más", así que esa línea es el gancho.
+
+${REGLAS_GANCHO}
+
+Formato del texto:
+- 1ª línea: el gancho, con 1 emoji.
+- Luego 1 o 2 frases cortas y cercanas que den contexto sin repetir todo lo que dice la publicación.
+- Luego una pregunta fácil de responder que invite a comentar (o a etiquetar a alguien, o a guardar si es útil).
+- Al final, en su propia línea, los hashtags: usa los que te dan (sin inventar otros), nunca #viral, #parati ni #fyp.
+- Máximo 60 palabras sin contar los hashtags. Español latinoamericano, sin datos nuevos que no estén en el tema.
+- Nada de salud, medicina, política ni religión; nada que imite a marcas o personas reales.`,
+      `Tema: ${tema}
+
+Texto actual:
+${original}`,
+      { esfuerzo: "low", maxTokens: 2000 },
+    );
+    const t = r.texto?.trim();
+    if (!t || t.length < 20) return original;
+    return conHashtags(t, hashtags);
+  } catch (e) {
+    console.log(`   (texto sin mejorar: ${(e as Error).message.slice(0, 120)})`);
+    return original;
+  }
+}
+
+// ---------- IA: publicación nueva de imagen o carrusel ----------
 const PublicacionSchema = z.object({
   tema: z.string(),
   diapositivas: z.array(z.object({ texto: z.string() })),
@@ -90,54 +130,63 @@ const PublicacionSchema = z.object({
 });
 
 async function escribirPublicacion(p: Pagina, formato: "imagen" | "carrusel", recientes: string[]): Promise<Publicacion> {
-  const client = new Anthropic();
   const sistema = `Eres el community manager de la página de Facebook "${p.nombre}". ${p.descripcion}
 
 Escribe UNA publicación de tipo ${formato === "imagen" ? "IMAGEN (una sola imagen con texto)" : "CARRUSEL (de 5 a 7 imágenes con texto que la gente desliza)"} en español latinoamericano, que la gente quiera guardar y compartir.
 
 Reglas del texto de cada imagen (campo diapositivas[].texto):
 - Letra grande: máximo 25 palabras por imagen. Usa " · " para separar líneas: la primera línea se resalta.
-- ${formato === "imagen" ? "Una sola diapositiva: una frase o idea poderosa y completa." : "La 1ª diapositiva es la portada: un título-gancho corto (máximo 10 palabras) con un emoji. Las del medio desarrollan la idea con pasos, tips o puntos concretos (uno por diapositiva, con número o emoji). La última cierra con una pregunta para comentar o una invitación a guardar/compartir."}
+- ${formato === "imagen" ? "Una sola diapositiva: una frase o idea poderosa y completa." : "La 1ª diapositiva es la portada: un título-gancho corto (máximo 10 palabras) con un emoji, que plantee el misterio o la promesa sin resolverla (así dan ganas de deslizar). Las del medio desarrollan la idea con pasos, tips o puntos concretos (uno por diapositiva, con número o emoji). La última cierra con una pregunta para comentar o una invitación a guardar/compartir."}
 - Nada que imite a marcas o personas reales. Nada de consejos médicos, de dietas o peligrosos. Datos solo si son ampliamente aceptados.
 
-descripcion: el texto que acompaña la publicación: 1 a 3 frases cercanas con 1 o 2 emojis, una pregunta o llamado a comentar, y al final 3 a 5 hashtags específicos (nunca #viral, #parati ni #fyp).
+${REGLAS_GANCHO}
+
+descripcion: el texto que acompaña la publicación. La 1ª línea es un gancho (en Facebook solo se ve eso antes de "Ver más"); luego 1 a 3 frases cercanas con 1 o 2 emojis, una pregunta o llamado a comentar, y al final 3 a 5 hashtags específicos (nunca #viral, #parati ni #fyp).
 tema: el tema en pocas palabras.`;
   const pedido =
     `Elige tú un tema nuevo y útil para hoy (${fechaLocal(-5)}). Si hay una fecha especial cercana en Colombia, puedes aprovecharla.` +
     (recientes.length ? `\n\nTemas ya publicados en esta página (no los repitas):\n- ${recientes.join("\n- ")}` : "");
-  const r = await client.beta.messages.parse({
-    model: "claude-opus-5-5",
-    max_tokens: 8000,
-    betas: ["server-side-fallback-2026-07-01"],
-    fallbacks: "default",
-    output_config: { effort: "medium", format: betaZodOutputFormat(PublicacionSchema) },
-    system: sistema,
-    messages: [{ role: "user", content: pedido }],
-  });
-  if (r.stop_reason === "refusal") throw new Error("Claude rechazó el pedido.");
-  const o = r.parsed_output;
-  if (!o || !o.diapositivas.length) throw new Error("Claude no devolvió una publicación válida.");
+  const o = await pedirJSON(PublicacionSchema, sistema, pedido, { esfuerzo: "medium", maxTokens: 8000 });
+  if (!o.diapositivas.length) throw new Error("La IA no devolvió una publicación válida.");
   const diapositivas = formato === "imagen" ? o.diapositivas.slice(0, 1) : o.diapositivas.slice(0, 8);
   return { formato, tema: o.tema, descripcion: o.descripcion, diapositivas: diapositivas.map((d, i) => ({ texto: d.texto, pieza: formato === "carrusel" && i === 0 ? "Portada" : undefined })) };
 }
 
-// ---------- Claude: guion del Reel ----------
+// ---------- IA: guion del Reel ----------
 function sistemaReel(p: Pagina) {
   return `Eres el guionista de los Reels de la página de Facebook "${p.nombre}". ${p.descripcion}
 
-El Reel es vertical, con voz en off en español latinoamericano y subtítulos. Dura de 25 a 40 segundos (entre 70 y 120 palabras de narración en total). Los primeros 2 segundos deciden todo: abre con una frase que sorprenda o toque el corazón (máximo 15 palabras), sin saludos. Termina con una pregunta que invite a comentar. Escribe para el oído: frases cortas y naturales.
+El Reel es vertical, con voz en off en español latinoamericano y subtítulos. Dura de 25 a 40 segundos (entre 70 y 120 palabras de narración en total). Los primeros 2 segundos deciden todo: abre con una frase que sorprenda o toque el corazón, sin saludos.
+
+${REGLAS_GANCHO}
+
+Termina con una pregunta que invite a comentar. Escribe para el oído: frases cortas y naturales.
 
 ${FORMATO_ESCENAS}`;
 }
 
 function pedidoDesdeParrilla(pub: Publicacion) {
   const r = pub.reel!;
-  return `Convierte este guion de la parrilla de contenidos en el formato de escenas. Mantén la narración casi literal (solo ajusta si algo suena raro al oído); puedes dividir un bloque largo en dos escenas para tener de 5 a 8. Usa el "texto en pantalla" como rotulo (en MAYÚSCULAS, máximo 28 caracteres). Si la escena habla de un animal, planta u objeto, usa personaje "emoji" con ese emoji.
+  return `Convierte este guion de la parrilla de contenidos en el formato de escenas. Mantén la narración casi literal (solo ajusta si algo suena raro al oído), EXCEPTO la 1ª escena: si su frase no cumple las reglas del gancho (por ejemplo, si da la respuesta de una vez o es floja), reescríbela para que enganche, sin cambiar el tema ni inventar datos, y ajusta su rotulo; puedes dividir un bloque largo en dos escenas para tener de 5 a 8. Usa el "texto en pantalla" como rotulo (en MAYÚSCULAS, máximo 28 caracteres). Si la escena habla de un animal, planta u objeto, usa personaje "emoji" con ese emoji.
 
 Tema: ${pub.tema}
 Serie: ${pub.serie ?? ""}
 ${r.materiales ? `Materiales: ${r.materiales}\n` : ""}Escenas de la parrilla:
 ${r.escenas.map((e, i) => `${i + 1}. [${e.tiempo ?? ""}] Se ve: ${e.visual ?? ""}\n   Narración: ${e.narracion}\n   Texto en pantalla: ${e.pantalla ?? ""}`).join("\n")}
+
+Para el título usa el tema; para la descripción y los hashtags básate en: ${pub.descripcion ?? pub.hashtags ?? ""}`;
+}
+
+// Publicación de la parrilla que era imagen o carrusel: se convierte en Reel sobre el mismo tema
+function pedidoDesdeIdea(pub: Publicacion) {
+  const textos = (pub.diapositivas ?? []).map((d, i) => `${i + 1}. ${d.texto}`).join("\n") || (pub.desarrollo ?? "");
+  return `Esta publicación estaba planeada como ${pub.formato || "imagen"}, pero la página ahora publica SOLO Reels. Conviértela en el guion de un Reel sobre el mismo tema y con la misma idea: aprovecha su contenido (cada punto o paso puede ser una escena), escríbelo para el oído, y sin inventar datos nuevos que no sean ampliamente aceptados. Si es una frase o reflexión, desarróllala con una mini historia o una imagen cotidiana que toque el corazón. Si es una pregunta para la comunidad, plantéala con un gancho y cierra invitando a responder en los comentarios.
+
+Tema: ${pub.tema}
+Serie: ${pub.serie ?? ""}
+Idea: ${pub.idea ?? ""}
+Contenido planeado:
+${textos}
 
 Para el título usa el tema; para la descripción y los hashtags básate en: ${pub.descripcion ?? pub.hashtags ?? ""}`;
 }
@@ -292,8 +341,8 @@ async function main() {
 
       let pub = parrilla[clave];
       const origen: Registro["origen"] = pub ? "parrilla" : "claude";
-      const formato: Formato = pub?.formato ?? (valor("--formato") as Formato | null) ?? p.rotacion[idx % p.rotacion.length];
-      console.log(`\n· ${p.nombre}: ${formato} (${origen === "parrilla" ? `parrilla: ${pub!.tema}` : "Claude escribe uno nuevo"})`);
+      const formato: Formato = cfg.soloReels ? "reel" : pub?.formato ?? (valor("--formato") as Formato | null) ?? p.rotacion[idx % p.rotacion.length];
+      console.log(`\n· ${p.nombre}: ${formato} (${origen === "parrilla" ? `parrilla: ${pub!.tema}` : "la IA escribe uno nuevo"})`);
 
       const carpeta = path.join("salida", fecha, `${hora.replace(":", "")}-${p.clave}`);
       await mkdir(carpeta, { recursive: true });
@@ -305,13 +354,19 @@ async function main() {
 
       if (formato === "reel") {
         const guion =
-          pub?.reel?.escenas?.length ? await pedirGuion(sistemaReel(p), pedidoDesdeParrilla(pub)) : await pedirGuion(sistemaReel(p), pedidoNuevo(recientes));
+          pub?.reel?.escenas?.length
+            ? await pedirGuion(sistemaReel(p), pedidoDesdeParrilla(pub))
+            : pub
+              ? await pedirGuion(sistemaReel(p), pedidoDesdeIdea(pub))
+              : await pedirGuion(sistemaReel(p), pedidoNuevo(recientes));
         tema = pub?.tema ?? guion.tema;
         console.log(`   guion: "${guion.titulo}" — ${guion.escenas.length} escenas`);
         await writeFile(path.join(carpeta, "guion.json"), JSON.stringify(guion, null, 2));
         const mp4 = await renderReel(p, guion, carpeta, n);
         const hashtags = guion.hashtags.map((h) => (h.startsWith("#") ? h : `#${h}`)).join(" ");
-        const texto = pub?.descripcion ? conHashtags(pub.descripcion, pub.hashtags) : `${guion.titulo}\n\n${guion.descripcion}\n\n${hashtags}`;
+        const texto = pub?.descripcion
+          ? await mejorarTexto(p, formato, tema, pub.descripcion, pub.hashtags)
+          : `${guion.titulo}\n\n${guion.descripcion}\n\n${hashtags}`;
         await writeFile(path.join(carpeta, "texto.txt"), texto);
         if (subir) facebookId = await subirReel({ id: p.id, token: token! }, mp4, guion.titulo, texto, cuando);
       } else {
@@ -319,7 +374,11 @@ async function main() {
         tema = pub.tema;
         const imagenes = await renderDiapositivas(p, pub, carpeta);
         console.log(`   ${imagenes.length} imagen(es) listas`);
-        const texto = conHashtags(pub.descripcion ?? pub.tema, pub.hashtags);
+        // Las de la parrilla se pulen; las que Claude acaba de escribir ya siguen las reglas
+        const texto =
+          origen === "parrilla"
+            ? await mejorarTexto(p, formato, tema, pub.descripcion ?? pub.tema, pub.hashtags)
+            : conHashtags(pub.descripcion ?? pub.tema, pub.hashtags);
         await writeFile(path.join(carpeta, "texto.txt"), texto);
         if (subir) facebookId = formato === "imagen" ? await subirImagen({ id: p.id, token: token! }, imagenes[0], texto, cuando) : await subirCarrusel({ id: p.id, token: token! }, imagenes, texto, cuando);
       }

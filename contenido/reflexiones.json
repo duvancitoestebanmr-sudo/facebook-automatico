@@ -317,59 +317,118 @@
     "descripcion": "Esta noche, sé luz para alguien 🕯️ ¡Feliz Noche de Velitas! #nochedevelitas #reflexiones"
   },
   "2026-12-07 19:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "✨ Frase del día",
     "tema": "Una vela no pierde nada al encender otra",
-    "idea": "Frase sobre compartir lo bueno.",
-    "hashtags": "#frasedeldia #reflexiones #frases #pensamientos",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Una vela no pierde nada al encender otra. · Comparte tu luz. 🕯️",
-        "imagen": "Dos velas encendidas, una encendiendo a la otra"
-      }
-    ],
-    "descripcion": "🕯️ Feliz Noche de Velitas #nochedevelitas #frases"
+    "idea": "Mini historia: en una Noche de Velitas, la vela de una niña se apaga con el viento y su abuela la vuelve a encender con la suya. Cuando la niña pregunta si eso le quita luz, la abuela responde con la frase. Lección: lo bueno que compartes no se gasta, se multiplica.",
+    "hashtags": "#frasedeldia #nochedevelitas #reflexiones #comparteTuLuz #frases",
+    "descripcion": "Mi abuela me enseñó algo con una vela que nunca olvidé 🕯️\nLo bueno que compartes no se gasta, se multiplica. Feliz Noche de Velitas. ¿A quién quieres compartirle tu luz esta noche?",
+    "reel": {
+      "titulo": "Una vela no pierde nada al encender otra",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Manos arrugadas de una abuela sosteniendo una vela encendida en la oscuridad",
+          "narracion": "Mi abuela me enseñó algo con una vela que nunca olvidé.",
+          "pantalla": "La lección de mi abuela 🕯️"
+        },
+        {
+          "tiempo": "4-9s",
+          "visual": "Niña pequeña con su vela en un andén, fila de velitas y faroles",
+          "narracion": "Fue en una Noche de Velitas. Y lo que me dijo al final todavía me acompaña.",
+          "pantalla": "Noche de Velitas"
+        },
+        {
+          "tiempo": "9-14s",
+          "visual": "Ráfaga de viento apaga la vela de la niña, ella hace un puchero",
+          "narracion": "Mi vela se apagó con el viento. Y yo me puse a llorar.",
+          "pantalla": "Se apagó mi vela 😢"
+        },
+        {
+          "tiempo": "14-18s",
+          "visual": "La abuela inclina su vela y enciende la de la niña, primer plano de las dos llamas",
+          "narracion": "Ella inclinó la suya y la encendió otra vez.",
+          "pantalla": "Y ella la encendió"
+        },
+        {
+          "tiempo": "18-22s",
+          "visual": "La niña mira a la abuela con curiosidad, la abuela sonríe",
+          "narracion": "Le pregunté si no le quitaba luz. Ella se rió.",
+          "pantalla": "¿No te quita luz?"
+        },
+        {
+          "tiempo": "22-30s",
+          "visual": "Las dos velas brillando juntas igual de fuertes, luego muchas velas encendiéndose en cadena",
+          "narracion": "Y me dijo: mija, una vela no pierde nada al encender otra. Lo bueno que compartes no se gasta. Se multiplica.",
+          "pantalla": "Comparte tu luz ✨"
+        },
+        {
+          "tiempo": "30-35s",
+          "visual": "Fila larga de velitas encendidas en la noche, plano abierto cálido",
+          "narracion": "¿A quién le quieres compartir tu luz esta noche? Etiquétalo aquí.",
+          "pantalla": "Etiqueta a tu luz 👇"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-08 12:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "🤍 Amor propio",
     "tema": "Amor propio no es egoísmo",
-    "idea": "Cuidarte también es cuidar a los demás.",
+    "idea": "Cuidarte también es cuidar a los demás: la historia de una mujer que siempre decía que sí, y tres cosas que no son egoísmo.",
     "hashtags": "#amorpropio #reflexiones #autoestima #sanar",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "AMOR PROPIO NO ES EGOÍSMO 🤍",
-        "imagen": "Persona abrazándose a sí misma"
-      },
-      {
-        "pieza": "Diapositiva 2",
-        "texto": "Decir \"no\" cuando no puedes, no es egoísmo.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "Diapositiva 3",
-        "texto": "Alejarte de lo que te hace daño, no es egoísmo.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "Diapositiva 4",
-        "texto": "Descansar cuando lo necesitas, no es egoísmo.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "Diapositiva 5",
-        "texto": "No puedes dar de un vaso vacío. Cuidarte también es cuidar a los demás.",
-        "imagen": "Vaso de agua lleno"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "Guarda este post 📌 y compártelo con quien lo necesite",
-        "imagen": "Logo de la página"
-      }
-    ],
-    "descripcion": "Amor propio no es egoísmo 🤍 #amorpropio #autoestima"
+    "descripcion": "Cuidarte no te hace egoísta 🤍\nDecir no, alejarte de lo que duele y descansar también es amor. Nadie puede dar de un vaso vacío.\n¿A quién le enviarías este mensaje hoy?",
+    "reel": {
+      "titulo": "Amor propio no es egoísmo",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Mujer adulta sentada en la cocina, cansada, con la mirada perdida",
+          "narracion": "Ella siempre decía que sí. Hasta que un día no pudo más.",
+          "pantalla": "Siempre decía que sí 😔"
+        },
+        {
+          "tiempo": "4-9s",
+          "visual": "La misma mujer sirviendo a otros, atendiendo a todos con prisa",
+          "narracion": "Si alguna vez te sentiste culpable por cuidarte, quédate. Lo último es lo más importante.",
+          "pantalla": "Quédate hasta el final 🤍"
+        },
+        {
+          "tiempo": "9-15s",
+          "visual": "Mujer hablando por teléfono con calma y firmeza",
+          "narracion": "Decir no cuando no puedes, no es egoísmo. Es honestidad.",
+          "pantalla": "Decir \"no\" no es egoísmo"
+        },
+        {
+          "tiempo": "15-21s",
+          "visual": "Mujer caminando sola por un parque, se aleja con paso tranquilo",
+          "narracion": "Alejarte de lo que te hace daño, no es egoísmo. Es respeto por ti.",
+          "pantalla": "Alejarte tampoco 🚶‍♀️"
+        },
+        {
+          "tiempo": "21-27s",
+          "visual": "Mujer recostada en una hamaca, ojos cerrados, tarde tranquila",
+          "narracion": "Descansar cuando lo necesitas, no es egoísmo. Es lo que te permite seguir.",
+          "pantalla": "Descansar tampoco 🌿"
+        },
+        {
+          "tiempo": "27-33s",
+          "visual": "Un vaso vacío sobre la mesa que una mano llena de agua, luego ella abraza a su familia",
+          "narracion": "Porque nadie puede dar de un vaso vacío. Cuidarte también es cuidar a los que amas.",
+          "pantalla": "No das de un vaso vacío 🥛"
+        },
+        {
+          "tiempo": "33-38s",
+          "visual": "Mujer sonriendo frente a una ventana con luz cálida",
+          "narracion": "¿A quién le enviarías esto? Etiquétala. Seguro lo necesita hoy.",
+          "pantalla": "Etiqueta a quien lo necesite"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-08 19:30": {
     "formato": "reel",
@@ -448,74 +507,175 @@
     "descripcion": "La historia del bambú japonés 🎋 No te rindas si aún no ves resultados. #historiasconenseñanza"
   },
   "2026-12-09 19:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "❓ Pregunta para pensar",
     "tema": "¿Qué harías si no tuvieras miedo?",
-    "idea": "Pregunta para pensar.",
+    "idea": "Mini historia de una abuela que dejó de pintar por miedo hasta que su nieta le hizo la pregunta. Cierra haciéndole la misma pregunta a quien ve el Reel.",
     "hashtags": "#preguntas #reflexiones #comunidad #pensar",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "¿Qué harías si no tuvieras miedo? · Te leemos 👇",
-        "imagen": "Persona frente a un acantilado mirando el horizonte"
-      }
-    ],
-    "descripcion": "❓ Cuéntanos con sinceridad #preguntas #reflexiones"
+    "descripcion": "❓ Hay una pregunta que casi nadie se atreve a responder.\nA Rosa se la hizo su nieta, y le cambió la vida. El miedo no se va, pero puede dejar de decidir por ti.\nCuéntanos con sinceridad: ¿qué harías si no tuvieras miedo?",
+    "reel": {
+      "titulo": "¿Qué harías si no tuvieras miedo?",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Primer plano de una mujer mayor mirando por la ventana al atardecer, pensativa",
+          "narracion": "Hay una pregunta que puede cambiar tu vida. Pero casi nadie se la hace.",
+          "pantalla": "Una pregunta para ti ❓"
+        },
+        {
+          "tiempo": "4-8s",
+          "visual": "Pinceles y pinturas guardados en una caja con polvo, en un armario",
+          "narracion": "Primero te cuento una historia. Y al final, te la hago a ti.",
+          "pantalla": "Quédate hasta el final 👀"
+        },
+        {
+          "tiempo": "8-15s",
+          "visual": "Mujer de unos 60 años mirando de lejos una vitrina con cuadros y lienzos",
+          "narracion": "Rosa siempre quiso aprender a pintar. Pero le daba miedo que se burlaran. «Ya estoy muy vieja», decía.",
+          "pantalla": "«Ya estoy muy vieja»"
+        },
+        {
+          "tiempo": "15-21s",
+          "visual": "Niña sentada junto a su abuela en el sofá, conversando con cariño",
+          "narracion": "Un día, su nieta le preguntó: «Abuela, ¿y qué harías si no tuvieras miedo?»",
+          "pantalla": "¿Y si no tuvieras miedo?"
+        },
+        {
+          "tiempo": "21-27s",
+          "visual": "Abuela pintando feliz en un salón de clases; luego un cuadro colgado en la sala de su casa",
+          "narracion": "Esa misma semana se inscribió en clases. Hoy sus cuadros están colgados en la sala.",
+          "pantalla": "Se atrevió 🎨"
+        },
+        {
+          "tiempo": "27-31s",
+          "visual": "Mujer caminando por un sendero con luz dorada, paso tranquilo",
+          "narracion": "El miedo no desaparece. Solo deja de decidir por ti.",
+          "pantalla": "El miedo no decide por ti"
+        },
+        {
+          "tiempo": "31-36s",
+          "visual": "Taza de café y libreta abierta sobre una mesa, luz cálida de noche",
+          "narracion": "Ahora te pregunto a ti, con sinceridad: ¿qué harías si no tuvieras miedo? Te leo en comentarios.",
+          "pantalla": "Te leemos 👇"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-10 12:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "🤝 Relaciones y amistad",
     "tema": "No necesitas muchos amigos, necesitas amigos de verdad",
-    "idea": "Calidad sobre cantidad.",
+    "idea": "Calidad sobre cantidad: muchos aplauden en lo bueno, pero solo los amigos de verdad aparecen en lo difícil sin que los llames.",
     "hashtags": "#amistad #relaciones #reflexiones #frases",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "No necesitas muchos amigos. · Necesitas amigos de verdad.",
-        "imagen": "Dos tazas de café en una mesa"
-      }
-    ],
-    "descripcion": "🤝 Calidad, no cantidad #amistad #frases"
+    "descripcion": "🤝 Cientos de contactos… pero ¿a quién llamarías a las 3 a. m.?\nLos amigos de verdad no se cuentan por montones, se notan cuando todo se pone difícil. Calidad, no cantidad.\n¿Cuántos amigos así tienes tú?",
+    "reel": {
+      "titulo": "Calidad, no cantidad 🤝",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Mujer en la cama de noche mirando la lista de contactos en su celular, luz tenue",
+          "narracion": "Tienes cientos de contactos, pero ¿a quién llamarías a las tres de la mañana?",
+          "pantalla": "¿A quién llamarías? 📱"
+        },
+        {
+          "tiempo": "4-8s",
+          "visual": "Dedo deslizando una lista larga de contactos que parece no terminar",
+          "narracion": "Quédate hasta el final, que te digo la señal más clara de un amigo de verdad.",
+          "pantalla": "La señal está al final 👀"
+        },
+        {
+          "tiempo": "8-13s",
+          "visual": "Fiesta con muchas personas brindando y aplaudiendo",
+          "narracion": "Cuando la vida va bien, sobran los que aplauden.",
+          "pantalla": "En lo bueno, sobran 🎉"
+        },
+        {
+          "tiempo": "13-19s",
+          "visual": "Mujer sola en el sofá, celular en silencio sobre la mesa",
+          "narracion": "Pero cuando llega la mala noticia, el celular se queda en silencio. Menos con uno o dos.",
+          "pantalla": "En lo malo, se notan"
+        },
+        {
+          "tiempo": "19-25s",
+          "visual": "Amiga tocando la puerta con una bolsa de pan y un termo de tinto, abrazo en la entrada",
+          "narracion": "Esos que llegan sin que los llames. Que no preguntan qué pasó, sino qué necesitas.",
+          "pantalla": "Llegan sin que llames 💛"
+        },
+        {
+          "tiempo": "25-32s",
+          "visual": "Dos amigas riendo juntas en un balcón al atardecer",
+          "narracion": "Esa es la señal: un amigo de verdad aparece cuando no tienes nada que ofrecer. No necesitas muchos. Necesitas de verdad.",
+          "pantalla": "Calidad, no cantidad 🤝"
+        },
+        {
+          "tiempo": "32-36s",
+          "visual": "Manos de dos amigas entrelazadas, fondo cálido",
+          "narracion": "¿Cuántos amigos así tienes tú? Dime el número en comentarios.",
+          "pantalla": "¿Cuántos tienes? 👇"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-10 19:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "✉️ Carta para ti",
     "tema": "Carta para quien está empezando de nuevo",
-    "idea": "Ánimo para los nuevos comienzos.",
-    "hashtags": "#cartaparati #reflexiones #carta #animo",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "CARTA PARA QUIEN ESTÁ EMPEZANDO DE NUEVO ✉️",
-        "imagen": "Planta pequeña brotando"
-      },
-      {
-        "pieza": "Diapositiva 2",
-        "texto": "Empezar de nuevo da miedo. Lo sé.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "Diapositiva 3",
-        "texto": "Pero no empiezas desde cero: empiezas desde la experiencia.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "Diapositiva 4",
-        "texto": "Todo lo que viviste te trajo hasta aquí, con más fuerza y más claridad.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "Diapositiva 5",
-        "texto": "Ve despacio. Un paso a la vez también es avanzar.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "Estoy contigo. · Guarda este post 📌 y compártelo con quien lo necesite",
-        "imagen": "Amanecer"
-      }
-    ],
-    "descripcion": "Para quien está empezando de nuevo ✉️ #cartaparati #nuevoscomienzos"
+    "idea": "Ánimo para los nuevos comienzos: no empiezas desde cero sino desde la experiencia; ve despacio y no estás solo.",
+    "hashtags": "#cartaparati #reflexiones #carta #animo #nuevoscomienzos",
+    "descripcion": "✉️ Si estás empezando de nuevo, esta carta es para ti.\nDa miedo, lo sé. Pero no empiezas desde cero: empiezas desde todo lo que ya viviste. Guárdala 📌 y compártela con quien la necesite.\n¿Qué estás empezando tú?",
+    "reel": {
+      "titulo": "Para quien está empezando de nuevo ✉️",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Sobre de carta sobre una mesa con luz de lámpara cálida, manos que lo abren",
+          "narracion": "Si estás empezando de nuevo, esta carta es para ti.",
+          "pantalla": "Una carta para ti ✉️"
+        },
+        {
+          "tiempo": "4-8s",
+          "visual": "Papel escrito a mano desdoblándose lentamente",
+          "narracion": "Léela hasta el final, que lo último que te digo es lo más importante.",
+          "pantalla": "Lee hasta el final 💌"
+        },
+        {
+          "tiempo": "8-15s",
+          "visual": "Mujer entrando a un apartamento vacío con cajas de trasteo, mesa con una sola silla",
+          "narracion": "Empezar de nuevo da miedo. Lo sé. Una casa vacía, un trabajo nuevo, una mesa para uno.",
+          "pantalla": "Da miedo. Lo sé."
+        },
+        {
+          "tiempo": "15-20s",
+          "visual": "Mujer desempacando un álbum de fotos y sonriendo al mirarlo",
+          "narracion": "Pero no empiezas desde cero. Empiezas desde la experiencia.",
+          "pantalla": "No empiezas desde cero"
+        },
+        {
+          "tiempo": "20-26s",
+          "visual": "Mujer abriendo la ventana y entra la luz del atardecer",
+          "narracion": "Todo lo que viviste te trajo hasta aquí, con más fuerza y más claridad.",
+          "pantalla": "Más fuerza, más claridad ✨"
+        },
+        {
+          "tiempo": "26-31s",
+          "visual": "Pies caminando despacio por un sendero con hojas, paso a paso",
+          "narracion": "Ve despacio. Un paso a la vez también es avanzar.",
+          "pantalla": "Un paso a la vez 👣"
+        },
+        {
+          "tiempo": "31-38s",
+          "visual": "Taza caliente junto a la carta terminada, firmada con un corazón",
+          "narracion": "Y lo más importante: no estás solo. Estoy contigo. Guarda esta carta y cuéntame, ¿qué estás empezando tú?",
+          "pantalla": "Estoy contigo 📌"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-11 12:30": {
     "formato": "reel",
@@ -556,59 +716,118 @@
     "descripcion": "Suelta lo que no puedes controlar 🍃 #soltar #pazinterior"
   },
   "2026-12-11 19:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "✨ Frase del día",
     "tema": "Sanar no es olvidar",
-    "idea": "Frase sobre recordar sin dolor.",
-    "hashtags": "#frasedeldia #reflexiones #frases #pensamientos",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Sanar no es olvidar. · Es recordar sin que duela.",
-        "imagen": "Mar en calma al atardecer"
-      }
-    ],
-    "descripcion": "🍃 #frasedeldia #sanar"
+    "idea": "Mini historia: una mujer encuentra, ordenando en diciembre, una foto que antes la hacía llorar; hoy la mira y sonríe. Cierra con la frase: Sanar no es olvidar, es recordar sin que duela.",
+    "hashtags": "#frasedeldia #sanar #reflexiones #frases #pensamientos",
+    "descripcion": "Encontró esa foto… y esta vez no lloró 🍃\nSanar no es olvidar. Es poder recordar sin que duela. Y llegar ahí toma su tiempo, y está bien.\n¿Tú ya puedes recordar algo sin que te duela?",
+    "reel": {
+      "titulo": "Sanar no es olvidar",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Manos de mujer sacando una foto antigua de una caja de cartón, luz cálida de lámpara.",
+          "narracion": "Encontró una foto que antes la hacía llorar. Hoy pasó algo distinto.",
+          "pantalla": "Esa foto… 🍃"
+        },
+        {
+          "tiempo": "4-9s",
+          "visual": "Primer plano de la foto boca abajo en sus manos, sin revelar aún la imagen.",
+          "narracion": "Quédate hasta el final, porque ahí está la frase que lo explica todo.",
+          "pantalla": "Mira hasta el final 👀"
+        },
+        {
+          "tiempo": "9-14s",
+          "visual": "Mujer ordenando un armario de noche, con luces navideñas encendidas al fondo.",
+          "narracion": "Era diciembre, estaba ordenando el armario, y ahí estaba: esa foto.",
+          "pantalla": "Una noche de diciembre"
+        },
+        {
+          "tiempo": "14-19s",
+          "visual": "Ella sentada en la cama, mirando la foto despacio, en silencio.",
+          "narracion": "Antes, con solo verla, se le quebraba la voz. Hoy la miró despacio.",
+          "pantalla": "Antes dolía mucho"
+        },
+        {
+          "tiempo": "19-25s",
+          "visual": "Su rostro iluminado suavemente, con una sonrisa tranquila mientras mira la foto.",
+          "narracion": "Recordó el lugar, las risas, hasta el clima de ese día. Y sonrió.",
+          "pantalla": "Hoy sonrió 🙂"
+        },
+        {
+          "tiempo": "25-30s",
+          "visual": "La foto guardada con cuidado dentro de un libro, junto a una vela encendida.",
+          "narracion": "Porque sanar no es olvidar. Es recordar sin que duela.",
+          "pantalla": "Es recordar sin que duela"
+        },
+        {
+          "tiempo": "30-36s",
+          "visual": "Ventana de noche con luces de colores reflejadas, ambiente sereno.",
+          "narracion": "¿Tú ya puedes recordar algo sin que duela? Guarda esto para cuando lo necesites.",
+          "pantalla": "¿Y tú? Cuéntame 💬"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-12 12:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "💌 Lee esto si…",
     "tema": "Lee esto si hoy te sientes solo",
-    "idea": "Mensaje de compañía.",
-    "hashtags": "#leeestosi #reflexiones #animo #parati",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "LEE ESTO SI HOY TE SIENTES SOLO 💌",
-        "imagen": "Banca vacía en un parque"
-      },
-      {
-        "pieza": "Diapositiva 2",
-        "texto": "Sentirse solo no significa que no le importes a nadie.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "Diapositiva 3",
-        "texto": "A veces la gente que te quiere no sabe que la necesitas.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "Diapositiva 4",
-        "texto": "Escríbele a alguien hoy. Un \"hola\" puede cambiarte el día.",
-        "imagen": "Celular con mensaje"
-      },
-      {
-        "pieza": "Diapositiva 5",
-        "texto": "Y si sientes que no puedes con esto, hablar con un profesional también es cuidarte.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "No estás solo. Aquí estamos 🤍",
-        "imagen": "Logo de la página"
-      }
-    ],
-    "descripcion": "Lee esto si hoy te sientes solo 💌 #leeestosi #noestassolo"
+    "idea": "Mensaje de compañía contado con una mini historia: una mujer que se sentía sola se anima a escribir un «hola» y descubre que la extrañaban. Incluye que hablar con un profesional también es cuidarse.",
+    "hashtags": "#leeestosi #noestassolo #reflexiones #mensajesdeanimo",
+    "descripcion": "💌 Lee esto si hoy te sientes solo.\nSentirte solo no significa que no le importes a nadie. A veces la gente que te quiere no sabe que la necesitas.\n¿A quién le vas a escribir hoy?",
+    "reel": {
+      "titulo": "Lee esto si hoy te sientes solo 💌",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Mujer sentada sola junto a una ventana, mirando la lluvia",
+          "narracion": "Sentirte solo no significa que no le importes a nadie.",
+          "pantalla": "Lee esto si te sientes solo"
+        },
+        {
+          "tiempo": "4-8s",
+          "visual": "Taza de café humeante sobre una mesa vacía",
+          "narracion": "Te voy a contar algo. Quédate hasta el final, que es para ti.",
+          "pantalla": "Quédate hasta el final 💌"
+        },
+        {
+          "tiempo": "8-15s",
+          "visual": "Mujer mirando el celular sin notificaciones, gesto pensativo",
+          "narracion": "Marta pasó una semana sin hablar con nadie. Pensaba: «Si les importara, me escribirían».",
+          "pantalla": "«Nadie me escribe»"
+        },
+        {
+          "tiempo": "15-22s",
+          "visual": "Manos escribiendo «hola» en el celular; llega una respuesta y ella sonríe",
+          "narracion": "Un domingo le mandó un «hola» a su prima. La respuesta llegó en un minuto: «Te estaba extrañando».",
+          "pantalla": "«Te estaba extrañando» 🤍"
+        },
+        {
+          "tiempo": "22-28s",
+          "visual": "Dos mujeres abrazándose en la puerta de una casa",
+          "narracion": "A veces la gente que te quiere no sabe que la necesitas. Escríbele a alguien hoy.",
+          "pantalla": "Escríbele a alguien hoy"
+        },
+        {
+          "tiempo": "28-33s",
+          "visual": "Mujer conversando tranquila en un espacio cálido y luminoso",
+          "narracion": "Y si sientes que no puedes con esto, hablar con un profesional también es cuidarte.",
+          "pantalla": "Pedir ayuda es cuidarte"
+        },
+        {
+          "tiempo": "33-38s",
+          "visual": "Atardecer cálido, mano sosteniendo una taza junto a otra mano",
+          "narracion": "No estás solo. Aquí estamos. ¿A quién le vas a escribir hoy?",
+          "pantalla": "No estás solo 🤍"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-12 19:30": {
     "formato": "reel",
@@ -687,44 +906,61 @@
     "descripcion": "Lo que hoy tienes, alguna vez lo pediste 🙏 #gratitud #reflexiones"
   },
   "2026-12-13 19:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "📝 Lista",
     "tema": "4 señales de que estás sanando",
-    "idea": "Cómo saber que vas mejor.",
-    "hashtags": "#reflexiones #aprendizajes #crecimientopersonal #vida",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "4 SEÑALES DE QUE ESTÁS SANANDO 🍃",
-        "imagen": "Flor abriéndose"
-      },
-      {
-        "pieza": "1",
-        "texto": "Ya no necesitas que te pidan perdón para estar en paz.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "2",
-        "texto": "Hablas de lo que pasó sin que te tiemble la voz.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "3",
-        "texto": "Pones límites sin sentir culpa.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "4",
-        "texto": "Vuelves a disfrutar cosas pequeñas.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Cuál ya notas en ti? 👇 · Guarda este post 📌 y compártelo con quien lo necesite",
-        "imagen": "Logo de la página"
-      }
-    ],
-    "descripcion": "4 señales de que estás sanando 🍃 #sanar #crecimientopersonal"
+    "idea": "Cómo saber que vas mejor: cuatro señales sencillas de sanación, contadas con imágenes cotidianas, terminando con la más bonita: volver a disfrutar lo pequeño.",
+    "hashtags": "#sanar #crecimientopersonal #reflexiones #aprendizajes",
+    "descripcion": "Quizás ya estás sanando y no te has dado cuenta 🍃\nEstas cuatro señales lo confirman. Guárdalo para cuando dudes de lo mucho que has avanzado. ¿Cuál ya notas en ti?",
+    "reel": {
+      "titulo": "4 señales de que estás sanando",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Mujer mirando por la ventana al atardecer, expresión serena",
+          "narracion": "Hay cuatro señales de que ya estás sanando, aunque no lo notes.",
+          "pantalla": "¿Estás sanando? 🍃"
+        },
+        {
+          "tiempo": "4-9s",
+          "visual": "Hojas verdes moviéndose con el viento, luz de tarde",
+          "narracion": "Si te ves en al menos una, vas bien. Y la última es la más bonita.",
+          "pantalla": "La última es la más bonita"
+        },
+        {
+          "tiempo": "9-14s",
+          "visual": "Mujer respirando tranquila sentada en un balcón, sin el celular en la mano",
+          "narracion": "Uno: ya no necesitas que te pidan perdón para estar en paz.",
+          "pantalla": "1. Paz sin disculpas 🕊️"
+        },
+        {
+          "tiempo": "14-19s",
+          "visual": "Dos amigas conversando en una sala, una habla con calma y la otra la escucha",
+          "narracion": "Dos: hablas de lo que pasó sin que te tiemble la voz.",
+          "pantalla": "2. Tu voz ya no tiembla"
+        },
+        {
+          "tiempo": "19-24s",
+          "visual": "Mujer diciendo 'no' amablemente con un gesto de mano, sonrisa tranquila",
+          "narracion": "Tres: pones límites, y la culpa ya no te persigue.",
+          "pantalla": "3. Límites sin culpa ✋"
+        },
+        {
+          "tiempo": "24-32s",
+          "visual": "Mujer riendo mientras toma café y escucha una canción, plantas alrededor",
+          "narracion": "Cuatro: vuelves a disfrutar lo pequeño. Un café caliente. Una canción. Reírte sin motivo. Eso es volver a ti.",
+          "pantalla": "4. Disfrutas lo pequeño ☕"
+        },
+        {
+          "tiempo": "32-36s",
+          "visual": "Atardecer cálido detrás de una ventana con una planta",
+          "narracion": "¿Cuál de las cuatro ya notas en ti? Cuéntame en los comentarios.",
+          "pantalla": "¿Cuál notas en ti? 👇"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-14 12:30": {
     "formato": "reel",
@@ -765,59 +1001,118 @@
     "descripcion": "No esperes a estar listo 🔥 #motivacion #reflexiones"
   },
   "2026-12-14 19:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "✨ Frase del día",
     "tema": "Pequeños pasos también son avances",
-    "idea": "Frase de constancia.",
-    "hashtags": "#frasedeldia #reflexiones #frases #pensamientos",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Pequeños pasos también son avances.",
-        "imagen": "Huellas en la arena"
-      }
-    ],
-    "descripcion": "✨ #frasedeldia #constancia"
+    "idea": "Frase de constancia desarrollada con la mini historia de Marta: no cumplió su meta de un libro al mes, pero leyendo una página cada noche terminó el año con siete libros.",
+    "hashtags": "#frasedeldia #constancia #reflexiones #pensamientos",
+    "descripcion": "Ella no cumplió su meta del año… pero logró algo mejor 📖\nMarta cambió un libro al mes por una página cada noche. En diciembre ya tenía siete libros leídos. Pequeños pasos también son avances.\n¿Cuál fue tu pequeño paso este año?",
+    "reel": {
+      "titulo": "Pequeños pasos también son avances",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Mujer adulta sentada en la cama de noche, con un libro cerrado en las manos",
+          "narracion": "Ella no logró su meta del año… pero logró algo mejor.",
+          "pantalla": "No logró su meta… 📖"
+        },
+        {
+          "tiempo": "4-8s",
+          "visual": "Lámpara de noche encendida sobre una mesita con un libro",
+          "narracion": "Te cuento su historia, y el final te va a dar esperanza.",
+          "pantalla": "Mira el final ✨"
+        },
+        {
+          "tiempo": "8-14s",
+          "visual": "Calendario de enero con una nota: 'un libro al mes', luego una hoja tachada",
+          "narracion": "En enero, Marta prometió leer un libro al mes. En febrero ya se había rendido.",
+          "pantalla": "Meta: un libro al mes"
+        },
+        {
+          "tiempo": "14-19s",
+          "visual": "Manos abriendo un libro y poniendo un separador después de una página",
+          "narracion": "Entonces cambió el plan: una sola página cada noche, antes de dormir.",
+          "pantalla": "Una página cada noche 🌙"
+        },
+        {
+          "tiempo": "19-23s",
+          "visual": "Mujer dormida con el libro a un lado; al día siguiente lo vuelve a abrir",
+          "narracion": "Algunas noches, ni eso. Pero al otro día, volvía.",
+          "pantalla": "Y al otro día, volvía"
+        },
+        {
+          "tiempo": "23-29s",
+          "visual": "Repisa con siete libros alineados y adornos navideños alrededor",
+          "narracion": "Hoy, en diciembre, tiene siete libros leídos. Ninguno de golpe. Todos de a poquito.",
+          "pantalla": "7 libros, de a poquito 📚"
+        },
+        {
+          "tiempo": "29-35s",
+          "visual": "Mujer sonriendo con un libro en el pecho, luces navideñas cálidas de fondo",
+          "narracion": "Porque pequeños pasos también son avances. ¿Cuál fue tu pequeño paso este año? Te leo.",
+          "pantalla": "¿Cuál fue tu paso? 👇"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-15 12:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "🤍 Amor propio",
     "tema": "Cosas que mereces y no te has dado",
-    "idea": "Recordatorio de amor propio.",
-    "hashtags": "#amorpropio #reflexiones #autoestima #sanar",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "COSAS QUE MERECES Y NO TE HAS DADO 🤍",
-        "imagen": "Persona descansando al sol"
-      },
-      {
-        "pieza": "Diapositiva 2",
-        "texto": "Mereces descansar sin culpa.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "Diapositiva 3",
-        "texto": "Mereces que te hablen con respeto, incluso tú mismo.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "Diapositiva 4",
-        "texto": "Mereces celebrar tus logros, aunque sean pequeños.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "Diapositiva 5",
-        "texto": "Mereces relaciones donde no tengas que suplicar atención.",
-        "imagen": "Fondo suave"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "Empieza a dártelo hoy. · Guarda este post 📌 y compártelo con quien lo necesite",
-        "imagen": "Logo de la página"
-      }
-    ],
-    "descripcion": "Cosas que mereces 🤍 #amorpropio #reflexiones"
+    "idea": "Recordatorio de amor propio: cuatro cosas que mereces y que solo tú puedes empezar a darte, con imágenes cotidianas. La última es la que más duele.",
+    "hashtags": "#amorpropio #autoestima #sanar #reflexiones",
+    "descripcion": "Le das a todos lo que tú también mereces 🤍\nDescanso, respeto, celebración y amor que no se mendiga. Empieza a dártelo hoy, aunque sea poquito.\n¿Cuál de estas cuatro te estás debiendo? Guárdalo y compártelo con quien lo necesite.",
+    "reel": {
+      "titulo": "4 cosas que mereces y no te has dado",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Mujer adulta mirándose en un espejo con expresión pensativa",
+          "narracion": "Hay cosas que mereces y nadie te las va a dar. Solo tú.",
+          "pantalla": "Lo que mereces 🤍"
+        },
+        {
+          "tiempo": "4-8s",
+          "visual": "Mano apuntando cuatro cosas en una libreta",
+          "narracion": "Son cuatro. Y la última es la que más duele.",
+          "pantalla": "La última duele 💔"
+        },
+        {
+          "tiempo": "8-14s",
+          "visual": "Mujer sentada en un sofá con un tinto, por fin descansando, luz suave de la tarde",
+          "narracion": "Mereces descansar sin culpa. Sentarte con tu tinto sin sentir que estás perdiendo el tiempo.",
+          "pantalla": "1. Descansar sin culpa ☕"
+        },
+        {
+          "tiempo": "14-19s",
+          "visual": "Mujer sonriéndose a sí misma frente al espejo",
+          "narracion": "Mereces que te hablen con respeto. Incluso tú, cuando te miras al espejo.",
+          "pantalla": "2. Hablarte con respeto"
+        },
+        {
+          "tiempo": "19-24s",
+          "visual": "Mujer levantando los brazos en un pequeño gesto de celebración en su cocina",
+          "narracion": "Mereces celebrar tus logros, aunque sean pequeños. Levantarte hoy también cuenta.",
+          "pantalla": "3. Celebrar lo pequeño 🎉"
+        },
+        {
+          "tiempo": "24-30s",
+          "visual": "Mujer mirando el celular sin mensajes, luego lo deja a un lado con calma",
+          "narracion": "Y la última: mereces relaciones donde no tengas que suplicar atención. Quien te quiere, te busca.",
+          "pantalla": "4. No suplicar amor 🤍"
+        },
+        {
+          "tiempo": "30-37s",
+          "visual": "Mujer abrazándose a sí misma, sonriendo con los ojos cerrados",
+          "narracion": "Empieza a dártelo hoy. ¿Cuál de las cuatro te estás debiendo? Guárdalo y compártelo con quien lo necesite.",
+          "pantalla": "¿Cuál te debes? 📌"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-15 19:30": {
     "formato": "reel",

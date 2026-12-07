@@ -1,3 +1,5 @@
+// ⚠ Desde el 6/12/2026 las páginas publican SOLO Reels, 3 al día: contenido/*.json se generó con
+//   herramientas/convertir-a-reels.mts. Volver a exportar los Excel viejos borraría esos Reels.
 // Convierte las parrillas de Excel de cada página en contenido/<pagina>.json, que lee la automatización.
 // Uso (en tu PC): node herramientas/exportar-parrillas.cjs
 // Cada publicación queda con la clave "AAAA-MM-DD HH:MM" (hora de Colombia).

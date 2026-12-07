@@ -402,79 +402,169 @@
     "descripcion": "El panda original 🧡 ¿Del 1 al 10? #pandarojo #animalesbebes #mundoincreible"
   },
   "2026-12-08 12:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "💡 ¿Sabías que…?",
     "tema": "El pulpo tiene 3 corazones",
-    "idea": "Además tiene sangre azul y 9 \"cerebros\".",
-    "hashtags": "#sabiasque #datoscuriosos #animales #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: ¿SABÍAS QUE EL PULPO TIENE 3 CORAZONES? 🐙 · 2 bombean sangre a las branquias y 1 al resto del cuerpo · Su sangre es azul por el cobre · Y casi 2/3 de sus neuronas están en sus brazos",
-        "imagen": "Pulpo en primer plano sobre fondo azul oscuro"
-      }
-    ],
-    "descripcion": "¿Sabías que el pulpo tiene 3 corazones y sangre azul? 🐙💙 #sabiasque #pulpo #mundoincreible"
+    "idea": "Además tiene sangre azul y casi 2/3 de sus neuronas en los brazos.",
+    "hashtags": "#sabiasque #datoscuriosos #animales #pulpo #mundoincreible",
+    "descripcion": "🐙 El pulpo tiene tres corazones… y no es lo más raro. Su sangre es azul y casi dos tercios de sus neuronas están en sus brazos. ¿Qué harías tú con tres corazones?",
+    "reel": {
+      "titulo": "¿Sabías que el pulpo tiene 3 corazones?",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Pulpo moviéndose sobre el fondo marino, primer plano de sus ojos",
+          "narracion": "Este animal tiene tres corazones… y no es lo más raro.",
+          "pantalla": "¡3 corazones! 🐙"
+        },
+        {
+          "tiempo": "4-8s",
+          "visual": "Pulpo nadando en aguas abiertas, tentáculos ondulando",
+          "narracion": "Es el pulpo. Tres datos, y el último te va a volar la cabeza.",
+          "pantalla": "Espera el último 🤯"
+        },
+        {
+          "tiempo": "8-14s",
+          "visual": "Ilustración animada del pulpo con dos corazones junto a las branquias y uno central",
+          "narracion": "Dos corazones bombean sangre a las branquias. El tercero, al resto del cuerpo.",
+          "pantalla": "2 + 1 corazones ❤️"
+        },
+        {
+          "tiempo": "14-20s",
+          "visual": "Ilustración de sangre azul fluyendo, símbolo del cobre",
+          "narracion": "Su sangre es azul. Usa cobre para llevar el oxígeno, no hierro como la nuestra.",
+          "pantalla": "Sangre azul por cobre 💙"
+        },
+        {
+          "tiempo": "20-29s",
+          "visual": "Brazos del pulpo explorando y abriendo una concha por separado",
+          "narracion": "Y lo mejor: casi dos tercios de sus neuronas están en sus brazos. Cada brazo puede reaccionar casi por su cuenta.",
+          "pantalla": "Neuronas en los brazos 🧠"
+        },
+        {
+          "tiempo": "29-34s",
+          "visual": "Pulpo mirando a la cámara y alejándose",
+          "narracion": "¿Qué harías tú con tres corazones? Te leo en los comentarios.",
+          "pantalla": "¿Y tú qué harías? 👇"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-08 19:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "🏞️ Paisaje del día",
     "tema": "Montañas arcoíris de Zhangye (China)",
-    "idea": "Foto + dato: los colores son capas de minerales de millones de años.",
+    "idea": "Los colores son reales: capas de minerales y arenisca acumuladas durante millones de años.",
     "hashtags": "#paisajes #naturaleza #planetatierra #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Texto pequeño: Montañas arcoíris de Zhangye, China 🇨🇳 · Los colores son capas de minerales y arenisca acumuladas durante millones de años",
-        "imagen": "Foto panorámica de las montañas al atardecer (sin filtros exagerados)"
-      }
-    ],
-    "descripcion": "Sí, estos colores son reales 🌈⛰️ #paisajes #china #mundoincreible"
+    "descripcion": "🌈 Sí, estos colores son reales, no es un filtro. Las montañas arcoíris de Zhangye, en China, son capas de minerales y arenisca acumuladas durante millones de años. ¿Irías a verlas en persona?",
+    "reel": {
+      "titulo": "Montañas arcoíris de Zhangye: colores reales",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Toma aérea de las montañas de franjas rojas, naranjas y amarillas de Zhangye",
+          "narracion": "Estos colores no son un filtro: así son de verdad.",
+          "pantalla": "Sin filtro 🌈⛰️"
+        },
+        {
+          "tiempo": "4-9s",
+          "visual": "Paneo lento por las colinas de colores al atardecer",
+          "narracion": "Son las montañas arcoíris de Zhangye, en China. Y su secreto es más viejo de lo que crees.",
+          "pantalla": "Zhangye, China 🇨🇳"
+        },
+        {
+          "tiempo": "9-13s",
+          "visual": "Primer plano de las franjas de colores en la roca",
+          "narracion": "Cada franja es una capa de arenisca y minerales.",
+          "pantalla": "Capas de minerales 🪨"
+        },
+        {
+          "tiempo": "13-18s",
+          "visual": "Animación de capas de sedimento apilándose una sobre otra",
+          "narracion": "Se fueron acumulando, una sobre otra, durante millones de años.",
+          "pantalla": "Millones de años ⏳"
+        },
+        {
+          "tiempo": "18-24s",
+          "visual": "Animación de las capas levantándose y plegándose",
+          "narracion": "Luego, el movimiento de la Tierra las levantó y las dobló, como un pastel de colores.",
+          "pantalla": "Como un pastel 🍰"
+        },
+        {
+          "tiempo": "24-29s",
+          "visual": "Viento soplando polvo sobre las colinas, nubes de lluvia a lo lejos",
+          "narracion": "El viento y la lluvia hicieron el resto, dejando las franjas al descubierto.",
+          "pantalla": "Esculpidas por el clima 🌬️"
+        },
+        {
+          "tiempo": "29-34s",
+          "visual": "Mirador con turistas frente al paisaje multicolor",
+          "narracion": "¿Irías a verlas en persona? Etiqueta a quien te llevarías.",
+          "pantalla": "¿Con quién irías? 👇"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-09 12:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "🌍 Lugar increíble",
     "tema": "Caño Cristales (Colombia)",
-    "idea": "El río de los 5 colores: por qué cambia de color y en qué meses verlo.",
-    "hashtags": "#lugaresincreibles #viajes #paisajes #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "EL RÍO DE LOS 5 COLORES 🌈",
-        "imagen": "Caño Cristales con el rojo intenso"
-      },
-      {
-        "pieza": "Diapositiva 2",
-        "texto": "📍 Está en la Serranía de La Macarena, en el Meta, Colombia.",
-        "imagen": "Mapa de Colombia con el punto marcado"
-      },
-      {
-        "pieza": "Diapositiva 3",
-        "texto": "❤️ El rojo no es el agua: es una planta acuática llamada Macarenia clavigera.",
-        "imagen": "Primer plano de la planta roja bajo el agua"
-      },
-      {
-        "pieza": "Diapositiva 4",
-        "texto": "💛💚💙🖤 Amarillo de la arena, verde de las algas, azul del agua y negro de las rocas.",
-        "imagen": "Detalle con los distintos colores"
-      },
-      {
-        "pieza": "Diapositiva 5",
-        "texto": "📅 Los colores se ven mejor entre junio y noviembre, aproximadamente.",
-        "imagen": "Calendario sobre foto del río"
-      },
-      {
-        "pieza": "Diapositiva 6",
-        "texto": "⚠️ Para protegerlo: solo se visita con guía y está prohibido usar bloqueador o repelente al bañarse.",
-        "imagen": "Turistas con guía en el sendero"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Ya lo conoces o está en tu lista? 👇 · Guarda este post 📌 y síguenos para más",
-        "imagen": "Vista aérea del río"
-      }
-    ],
-    "descripcion": "El río más hermoso del mundo está en Colombia 🇨🇴🌈 ¿Ya lo conoces? #cañocristales #colombia #mundoincreible"
+    "idea": "El río de los 5 colores: qué produce cada color, cómo se protege y en qué meses verlo (la promesa del final).",
+    "hashtags": "#cañocristales #lugaresincreibles #paisajesdecolombia #mundoincreible",
+    "descripcion": "En Colombia hay un río de cinco colores 🌈 Está en la Serranía de La Macarena, Meta, y su rojo no es el agua: es una planta acuática. Te contamos cuándo verlo en su mejor momento. ¿Ya lo conoces o está en tu lista?",
+    "reel": {
+      "titulo": "El río de los 5 colores",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-3s",
+          "visual": "Toma aérea de Caño Cristales con franjas rojas, amarillas y verdes en el agua",
+          "narracion": "En Colombia hay un río de cinco colores, pero el rojo no es agua.",
+          "pantalla": "El río de 5 colores 🌈"
+        },
+        {
+          "tiempo": "3-8s",
+          "visual": "Paisaje de la Serranía de La Macarena con el río serpenteando",
+          "narracion": "Se llama Caño Cristales, en la Serranía de La Macarena, Meta. Quédate, porque al final te digo cuándo verlo.",
+          "pantalla": "📍 La Macarena, Meta"
+        },
+        {
+          "tiempo": "8-13s",
+          "visual": "Primer plano de las plantas rojas bajo el agua cristalina, pegadas a las rocas",
+          "narracion": "El rojo es una planta acuática: la Macarenia clavigera, que crece pegada a las rocas.",
+          "pantalla": "❤️ Macarenia clavigera"
+        },
+        {
+          "tiempo": "13-19s",
+          "visual": "Secuencia rápida: arena amarilla, algas verdes, agua azul y rocas oscuras",
+          "narracion": "El amarillo es la arena, el verde son las algas, el azul es el agua y el negro, las rocas.",
+          "pantalla": "💛💚💙🖤 Arena, algas, agua"
+        },
+        {
+          "tiempo": "19-25s",
+          "visual": "Grupo de turistas caminando junto a un guía por las rocas del río",
+          "narracion": "Para protegerlo, solo se visita con guía y no se puede usar bloqueador ni repelente al bañarse.",
+          "pantalla": "⚠️ Solo con guía"
+        },
+        {
+          "tiempo": "25-30s",
+          "visual": "Calendario animado marcando de junio a noviembre sobre imagen del río brillante",
+          "narracion": "¿Y cuándo ir? Los colores se ven mejor entre junio y noviembre, aproximadamente.",
+          "pantalla": "📅 Junio a noviembre"
+        },
+        {
+          "tiempo": "30-35s",
+          "visual": "Persona contemplando el río de colores al atardecer",
+          "narracion": "¿Ya lo conoces o está en tu lista? Etiqueta a la persona con quien irías.",
+          "pantalla": "¿Ya lo conoces? 👇"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-09 19:30": {
     "formato": "reel",
@@ -565,94 +655,118 @@
     "descripcion": "Plantas que comen animales 🌿🪰 ¿Tendrías una en casa? #plantascarnivoras #flora #mundoincreible"
   },
   "2026-12-10 19:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "🦣 Animal extinto",
     "tema": "Dodo",
-    "idea": "Cómo era y por qué desapareció en menos de 100 años tras la llegada del ser humano.",
-    "hashtags": "#animalesextintos #prehistoria #historia #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "EL DODO: DESAPARECIÓ EN MENOS DE 100 AÑOS 🦤",
-        "imagen": "Ilustración del dodo"
-      },
-      {
-        "pieza": "Diapositiva 2",
-        "texto": "📍 Vivía solo en la isla Mauricio, en el océano Índico. Medía alrededor de 1 metro y no podía volar.",
-        "imagen": "Dodo junto a la silueta de una persona"
-      },
-      {
-        "pieza": "Diapositiva 3",
-        "texto": "Nunca había visto humanos, así que no les tenía miedo.",
-        "imagen": "Ilustración de marineros y dodos"
-      },
-      {
-        "pieza": "Diapositiva 4",
-        "texto": "Los marineros llegaron en 1598. Además de cazarlo, trajeron ratas, cerdos y monos que se comían sus huevos.",
-        "imagen": "Barco antiguo llegando a la isla"
-      },
-      {
-        "pieza": "Diapositiva 5",
-        "texto": "El último avistamiento confirmado fue en el siglo XVII.",
-        "imagen": "Grabado antiguo del dodo"
-      },
-      {
-        "pieza": "Diapositiva 6",
-        "texto": "🐦 Su pariente vivo más cercano es la paloma de Nicobar.",
-        "imagen": "Paloma de Nicobar con plumas brillantes"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Qué animal extinto te gustaría que volviera? 👇",
-        "imagen": "Fondo con logo"
-      }
-    ],
-    "descripcion": "El dodo: la historia de una extinción muy rápida 🦤 #dodo #animalesextintos #mundoincreible"
+    "idea": "Cómo era el dodo y por qué desapareció en menos de 100 años tras la llegada del ser humano, con la sorpresa final de su pariente vivo más cercano: la paloma de Nicobar.",
+    "hashtags": "#dodo #animalesextintos #islamauricio #mundoincreible",
+    "descripcion": "🦤 Este pájaro desapareció en menos de 100 años después de conocer al ser humano. El dodo vivía solo en la isla Mauricio, no podía volar y no le tenía miedo a nadie. Y su pariente vivo más cercano te va a sorprender. ¿Qué animal extinto te gustaría que volviera?",
+    "reel": {
+      "titulo": "El dodo: desapareció en menos de 100 años 🦤",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Ilustración realista de un dodo caminando por una playa tropical",
+          "narracion": "Este pájaro desapareció en menos de cien años después de conocer al ser humano.",
+          "pantalla": "Extinto en <100 años 🦤"
+        },
+        {
+          "tiempo": "4-9s",
+          "visual": "Primer plano ilustrado del dodo, pico grande y curvo",
+          "narracion": "Es el dodo. Y quédate, porque su pariente vivo más cercano te va a sorprender.",
+          "pantalla": "El dodo 🦤"
+        },
+        {
+          "tiempo": "9-15s",
+          "visual": "Mapa del océano Índico señalando la isla Mauricio; luego dodo junto a una escala de 1 metro",
+          "narracion": "Vivía solo en la isla Mauricio, en el océano Índico. Medía cerca de un metro y no podía volar.",
+          "pantalla": "📍 Isla Mauricio"
+        },
+        {
+          "tiempo": "15-19s",
+          "visual": "Ilustración de un dodo tranquilo acercándose a una persona sin huir",
+          "narracion": "Nunca había visto humanos. Por eso no les tenía ningún miedo.",
+          "pantalla": "Sin miedo a humanos 😶"
+        },
+        {
+          "tiempo": "19-26s",
+          "visual": "Barco antiguo llegando a la isla; ilustración de ratas y cerdos cerca de un nido",
+          "narracion": "En 1598 llegaron los marineros. Lo cazaron, y trajeron ratas, cerdos y monos que se comían sus huevos.",
+          "pantalla": "1598: llegan barcos ⛵"
+        },
+        {
+          "tiempo": "26-34s",
+          "visual": "Dodo desvaneciéndose en la ilustración; transición a una paloma de Nicobar con plumas verdes iridiscentes",
+          "narracion": "En el siglo diecisiete se vio por última vez. Y su pariente vivo más cercano… es esta paloma: la paloma de Nicobar.",
+          "pantalla": "Paloma de Nicobar 🐦"
+        },
+        {
+          "tiempo": "34-38s",
+          "visual": "Collage de animales extintos: dodo, mamut, tigre de Tasmania",
+          "narracion": "¿Qué animal extinto te gustaría que volviera? Escríbelo en los comentarios.",
+          "pantalla": "¿Cuál volvería? 👇"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-11 12:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "⭐ Fecha especial",
     "tema": "Día Internacional de las Montañas: animales de altura",
-    "idea": "Cóndor andino, yak, leopardo de las nieves: viven a más de 4.000 m.",
-    "hashtags": "#efemerides #naturaleza #diamundial #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "ANIMALES QUE VIVEN DONDE CASI NO HAY OXÍGENO ⛰️",
-        "imagen": "Leopardo de las nieves en una roca"
-      },
-      {
-        "pieza": "Diapositiva 2",
-        "texto": "🦅 Cóndor andino: sus alas abiertas pueden medir más de 3 metros. Planea horas casi sin aletear.",
-        "imagen": "Cóndor volando sobre los Andes"
-      },
-      {
-        "pieza": "Diapositiva 3",
-        "texto": "🐂 Yak: vive en el Himalaya a más de 4.000 m. Su pelo largo lo protege del frío y tiene pulmones grandes.",
-        "imagen": "Yak en la nieve"
-      },
-      {
-        "pieza": "Diapositiva 4",
-        "texto": "🐆 Leopardo de las nieves: usa su cola larga como bufanda para dormir.",
-        "imagen": "Leopardo enrollado con su cola"
-      },
-      {
-        "pieza": "Diapositiva 5",
-        "texto": "🦙 Vicuña: su sangre capta el oxígeno mejor que la nuestra, y su lana es de las más finas del mundo.",
-        "imagen": "Vicuñas en el altiplano"
-      },
-      {
-        "pieza": "Diapositiva 6",
-        "texto": "🐐 Íbice: escala paredes casi verticales para lamer la sal de las rocas.",
-        "imagen": "Íbices en una pared de roca"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Cuál te sorprendió más? 👇 · Guarda este post 📌 y síguenos para más",
-        "imagen": "Paisaje de montaña"
-      }
-    ],
-    "descripcion": "Hoy es el Día Internacional de las Montañas ⛰️ Estos animales viven donde casi no hay oxígeno. #montañas #fauna #mundoincreible"
+    "idea": "Cóndor andino, yak, leopardo de las nieves, vicuña e íbice: animales que viven a gran altura, donde casi no hay oxígeno. El íbice escalador cierra como el más impresionante.",
+    "hashtags": "#diadelasmontanas #animalesdealtura #condorandino #naturaleza #mundoincreible",
+    "descripcion": "⛰️ Estos animales viven donde tú casi no podrías respirar. Hoy es el Día Internacional de las Montañas y te mostramos a los campeones de la altura, del cóndor andino al íbice escalador. ¿Cuál te sorprendió más?",
+    "reel": {
+      "titulo": "Animales que viven donde casi no hay oxígeno",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Picos nevados a gran altura, viento y nubes pasando rápido",
+          "narracion": "Estos animales viven donde tú casi no podrías respirar.",
+          "pantalla": "Donde casi no hay aire ⛰️"
+        },
+        {
+          "tiempo": "4-9s",
+          "visual": "Panorámica de cordillera al amanecer",
+          "narracion": "Hoy es el Día Internacional de las Montañas. Y el último escala paredes casi verticales.",
+          "pantalla": "Día de las Montañas ⛰️"
+        },
+        {
+          "tiempo": "9-15s",
+          "visual": "Cóndor andino planeando con las alas totalmente abiertas sobre los Andes",
+          "narracion": "El cóndor andino: sus alas abiertas pueden medir más de tres metros. Planea horas casi sin aletear.",
+          "pantalla": "Cóndor: alas de +3 m 🦅"
+        },
+        {
+          "tiempo": "15-21s",
+          "visual": "Yak peludo caminando en la nieve del Himalaya",
+          "narracion": "El yak vive en el Himalaya, a más de cuatro mil metros. Pelo largo y pulmones grandes.",
+          "pantalla": "Yak: +4.000 metros 🐂"
+        },
+        {
+          "tiempo": "21-26s",
+          "visual": "Leopardo de las nieves acurrucado, envuelto con su cola larga",
+          "narracion": "El leopardo de las nieves usa su cola larga como bufanda para dormir.",
+          "pantalla": "Su cola es su bufanda 🐆"
+        },
+        {
+          "tiempo": "26-34s",
+          "visual": "Vicuñas en el altiplano y luego íbice trepando una pared de roca casi vertical",
+          "narracion": "La vicuña capta el oxígeno mejor que nosotros. Y el íbice escala paredes casi verticales solo para lamer la sal de las rocas.",
+          "pantalla": "Íbice: escalador extremo 🐐"
+        },
+        {
+          "tiempo": "34-39s",
+          "visual": "Collage de los cinco animales sobre fondo de montaña",
+          "narracion": "¿Cuál te sorprendió más? Escríbelo en los comentarios y guarda este video.",
+          "pantalla": "¿Cuál te sorprendió? 👇"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-11 19:30": {
     "formato": "reel",
@@ -699,64 +813,118 @@
     "descripcion": "Hoy es el Día Internacional de las Montañas ⛰️💧 Respira. #relajante #montañas #mundoincreible"
   },
   "2026-12-12 12:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "🏆 Top 5 / Récords",
     "tema": "Top 5 animales más rápidos",
-    "idea": "Halcón peregrino, guepardo, pez vela, berrendo, gacela.",
-    "hashtags": "#top5 #records #animales #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "LOS 5 ANIMALES MÁS RÁPIDOS DEL PLANETA ⚡",
-        "imagen": "Guepardo corriendo"
-      },
-      {
-        "pieza": "#5",
-        "texto": "🦌 Gacela: hasta unos 80 km/h y cambia de dirección en un instante.",
-        "imagen": "Gacela saltando"
-      },
-      {
-        "pieza": "#4",
-        "texto": "🦌 Berrendo: unos 88 km/h, y puede mantener la velocidad por kilómetros.",
-        "imagen": "Berrendo corriendo en la pradera"
-      },
-      {
-        "pieza": "#3",
-        "texto": "🐟 Pez vela: se estima que supera los 100 km/h en ráfagas cortas.",
-        "imagen": "Pez vela con la aleta abierta"
-      },
-      {
-        "pieza": "#2",
-        "texto": "🐆 Guepardo: unos 100–110 km/h. Pasa de 0 a 100 km/h en unos 3 segundos.",
-        "imagen": "Guepardo a toda velocidad"
-      },
-      {
-        "pieza": "#1",
-        "texto": "🦅 Halcón peregrino: más de 300 km/h en picada. ¡El animal más rápido del mundo!",
-        "imagen": "Halcón en picada"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Cuál te sorprendió más? 👇 · Guarda este post 📌 y síguenos para más",
-        "imagen": "Collage de los 5"
-      }
-    ],
-    "descripcion": "Los 5 animales más rápidos del planeta 🏆⚡ ¿Cuál es tu favorito? #top5 #animales #mundoincreible"
+    "idea": "Cuenta regresiva de los 5 animales más rápidos: gacela, berrendo, pez vela, guepardo y, en el número uno, el halcón peregrino, que supera los 300 km/h en picada.",
+    "hashtags": "#top5 #records #animales #animalesrapidos #mundoincreible",
+    "descripcion": "⚡ El animal más rápido del mundo NO es el guepardo. Te mostramos los 5 más veloces del planeta, y el número uno supera los 300 km/h. ¿Cuál te sorprendió más? Guarda este video 📌",
+    "reel": {
+      "titulo": "Los 5 animales más rápidos del planeta",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-3s",
+          "visual": "Guepardo corriendo a toda velocidad en la sabana, cámara lenta",
+          "narracion": "El animal más rápido del mundo no es el guepardo.",
+          "pantalla": "No es el guepardo ⚡"
+        },
+        {
+          "tiempo": "3-7s",
+          "visual": "Montaje veloz de los cinco animales con un contador del 5 al 1",
+          "narracion": "Cuenta regresiva de los cinco más veloces. Y el número uno te va a dejar sin palabras.",
+          "pantalla": "Top 5 más rápidos 🏆"
+        },
+        {
+          "tiempo": "7-12s",
+          "visual": "Gacela saltando y cambiando de dirección en la sabana africana",
+          "narracion": "Número cinco: la gacela. Hasta unos 80 km/h, y cambia de dirección en un instante.",
+          "pantalla": "5. Gacela: ~80 km/h"
+        },
+        {
+          "tiempo": "12-17s",
+          "visual": "Berrendo corriendo en una pradera abierta de Norteamérica",
+          "narracion": "Número cuatro: el berrendo. Unos 88 km/h… y aguanta esa velocidad por kilómetros.",
+          "pantalla": "4. Berrendo: ~88 km/h"
+        },
+        {
+          "tiempo": "17-22s",
+          "visual": "Pez vela con la aleta desplegada atravesando un cardumen en mar abierto",
+          "narracion": "Número tres: el pez vela. Se estima que supera los 100 km/h en ráfagas cortas.",
+          "pantalla": "3. Pez vela: +100 km/h 🐟"
+        },
+        {
+          "tiempo": "22-27s",
+          "visual": "Guepardo arrancando desde quieto y acelerando tras su presa",
+          "narracion": "Número dos: el guepardo. Pasa de cero a cien en unos tres segundos.",
+          "pantalla": "2. Guepardo: 0-100 en 3 s"
+        },
+        {
+          "tiempo": "27-36s",
+          "visual": "Halcón peregrino plegando las alas y lanzándose en picada desde el cielo",
+          "narracion": "Y el número uno: el halcón peregrino. ¡Más de 300 km/h en picada! ¿Cuál te sorprendió más? Guarda este video.",
+          "pantalla": "1. Halcón: +300 km/h 🦅"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-12 19:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "💬 Pregunta al público",
     "tema": "¿Selva, desierto, océano o montaña?",
-    "idea": "¿Dónde vivirías si fueras un animal? Pide comentarios.",
+    "idea": "Plantear al público que imagine despertar convertido en animal y elegir dónde viviría: selva, desierto, océano o montaña, mostrando cómo es la vida en cada uno, y pedir la respuesta en comentarios junto con el animal que sería.",
     "hashtags": "#comunidad #naturaleza #opina #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: SI FUERAS UN ANIMAL, ¿DÓNDE VIVIRÍAS? · 🌿 Selva · 🏜️ Desierto · 🌊 Océano · ⛰️ Montaña · Cuéntanos qué animal serías 👇",
-        "imagen": "Imagen dividida en 4 cuadros con cada paisaje"
-      }
-    ],
-    "descripcion": "Si fueras un animal, ¿dónde vivirías? 👇 #comunidad #naturaleza #mundoincreible"
+    "descripcion": "🌍 Si mañana despertaras convertido en animal, ¿dónde vivirías? Selva, desierto, océano o montaña: cada lugar tiene su magia y sus retos. Cuéntanos en comentarios tu elección y qué animal serías 👇",
+    "reel": {
+      "titulo": "Si fueras un animal, ¿dónde vivirías?",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-3s",
+          "visual": "Persona durmiendo que se transforma en animal, transición mágica a paisaje natural",
+          "narracion": "Si mañana despertaras convertido en animal, ¿dónde vivirías?",
+          "pantalla": "Si fueras un animal… 🤔"
+        },
+        {
+          "tiempo": "3-7s",
+          "visual": "Pantalla dividida en cuatro: selva, desierto, océano y montaña",
+          "narracion": "Piénsalo bien, que hay cuatro opciones… y la última tiene la mejor vista.",
+          "pantalla": "4 opciones 👀"
+        },
+        {
+          "tiempo": "7-12s",
+          "visual": "Selva lluviosa con guacamayas volando y monos en las ramas",
+          "narracion": "Selva: lluvia, colores y vecinos ruidosos como monos y guacamayas.",
+          "pantalla": "🌿 Selva"
+        },
+        {
+          "tiempo": "12-18s",
+          "visual": "Dunas doradas al atardecer y un camello caminando, luego noche estrellada",
+          "narracion": "Desierto: días ardientes, noches frías y animales expertos en ahorrar agua, como el camello.",
+          "pantalla": "🏜️ Desierto"
+        },
+        {
+          "tiempo": "18-23s",
+          "visual": "Bajo el mar: delfines, una tortuga marina y una ballena nadando",
+          "narracion": "Océano: sin paredes, rodeado de delfines, tortugas y ballenas.",
+          "pantalla": "🌊 Océano"
+        },
+        {
+          "tiempo": "23-29s",
+          "visual": "Cóndor de los Andes planeando sobre picos nevados",
+          "narracion": "Montaña: aire frío, picos nevados y el cóndor de los Andes planeando sobre ti.",
+          "pantalla": "⛰️ Montaña"
+        },
+        {
+          "tiempo": "29-35s",
+          "visual": "Collage final de los cuatro paisajes con los animales mirando a cámara",
+          "narracion": "¿Selva, desierto, océano o montaña? Escribe en comentarios dónde vivirías y qué animal serías.",
+          "pantalla": "¿Dónde vivirías? 👇"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-13 12:30": {
     "formato": "reel",
@@ -923,79 +1091,181 @@
     "descripcion": "El papá del año 🐒🤍 Este monito solo vive en Colombia. #titi #animalesbebes #mundoincreible"
   },
   "2026-12-15 12:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "💡 ¿Sabías que…?",
     "tema": "Los flamencos son rosados por lo que comen",
     "idea": "Nacen grises; el color viene de los camarones y algas de su dieta.",
-    "hashtags": "#sabiasque #datoscuriosos #animales #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: ¿SABÍAS QUE LOS FLAMENCOS NACEN GRISES? 🦩 · Su color rosa viene de las algas y pequeños crustáceos que comen · Si cambian de dieta, pierden el color · Por eso en los zoológicos les dan alimentos especiales",
-        "imagen": "Flamenco adulto rosado junto a una cría gris"
-      }
-    ],
-    "descripcion": "¿Sabías que los flamencos nacen grises? 🦩 #sabiasque #flamencos #mundoincreible"
+    "hashtags": "#sabiasque #datoscuriosos #animales #flamencos #mundoincreible",
+    "descripcion": "¿Sabías que los flamencos nacen grises? 🦩\nSu color rosa viene de las algas y pequeños crustáceos que comen. Si cambian de dieta, pierden el color, por eso en los zoológicos les dan alimentos especiales.\nSi fueras del color de tu comida favorita, ¿de qué color serías?",
+    "reel": {
+      "titulo": "¿Sabías que los flamencos nacen grises?",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-3s",
+          "visual": "Bandada de flamencos rosados en una laguna y, de golpe, un pollito gris peludo",
+          "narracion": "Los flamencos no nacen rosados. Nacen grises.",
+          "pantalla": "Nacen GRISES 🦩"
+        },
+        {
+          "tiempo": "3-9s",
+          "visual": "Flamenco adulto agachando la cabeza para comer en el agua",
+          "narracion": "Y su color depende de algo que tú haces todos los días: comer. Lo último te va a sorprender.",
+          "pantalla": "Todo está en la comida"
+        },
+        {
+          "tiempo": "9-13s",
+          "visual": "Pollitos de flamenco grises caminando junto a sus padres",
+          "narracion": "Los pollitos salen del huevo con plumas grises o blanquitas.",
+          "pantalla": "Pollitos grises 🐣"
+        },
+        {
+          "tiempo": "13-20s",
+          "visual": "Agua rosada con algas y pequeños crustáceos vistos de cerca",
+          "narracion": "El rosa llega con su comida: algas y pequeños crustáceos llenos de pigmentos llamados carotenoides.",
+          "pantalla": "Algas + crustáceos 🦐"
+        },
+        {
+          "tiempo": "20-24s",
+          "visual": "Flamencos de rosa intenso junto a otros más pálidos",
+          "narracion": "Mientras más pigmento comen, más intenso es su rosa.",
+          "pantalla": "Más comida, más rosa"
+        },
+        {
+          "tiempo": "24-31s",
+          "visual": "Flamenco pálido en un zoológico y cuidador sirviéndoles alimento especial",
+          "narracion": "Y si cambian de dieta, pierden el color. Por eso en los zoológicos les dan alimentos especiales.",
+          "pantalla": "Sin su dieta = pálidos"
+        },
+        {
+          "tiempo": "31-36s",
+          "visual": "Flamenco parado en una pata mirando a la cámara",
+          "narracion": "Si fueras del color de tu comida favorita, ¿de qué color serías?",
+          "pantalla": "¿De qué color serías? 🎨"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-15 19:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "🏞️ Paisaje del día",
     "tema": "Lagos de Plitvice (Croacia)",
     "idea": "Foto del agua turquesa y las cascadas.",
-    "hashtags": "#paisajes #naturaleza #planetatierra #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Texto pequeño: Lagos de Plitvice, Croacia 🇭🇷 · 16 lagos conectados por cascadas · Su color cambia según los minerales y la luz del sol",
-        "imagen": "Foto de lagos turquesa con cascadas y pasarelas de madera"
-      }
-    ],
-    "descripcion": "Agua de este color existe 💙 Lagos de Plitvice, Croacia. #paisajes #croacia #mundoincreible"
+    "hashtags": "#paisajes #naturaleza #planetatierra #croacia #mundoincreible",
+    "descripcion": "Agua de este color existe 💙\nLos Lagos de Plitvice, en Croacia, son 16 lagos conectados por cascadas. Su color cambia según los minerales y la luz del sol.\nSi pudieras despertar mañana aquí, ¿con quién vendrías?",
+    "reel": {
+      "titulo": "Lagos de Plitvice: agua de este color existe",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Toma aérea de lagos turquesa rodeados de bosque verde",
+          "narracion": "Esta agua no tiene filtro. Este color existe de verdad.",
+          "pantalla": "Sin filtro 💙"
+        },
+        {
+          "tiempo": "4-9s",
+          "visual": "Pasarela de madera sobre agua cristalina con peces visibles",
+          "narracion": "Estás en los Lagos de Plitvice, en Croacia. Y quédate, que el final es lo más bonito.",
+          "pantalla": "Plitvice, Croacia 🇭🇷"
+        },
+        {
+          "tiempo": "9-13s",
+          "visual": "Vista de lagos escalonados, uno más alto que otro",
+          "narracion": "Son 16 lagos, uno más arriba que el otro.",
+          "pantalla": "16 lagos"
+        },
+        {
+          "tiempo": "13-18s",
+          "visual": "Cascadas cayendo de un lago al siguiente entre árboles",
+          "narracion": "Todos conectados por cascadas que caen de lago en lago.",
+          "pantalla": "Unidos por cascadas 💦"
+        },
+        {
+          "tiempo": "18-23s",
+          "visual": "Agua cambiando de turquesa a verde y azul profundo en distintos puntos",
+          "narracion": "Su agua pasa del turquesa al verde y al azul.",
+          "pantalla": "Turquesa, verde, azul"
+        },
+        {
+          "tiempo": "23-31s",
+          "visual": "El mismo lago en la mañana y en la tarde, con la luz del sol cambiando el color",
+          "narracion": "¿El truco? Los minerales del agua y la luz del sol. Por eso el mismo lago cambia de color según la hora.",
+          "pantalla": "Minerales + sol ☀️"
+        },
+        {
+          "tiempo": "31-36s",
+          "visual": "Cascada principal al atardecer con bruma suave",
+          "narracion": "Si pudieras despertar mañana aquí, ¿con quién vendrías? Etiquétalo.",
+          "pantalla": "¿Con quién vendrías? 💙"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-16 12:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "🌍 Lugar increíble",
     "tema": "Salar de Uyuni (Bolivia)",
     "idea": "El espejo natural más grande del mundo en temporada de lluvias.",
-    "hashtags": "#lugaresincreibles #viajes #paisajes #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "EL ESPEJO MÁS GRANDE DEL MUNDO ✨",
-        "imagen": "Salar inundado reflejando el cielo"
-      },
-      {
-        "pieza": "Diapositiva 2",
-        "texto": "📍 Salar de Uyuni, Bolivia. Es el desierto de sal más grande del planeta: unos 10.000 km².",
-        "imagen": "Vista aérea del salar"
-      },
-      {
-        "pieza": "Diapositiva 3",
-        "texto": "🪞 En temporada de lluvias (aprox. enero a abril), una capa fina de agua lo convierte en un espejo gigante.",
-        "imagen": "Persona caminando sobre el reflejo"
-      },
-      {
-        "pieza": "Diapositiva 4",
-        "texto": "⛰️ Está a más de 3.600 metros de altura.",
-        "imagen": "Montañas al fondo del salar"
-      },
-      {
-        "pieza": "Diapositiva 5",
-        "texto": "🔋 Bajo su sal hay una de las mayores reservas de litio del mundo, el material de las baterías.",
-        "imagen": "Pozas de salmuera de colores"
-      },
-      {
-        "pieza": "Diapositiva 6",
-        "texto": "🏨 Hay hoteles construidos con bloques de sal.",
-        "imagen": "Interior de un hotel de sal"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Irías? Etiqueta con quién 👇 · Guarda este post 📌 y síguenos para más",
-        "imagen": "Atardecer en el salar"
-      }
-    ],
-    "descripcion": "El espejo más grande del mundo está en Bolivia 🇧🇴✨ ¿Irías? #uyuni #bolivia #mundoincreible"
+    "hashtags": "#salardeuyuni #bolivia #lugaresincreibles #paisajes #mundoincreible",
+    "descripcion": "🪞 Existe un lugar donde puedes caminar sobre el cielo.\nEs el Salar de Uyuni, en Bolivia: el desierto de sal más grande del planeta, que en temporada de lluvias se convierte en un espejo gigante.\n¿Irías? Etiqueta con quién.",
+    "reel": {
+      "titulo": "El espejo más grande del mundo ✨",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4 s",
+          "visual": "Persona caminando sobre el salar inundado, el cielo reflejado bajo sus pies",
+          "narracion": "Existe un lugar donde puedes caminar sobre el cielo.",
+          "pantalla": "Caminar sobre el cielo ☁️"
+        },
+        {
+          "tiempo": "4-9 s",
+          "visual": "Vista aérea del salar blanco infinito",
+          "narracion": "Es el Salar de Uyuni, en Bolivia. Y quédate, que lo último te va a sorprender.",
+          "pantalla": "📍 Salar de Uyuni, Bolivia"
+        },
+        {
+          "tiempo": "9-15 s",
+          "visual": "Llanura de sal blanca con patrones hexagonales hasta el horizonte",
+          "narracion": "Es el desierto de sal más grande del planeta: unos 10.000 kilómetros cuadrados.",
+          "pantalla": "10.000 km² de sal 🧂"
+        },
+        {
+          "tiempo": "15-21 s",
+          "visual": "Atardecer reflejado perfectamente en el agua del salar",
+          "narracion": "Entre enero y abril, una capa finita de agua lo convierte en un espejo gigante.",
+          "pantalla": "Un espejo gigante 🪞"
+        },
+        {
+          "tiempo": "21-26 s",
+          "visual": "Montañas andinas rodeando el salar, cielo muy azul",
+          "narracion": "Y está a más de 3.600 metros de altura. ¡Más alto que Bogotá!",
+          "pantalla": "+3.600 metros ⛰️"
+        },
+        {
+          "tiempo": "26-31 s",
+          "visual": "Piscinas de evaporación de salmuera, ilustración de una batería",
+          "narracion": "Bajo su sal hay una de las mayores reservas de litio del mundo, el material de las baterías.",
+          "pantalla": "Tesoro de litio 🔋"
+        },
+        {
+          "tiempo": "31-36 s",
+          "visual": "Interior de un hotel con paredes, mesas y camas de bloques de sal",
+          "narracion": "Y lo mejor: allí hay hoteles construidos con bloques de sal.",
+          "pantalla": "Hoteles de sal 🏨"
+        },
+        {
+          "tiempo": "36-40 s",
+          "visual": "Dos viajeros abrazados mirando el reflejo del cielo al anochecer",
+          "narracion": "¿Irías? Etiqueta a la persona con la que viajarías.",
+          "pantalla": "¿Con quién irías? 👇"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-16 19:30": {
     "formato": "reel",
@@ -1080,64 +1350,118 @@
     "descripcion": "Un árbol que \"sangra\" 🌳🩸 Solo existe en una isla. #sangrededragon #socotra #mundoincreible"
   },
   "2026-12-17 19:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "🦣 Animal extinto",
     "tema": "Tigre de Tasmania",
-    "idea": "El último murió en 1936; existe video real de él.",
-    "hashtags": "#animalesextintos #prehistoria #historia #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "NO ERA UN TIGRE… Y LO PERDIMOS EN 1936",
-        "imagen": "Foto antigua en blanco y negro del tilacino"
-      },
-      {
-        "pieza": "Diapositiva 2",
-        "texto": "Se llamaba tilacino. Tenía rayas como un tigre, pero era un marsupial, como el canguro.",
-        "imagen": "Comparación tilacino vs. tigre"
-      },
-      {
-        "pieza": "Diapositiva 3",
-        "texto": "👶 Las hembras llevaban a sus crías en una bolsa.",
-        "imagen": "Ilustración de hembra con su bolsa"
-      },
-      {
-        "pieza": "Diapositiva 4",
-        "texto": "😮 Podía abrir la boca muchísimo, mucho más que un perro.",
-        "imagen": "Foto histórica del tilacino bostezando"
-      },
-      {
-        "pieza": "Diapositiva 5",
-        "texto": "Se pagaban recompensas por cazarlo porque lo culpaban de atacar ovejas.",
-        "imagen": "Recorte de periódico antiguo"
-      },
-      {
-        "pieza": "Diapositiva 6",
-        "texto": "El último conocido murió en un zoológico de Tasmania en 1936. Hoy hay científicos intentando \"revivirlo\" con genética.",
-        "imagen": "Laboratorio / ADN"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Crees que deberían intentar revivirlo? 👇",
-        "imagen": "Fondo con logo"
-      }
-    ],
-    "descripcion": "El tigre de Tasmania no era un tigre 🐾 #tigredetasmania #animalesextintos #mundoincreible"
+    "idea": "El último tilacino murió en 1936 y existe video real de él. No era un tigre, sino un marsupial, y hoy hay científicos intentando revivirlo.",
+    "hashtags": "#tigredetasmania #tilacino #animalesextintos #mundoincreible",
+    "descripcion": "🐾 Existe video real de este animal… pero desapareció en 1936.\nSe llamaba tilacino: tenía rayas de tigre, pero era pariente del canguro. Hoy hay científicos intentando traerlo de vuelta.\n¿Crees que deberían intentar revivirlo?",
+    "reel": {
+      "titulo": "No era un tigre… y lo perdimos 🐾",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Imágenes de archivo en blanco y negro de un tilacino caminando en su jaula",
+          "narracion": "Este animal quedó grabado en video… pero desapareció para siempre.",
+          "pantalla": "Video real de 1930s 🎞️"
+        },
+        {
+          "tiempo": "4-9s",
+          "visual": "Primer plano del tilacino en archivo, mostrando sus rayas en el lomo",
+          "narracion": "Lo llamaban tigre de Tasmania. Pero no era un tigre. Y al final te cuento cómo lo quieren revivir.",
+          "pantalla": "No era un tigre 🐯❌"
+        },
+        {
+          "tiempo": "9-15s",
+          "visual": "Ilustración comparando un tilacino con un canguro",
+          "narracion": "Se llamaba tilacino. Tenía rayas como un tigre, pero era un marsupial, como el canguro.",
+          "pantalla": "Pariente del canguro 🦘"
+        },
+        {
+          "tiempo": "15-20s",
+          "visual": "Ilustración de una hembra de tilacino con una cría asomada en su bolsa",
+          "narracion": "Las hembras llevaban a sus crías en una bolsa.",
+          "pantalla": "Crías en una bolsa 👶"
+        },
+        {
+          "tiempo": "20-25s",
+          "visual": "Imagen de archivo del tilacino bostezando con la boca muy abierta",
+          "narracion": "Y podía abrir la boca muchísimo. Mucho más que un perro.",
+          "pantalla": "¡Qué bostezo! 😮"
+        },
+        {
+          "tiempo": "25-32s",
+          "visual": "Paisaje de praderas de Tasmania con ovejas y un zoológico antiguo en blanco y negro",
+          "narracion": "Lo culpaban de atacar ovejas y pagaban por cazarlo. El último conocido murió en un zoológico en 1936.",
+          "pantalla": "El último: 1936 🕯️"
+        },
+        {
+          "tiempo": "32-37s",
+          "visual": "Laboratorio con científicos y una animación de ADN girando",
+          "narracion": "Hoy hay científicos intentando revivirlo con genética.",
+          "pantalla": "¿Volverá? 🧬"
+        },
+        {
+          "tiempo": "37-40s",
+          "visual": "Imagen final del tilacino de archivo mirando a cámara",
+          "narracion": "¿Tú crees que deberían intentarlo? Cuéntame en los comentarios.",
+          "pantalla": "¿Sí o no? 👇"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-18 12:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "🎯 Juego: ¿Real o IA? / Encuentra",
     "tema": "Encuentra al animal camuflado",
-    "idea": "Foto difícil; revela la respuesta en las historias al día siguiente.",
-    "hashtags": "#realoia #reto #camuflaje #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: ¿PUEDES ENCONTRAR AL ANIMAL? 🔍 · Comenta cuántos segundos tardaste",
-        "imagen": "Foto de un nictibio (pájaro que parece rama) o un gecko cola de hoja sobre corteza"
-      }
-    ],
-    "descripcion": "¿Lo encontraste? 🔍 Comenta cuántos segundos tardaste. La respuesta, mañana en historias 👀 #reto #camuflaje #mundoincreible"
+    "idea": "Reto visual con cuenta regresiva sobre una foto difícil (ave pequeña camuflada en corteza), pista al final sin revelar la respuesta; se pide comentar cuántos segundos tardaron y la respuesta va mañana en historias.",
+    "hashtags": "#reto #camuflaje #encuentraelanimal #mundoincreible",
+    "descripcion": "🔍 Hay un animal escondido en esta foto… y te está mirando. ¿Lo encontraste? Comenta cuántos segundos tardaste. La respuesta, mañana en historias 👀",
+    "reel": {
+      "titulo": "¿PUEDES ENCONTRAR AL ANIMAL? 🔍",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Foto fija de corteza de árbol con un autillo (búho pequeño) perfectamente camuflado, sin marcar",
+          "narracion": "Hay un animal escondido en esta foto. Y te está mirando.",
+          "pantalla": "¿Ves al animal? 🔍"
+        },
+        {
+          "tiempo": "4-9s",
+          "visual": "Misma foto con zoom lento y un temporizador de 10 segundos que aparece",
+          "narracion": "Tienes diez segundos. Y si no lo ves, al final te doy una pista.",
+          "pantalla": "Tienes 10 segundos ⏱️"
+        },
+        {
+          "tiempo": "9-15s",
+          "visual": "Cuenta regresiva sobre la foto, recorriendo distintas zonas de la corteza",
+          "narracion": "Su superpoder es el camuflaje: copia los colores y las texturas de lo que lo rodea.",
+          "pantalla": "Su superpoder: camuflaje"
+        },
+        {
+          "tiempo": "15-20s",
+          "visual": "La cuenta regresiva llega a cero sobre la foto",
+          "narracion": "Así se esconde de los depredadores… y también de sus presas.",
+          "pantalla": "¡Se acabó el tiempo! ⏰"
+        },
+        {
+          "tiempo": "20-26s",
+          "visual": "La foto se oscurece levemente en la mitad de abajo, dejando visible la parte de arriba",
+          "narracion": "Pista: busca en la mitad de arriba. Fíjate en dos puntitos que no se mueven.",
+          "pantalla": "Pista: mira arriba 👀"
+        },
+        {
+          "tiempo": "26-32s",
+          "visual": "La foto completa de nuevo, sin revelar al animal",
+          "narracion": "¿Lo encontraste? Comenta cuántos segundos tardaste. La respuesta, mañana en historias.",
+          "pantalla": "¿Cuántos segundos? 👇"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-18 19:30": {
     "formato": "reel",
@@ -1184,64 +1508,112 @@
     "descripcion": "Lluvia en la Amazonía 🌧️🌿 Ponte audífonos. #relajante #amazonas #mundoincreible"
   },
   "2026-12-19 12:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "🏆 Top 5 / Récords",
     "tema": "Top 5 animales más venenosos",
-    "idea": "Medusa caja, rana dardo dorada, taipán, pez piedra, cono geográfico.",
-    "hashtags": "#top5 #records #animales #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "LOS 5 ANIMALES MÁS VENENOSOS DEL MUNDO ☠️",
-        "imagen": "Rana dorada sobre hoja"
-      },
-      {
-        "pieza": "#5",
-        "texto": "🐌 Caracol cono geográfico: dispara un \"arpón\" con veneno. No existe antídoto.",
-        "imagen": "Caracol cono en la arena"
-      },
-      {
-        "pieza": "#4",
-        "texto": "🐟 Pez piedra: el pez más venenoso. Se camufla como una roca y sus espinas son peligrosísimas si lo pisas.",
-        "imagen": "Pez piedra camuflado"
-      },
-      {
-        "pieza": "#3",
-        "texto": "🐍 Taipán del interior: la serpiente terrestre con el veneno más potente… pero es muy tímida.",
-        "imagen": "Taipán en el desierto australiano"
-      },
-      {
-        "pieza": "#2",
-        "texto": "🐸 Rana dorada dardo venenosa: vive en Colombia 🇨🇴. Su piel tiene veneno suficiente para matar a varias personas.",
-        "imagen": "Rana dorada en primer plano"
-      },
-      {
-        "pieza": "#1",
-        "texto": "🪼 Medusa caja (avispa de mar): su veneno puede matar a una persona en minutos.",
-        "imagen": "Medusa caja transparente"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Cuál te da más miedo? 👇 · Guarda este post 📌 y síguenos para más",
-        "imagen": "Collage de los 5"
-      }
-    ],
-    "descripcion": "Los 5 animales más venenosos del mundo ☠️ ¿Sabías que uno vive en Colombia? #top5 #venenosos #mundoincreible"
+    "idea": "Cuenta regresiva de los 5 animales más venenosos: caracol cono geográfico, pez piedra, taipán del interior, rana dorada dardo venenosa (Colombia) y medusa caja.",
+    "hashtags": "#top5 #records #animales #venenosos #mundoincreible",
+    "descripcion": "☠️ Uno de los 5 animales más venenosos del mundo vive en Colombia. Del caracol cono a la medusa caja: belleza y peligro en la naturaleza. ¿Cuál te da más miedo? Guarda este Reel 📌",
+    "reel": {
+      "titulo": "Los 5 animales más venenosos",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Montaje rápido: rana dorada, medusa transparente, serpiente",
+          "narracion": "Uno de los cinco animales más venenosos del mundo vive en Colombia.",
+          "pantalla": "Top 5 venenosos ☠️"
+        },
+        {
+          "tiempo": "4-10s",
+          "visual": "Caracol cono geográfico en el fondo marino sacando su arpón",
+          "narracion": "Número cinco: el caracol cono geográfico. Dispara un arpón con veneno. Y quédate, que falta el colombiano.",
+          "pantalla": "5. Caracol cono 🐌"
+        },
+        {
+          "tiempo": "10-16s",
+          "visual": "Pez piedra camuflado entre rocas del arrecife",
+          "narracion": "Número cuatro: el pez piedra. Es el pez más venenoso y parece una roca cualquiera.",
+          "pantalla": "4. Pez piedra 🐟"
+        },
+        {
+          "tiempo": "16-22s",
+          "visual": "Taipán del interior en el desierto australiano",
+          "narracion": "Número tres: el taipán del interior. La serpiente terrestre más venenosa… pero es muy tímida.",
+          "pantalla": "3. Taipán 🐍"
+        },
+        {
+          "tiempo": "22-29s",
+          "visual": "Rana dorada dardo venenosa sobre hojas húmedas de selva",
+          "narracion": "Número dos: la rana dorada dardo venenosa, del Pacífico colombiano. Su piel tiene veneno para varias personas.",
+          "pantalla": "2. Rana dorada 🇨🇴🐸"
+        },
+        {
+          "tiempo": "29-34s",
+          "visual": "Medusa caja flotando, tentáculos largos y transparentes",
+          "narracion": "Y número uno: la medusa caja. Su veneno puede matar a una persona en minutos.",
+          "pantalla": "1. Medusa caja 🪼"
+        },
+        {
+          "tiempo": "34-38s",
+          "visual": "Collage de los cinco animales",
+          "narracion": "¿Cuál te da más miedo? Escríbelo en comentarios.",
+          "pantalla": "¿Cuál te asusta más? 👇"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-19 19:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "💬 Pregunta al público",
     "tema": "¿Qué animal te da más miedo?",
-    "idea": "Imagen con 4 opciones; pide votar en comentarios.",
-    "hashtags": "#comunidad #naturaleza #opina #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: ¿QUÉ ANIMAL TE DA MÁS MIEDO? · 1️⃣ Tiburón · 2️⃣ Araña · 3️⃣ Serpiente · 4️⃣ Cocodrilo · Vota con el número 👇",
-        "imagen": "Cuadrícula de 4 fotos numeradas"
-      }
-    ],
-    "descripcion": "Sé sincero 😅👇 #comunidad #animales #mundoincreible"
+    "idea": "Presentar 4 opciones (tiburón, araña, serpiente, cocodrilo) con un dato curioso cada una y pedir votar con el número en comentarios.",
+    "hashtags": "#comunidad #naturaleza #opina #animales #mundoincreible",
+    "descripcion": "😅 Sé sincero: ¿cuál de estos cuatro te quita el sueño? Tiburón, araña, serpiente o cocodrilo. Vota con el número en comentarios y mira qué gana. 👇",
+    "reel": {
+      "titulo": "¿Qué animal te da más miedo?",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Pantalla dividida en 4: tiburón, araña, serpiente, cocodrilo",
+          "narracion": "Sé sincero: uno de estos cuatro animales te pone los pelos de punta.",
+          "pantalla": "¿Cuál te da miedo? 😱"
+        },
+        {
+          "tiempo": "4-10s",
+          "visual": "Tiburón nadando en aguas azules",
+          "narracion": "Uno: el tiburón. Hay más de quinientas especies, y la mayoría no son peligrosas. Ojo, que el último es el más antiguo.",
+          "pantalla": "1️⃣ Tiburón 🦈"
+        },
+        {
+          "tiempo": "10-16s",
+          "visual": "Araña tejiendo su telaraña con rocío",
+          "narracion": "Dos: la araña. Casi todas son inofensivas para nosotros, y se comen muchos insectos.",
+          "pantalla": "2️⃣ Araña 🕷️"
+        },
+        {
+          "tiempo": "16-22s",
+          "visual": "Serpiente deslizándose entre hojas",
+          "narracion": "Tres: la serpiente. La mayoría prefiere huir antes que atacar.",
+          "pantalla": "3️⃣ Serpiente 🐍"
+        },
+        {
+          "tiempo": "22-29s",
+          "visual": "Cocodrilo saliendo lentamente del agua",
+          "narracion": "Y cuatro: el cocodrilo. Sus antepasados ya vivían en la época de los dinosaurios.",
+          "pantalla": "4️⃣ Cocodrilo 🐊"
+        },
+        {
+          "tiempo": "29-34s",
+          "visual": "Las 4 opciones numeradas en pantalla",
+          "narracion": "¿Cuál te da más miedo? Vota con el número en comentarios.",
+          "pantalla": "Vota con el número 👇"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-20 12:30": {
     "formato": "reel",
@@ -1326,49 +1698,61 @@
     "descripcion": "Por qué no debes tocar las alas de una mariposa 🦋🔬 #mariposas #microscopio #mundoincreible"
   },
   "2026-12-21 12:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "⭐ Fecha especial",
     "tema": "Solsticio de invierno: animales que hibernan",
-    "idea": "Oso, marmota, erizo, murciélago: cómo sobreviven meses sin comer.",
-    "hashtags": "#efemerides #naturaleza #diamundial #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "ANIMALES QUE DUERMEN TODO EL INVIERNO ❄️😴",
-        "imagen": "Marmota dormida enrollada"
-      },
-      {
-        "pieza": "Diapositiva 2",
-        "texto": "🐻 Oso: pasa meses en su guarida sin comer, beber ni ir al baño.",
-        "imagen": "Oso en su cueva"
-      },
-      {
-        "pieza": "Diapositiva 3",
-        "texto": "🐿️ Marmota: su corazón baja de unos 80 latidos por minuto a solo unos 5.",
-        "imagen": "Marmota dormida"
-      },
-      {
-        "pieza": "Diapositiva 4",
-        "texto": "🦇 Murciélago: cuelga inmóvil en cuevas y baja su temperatura casi a la del ambiente.",
-        "imagen": "Murciélagos colgando en una cueva"
-      },
-      {
-        "pieza": "Diapositiva 5",
-        "texto": "🐿️ Ardilla ártica: su cuerpo puede bajar a menos de 0 °C sin congelarse.",
-        "imagen": "Ardilla ártica en la tundra"
-      },
-      {
-        "pieza": "Diapositiva 6",
-        "texto": "🐸 Rana de bosque: se congela casi por completo… y en primavera se descongela y vuelve a saltar.",
-        "imagen": "Rana cubierta de escarcha"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Tú también hibernarías? 😴👇 · Guarda este post 📌 y síguenos para más",
-        "imagen": "Paisaje nevado"
-      }
-    ],
-    "descripcion": "Hoy empieza el invierno en el norte ❄️ Así sobreviven estos animales. #hibernacion #animales #mundoincreible"
+    "idea": "Oso, marmota, murciélago, ardilla ártica y rana de bosque: cómo sobreviven meses de invierno sin comer, con la rana que se congela y revive como cierre.",
+    "hashtags": "#hibernacion #solsticiodeinvierno #animales #mundoincreible",
+    "descripcion": "❄️ Hoy empieza el invierno en el norte… y ellos se van a dormir meses.\nUno baja su corazón a 5 latidos por minuto y otro se congela casi por completo… y revive.\n¿Tú también hibernarías todo el invierno? 😴",
+    "reel": {
+      "titulo": "Animales que duermen todo el invierno ❄️😴",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4 s",
+          "visual": "Oso pardo dormido dentro de una guarida cubierta de nieve",
+          "narracion": "Hay animales que pasan meses sin comer, sin beber… y sin ir al baño.",
+          "pantalla": "Meses sin comer 😴"
+        },
+        {
+          "tiempo": "4-9 s",
+          "visual": "Bosque nevado, nieve cayendo, sol bajo de invierno",
+          "narracion": "Hoy empieza el invierno en el norte. Mira cómo sobreviven… y el último parece magia.",
+          "pantalla": "❄️ Empieza el invierno"
+        },
+        {
+          "tiempo": "9-14 s",
+          "visual": "Oso negro acurrucado en su madriguera, respiración lenta",
+          "narracion": "El oso pasa meses en su guarida sin comer, beber ni ir al baño.",
+          "pantalla": "🐻 0 comida, 0 agua"
+        },
+        {
+          "tiempo": "14-19 s",
+          "visual": "Marmota enroscada durmiendo en su madriguera bajo tierra",
+          "narracion": "La marmota baja su corazón de unos 80 latidos por minuto a solo 5.",
+          "pantalla": "🐿️ De 80 a 5 latidos"
+        },
+        {
+          "tiempo": "19-27 s",
+          "visual": "Murciélagos colgados inmóviles en una cueva; luego ardilla ártica enroscada bajo la nieve",
+          "narracion": "El murciélago cuelga inmóvil y enfría su cuerpo casi como la cueva. Y la ardilla ártica baja de cero grados… sin congelarse.",
+          "pantalla": "🦇 Bajo 0 °C sin congelarse"
+        },
+        {
+          "tiempo": "27-34 s",
+          "visual": "Rana de bosque congelada entre hojas con escarcha; luego rana saltando en primavera",
+          "narracion": "Pero la rana de bosque se congela casi por completo. En primavera se descongela… y vuelve a saltar.",
+          "pantalla": "🐸 Se congela… y revive"
+        },
+        {
+          "tiempo": "34-40 s",
+          "visual": "Oso estirándose al salir de su guarida en primavera",
+          "narracion": "¿Tú también hibernarías todo el invierno? Guarda este video y etiqueta a tu amigo más dormilón.",
+          "pantalla": "¿Tú hibernarías? 😴👇"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-21 19:30": {
     "formato": "reel",
@@ -1409,79 +1793,181 @@
     "descripcion": "La foca bebé que engorda 2 kilos al día 🦭🤍 #focas #animalesbebes #mundoincreible"
   },
   "2026-12-22 12:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "💡 ¿Sabías que…?",
     "tema": "Los renos cambian el color de sus ojos",
     "idea": "Dorados en verano y azules en invierno para ver mejor en la oscuridad.",
-    "hashtags": "#sabiasque #datoscuriosos #animales #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: ¿SABÍAS QUE LOS RENOS CAMBIAN EL COLOR DE SUS OJOS? 🦌 · Dorados en verano ☀️ · Azules en invierno ❄️ · Así captan más luz en los largos inviernos oscuros del Ártico",
-        "imagen": "Dos fotos del ojo de reno: dorado y azul"
-      }
-    ],
-    "descripcion": "¿Sabías que los ojos de los renos cambian de color? 🦌👀 #sabiasque #renos #mundoincreible"
+    "hashtags": "#sabiasque #datoscuriosos #animales #renos #mundoincreible",
+    "descripcion": "🦌 Los renos tienen ojos dorados en verano… y azules en invierno.\nEs su truco para ver en los largos inviernos oscuros del Ártico. ¿Conocías este dato?",
+    "reel": {
+      "titulo": "¿Sabías que los renos cambian el color de sus ojos? 🦌",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Primer plano del ojo de un reno, transición de dorado a azul",
+          "narracion": "Este animal tiene ojos dorados en verano… y azules en invierno.",
+          "pantalla": "Ojos que cambian 👀"
+        },
+        {
+          "tiempo": "4-9s",
+          "visual": "Reno de pie en la tundra, mirando a cámara",
+          "narracion": "Es el reno. Y la razón es más ingeniosa de lo que crees; espera al final.",
+          "pantalla": "Es el reno 🦌"
+        },
+        {
+          "tiempo": "9-14s",
+          "visual": "Ilustración simple del ojo con una capa brillante al fondo que refleja la luz",
+          "narracion": "Detrás de sus ojos hay una capa que refleja la luz, como un espejo.",
+          "pantalla": "Un espejo en el ojo 🪞"
+        },
+        {
+          "tiempo": "14-20s",
+          "visual": "Renos pastando en la tundra verde bajo sol de medianoche",
+          "narracion": "En verano es dorada: devuelve mucha luz, ideal para los días sin fin del Ártico.",
+          "pantalla": "Verano: dorados ☀️"
+        },
+        {
+          "tiempo": "20-25s",
+          "visual": "Renos en paisaje nevado bajo cielo oscuro y azulado",
+          "narracion": "Pero en invierno el sol casi no sale. Entonces esa capa se vuelve azul.",
+          "pantalla": "Invierno: azules ❄️"
+        },
+        {
+          "tiempo": "25-31s",
+          "visual": "Reno caminando en la penumbra de la nieve, alerta",
+          "narracion": "El azul aprovecha mejor la poca luz que hay. Así ven en la oscuridad y detectan a sus depredadores.",
+          "pantalla": "Visión nocturna 🌙"
+        },
+        {
+          "tiempo": "31-35s",
+          "visual": "Reno levantando la cabeza entre la nieve",
+          "narracion": "¿Sabías este dato? Escribe sí o no en los comentarios.",
+          "pantalla": "¿Lo sabías? Sí o no 👇"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-22 19:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "🏞️ Paisaje del día",
     "tema": "Laponia nevada",
-    "idea": "Foto de paisaje invernal.",
-    "hashtags": "#paisajes #naturaleza #planetatierra #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Texto pequeño: Laponia, Finlandia 🇫🇮 · En pleno invierno hay semanas en las que el sol no sale",
-        "imagen": "Bosque de árboles cubiertos de nieve bajo cielo rosado"
-      }
-    ],
-    "descripcion": "Laponia en invierno ❄️ Un lugar de cuento. #paisajes #laponia #mundoincreible"
+    "idea": "Paisaje invernal de Laponia: en pleno invierno hay semanas en las que el sol no sale, pero el cielo se pinta de colores y aparecen las auroras.",
+    "hashtags": "#paisajes #naturaleza #planetatierra #laponia #mundoincreible",
+    "descripcion": "❄️ Imagina un lugar donde el sol no sale durante semanas.\nAsí es el invierno en Laponia, Finlandia: árboles convertidos en esculturas de nieve, cielos azules y auroras boreales. ¿Aguantarías semanas sin ver el sol?",
+    "reel": {
+      "titulo": "Laponia: donde el sol no sale en invierno ❄️",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Toma aérea de bosque nevado en penumbra azul",
+          "narracion": "Imagina un lugar donde el sol no sale durante semanas.",
+          "pantalla": "¿Semanas sin sol? 🌑"
+        },
+        {
+          "tiempo": "4-9s",
+          "visual": "Cabaña de madera entre pinos cubiertos de nieve, Laponia",
+          "narracion": "Existe, se llama Laponia, en Finlandia. Y lo más bonito llega al final.",
+          "pantalla": "Laponia, Finlandia 🇫🇮"
+        },
+        {
+          "tiempo": "9-15s",
+          "visual": "Horizonte nevado con resplandor tenue donde debería estar el sol",
+          "narracion": "En el extremo norte, en pleno invierno, el sol se queda escondido bajo el horizonte.",
+          "pantalla": "El sol no asoma ☀️❌"
+        },
+        {
+          "tiempo": "15-21s",
+          "visual": "Cielo de mediodía con tonos azules y rosados sobre la nieve",
+          "narracion": "Pero no es oscuridad total: al mediodía el cielo se pinta de azul y rosado por unas horas.",
+          "pantalla": "Cielos azul y rosa 🌅"
+        },
+        {
+          "tiempo": "21-26s",
+          "visual": "Árboles totalmente cubiertos de nieve con formas extrañas",
+          "narracion": "Los árboles quedan tan cubiertos de nieve que parecen esculturas.",
+          "pantalla": "Árboles escultura 🌲"
+        },
+        {
+          "tiempo": "26-32s",
+          "visual": "Auroras boreales verdes danzando sobre el bosque nevado",
+          "narracion": "Y de noche, si el cielo está despejado, bailan las auroras boreales.",
+          "pantalla": "Auroras boreales ✨"
+        },
+        {
+          "tiempo": "32-36s",
+          "visual": "Paisaje nevado bajo la aurora, toma amplia final",
+          "narracion": "¿Tú aguantarías semanas sin ver el sol? Cuéntanos en comentarios.",
+          "pantalla": "¿Aguantarías? 👇"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-23 12:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "🌍 Lugar increíble",
     "tema": "Los bosques nevados más bonitos del mundo",
-    "idea": "Hokkaido, Laponia, Montañas Rocosas, Selva Negra.",
-    "hashtags": "#lugaresincreibles #viajes #paisajes #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "5 BOSQUES NEVADOS QUE PARECEN DE CUENTO ❄️",
-        "imagen": "Bosque nevado al amanecer"
-      },
-      {
-        "pieza": "Diapositiva 2",
-        "texto": "🇯🇵 Monte Zao, Japón: los árboles cubiertos de hielo se llaman \"monstruos de nieve\".",
-        "imagen": "Árboles congelados con formas extrañas"
-      },
-      {
-        "pieza": "Diapositiva 3",
-        "texto": "🇫🇮 Laponia, Finlandia: bosques blancos bajo auroras boreales.",
-        "imagen": "Bosque con aurora"
-      },
-      {
-        "pieza": "Diapositiva 4",
-        "texto": "🇨🇦 Banff, Canadá: pinos nevados y lagos congelados en las Montañas Rocosas.",
-        "imagen": "Lago congelado con montañas"
-      },
-      {
-        "pieza": "Diapositiva 5",
-        "texto": "🇩🇪 Selva Negra, Alemania: el bosque que inspiró muchos cuentos de los hermanos Grimm.",
-        "imagen": "Bosque oscuro con nieve"
-      },
-      {
-        "pieza": "Diapositiva 6",
-        "texto": "🇯🇵 Hokkaido, Japón: una de las zonas con más nieve del mundo.",
-        "imagen": "Bosque de abedules nevados"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Cuál visitarías? 👇 · Guarda este post 📌 y síguenos para más",
-        "imagen": "Collage de los 5"
-      }
-    ],
-    "descripcion": "5 bosques nevados que parecen de cuento ❄️🌲 ¿Cuál visitarías? #bosques #nieve #mundoincreible"
+    "idea": "Recorrido por 5 bosques nevados que parecen de cuento: Monte Zao, Laponia, Banff, Selva Negra y Hokkaido, guardando el de más nieve para el final.",
+    "hashtags": "#lugaresincreibles #bosquesnevados #paisajes #viajes #mundoincreible",
+    "descripcion": "❄️ Estos 5 bosques nevados parecen sacados de un cuento.\nMonstruos de nieve en Japón, auroras en Finlandia y el bosque que inspiró a los hermanos Grimm. Guárdalo para tu lista de viajes 📌\n¿Cuál visitarías primero?",
+    "reel": {
+      "titulo": "5 bosques nevados que parecen de cuento",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Bosque cubierto de nieve con árboles blancos y nieve cayendo suavemente",
+          "narracion": "Estos bosques existen de verdad, pero parecen sacados de un cuento.",
+          "pantalla": "Bosques de cuento ❄️"
+        },
+        {
+          "tiempo": "4-7s",
+          "visual": "Vista aérea de un bosque nevado infinito",
+          "narracion": "Son cinco, y el último es uno de los lugares con más nieve del mundo.",
+          "pantalla": "Espera el último 👀"
+        },
+        {
+          "tiempo": "7-13s",
+          "visual": "Árboles cubiertos de hielo con formas extrañas en el Monte Zao, Japón",
+          "narracion": "Monte Zao, Japón. Sus árboles se cubren de hielo y les dicen monstruos de nieve.",
+          "pantalla": "🇯🇵 Monstruos de nieve"
+        },
+        {
+          "tiempo": "13-18s",
+          "visual": "Bosque blanco de Laponia bajo auroras boreales verdes",
+          "narracion": "Laponia, Finlandia. Bosques blancos iluminados por auroras boreales.",
+          "pantalla": "🇫🇮 Laponia + auroras"
+        },
+        {
+          "tiempo": "18-23s",
+          "visual": "Pinos nevados junto a un lago congelado en Banff, Montañas Rocosas",
+          "narracion": "Banff, Canadá. Pinos nevados y lagos congelados en las Montañas Rocosas.",
+          "pantalla": "🇨🇦 Banff, Canadá"
+        },
+        {
+          "tiempo": "23-28s",
+          "visual": "Bosque oscuro y nevado de la Selva Negra con una cabaña de madera",
+          "narracion": "Selva Negra, Alemania. El bosque que inspiró muchos cuentos de los hermanos Grimm.",
+          "pantalla": "🇩🇪 Bosque de los Grimm"
+        },
+        {
+          "tiempo": "28-33s",
+          "visual": "Bosque de Hokkaido sepultado bajo nieve muy profunda",
+          "narracion": "Y el prometido: Hokkaido, Japón. Una de las zonas con más nieve de todo el planeta.",
+          "pantalla": "🇯🇵 Hokkaido ❄️❄️"
+        },
+        {
+          "tiempo": "33-37s",
+          "visual": "Collage de los cinco bosques nevados",
+          "narracion": "¿Cuál visitarías tú? Escríbelo en los comentarios y etiqueta con quién irías.",
+          "pantalla": "¿Cuál visitarías? 👇"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-23 19:30": {
     "formato": "reel",
@@ -1528,94 +2014,118 @@
     "descripcion": "El unicornio sí existe… y vive en el mar 🦄🌊 #narval #oceano #mundoincreible"
   },
   "2026-12-24 12:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "⭐ Fecha especial",
     "tema": "Nochebuena: la flor de pascua",
     "idea": "La planta navideña es originaria de México; las \"flores\" rojas son hojas.",
-    "hashtags": "#efemerides #naturaleza #diamundial #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "LA FLOR DE NAVIDAD ESCONDE UN SECRETO 🌺",
-        "imagen": "Flor de pascua roja"
-      },
-      {
-        "pieza": "Diapositiva 2",
-        "texto": "🇲🇽 Es originaria de México. Los aztecas la llamaban cuetlaxóchitl.",
-        "imagen": "Flor de pascua silvestre en México"
-      },
-      {
-        "pieza": "Diapositiva 3",
-        "texto": "🔴 Lo rojo NO son pétalos: son hojas que cambian de color.",
-        "imagen": "Detalle de las hojas rojas"
-      },
-      {
-        "pieza": "Diapositiva 4",
-        "texto": "🟡 Las flores de verdad son esos puntitos amarillos del centro.",
-        "imagen": "Primer plano del centro amarillo"
-      },
-      {
-        "pieza": "Diapositiva 5",
-        "texto": "🌙 Para ponerse roja necesita noches largas, por eso florece en diciembre.",
-        "imagen": "Flor de pascua de noche"
-      },
-      {
-        "pieza": "Diapositiva 6",
-        "texto": "🌳 En la naturaleza puede ser un arbusto de varios metros de alto.",
-        "imagen": "Arbusto grande de flor de pascua"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¡Feliz Nochebuena! 🎄 ¿Tienes una en casa? 👇",
-        "imagen": "Flor de pascua con luces navideñas"
-      }
-    ],
-    "descripcion": "La flor de Navidad es mexicana 🇲🇽🌺 ¡Feliz Nochebuena! #flordepascua #navidad #mundoincreible"
+    "hashtags": "#flordepascua #nochebuena #plantas #navidad #mundoincreible",
+    "descripcion": "🌺 Lo rojo de la flor de Navidad no es una flor.\nEs una planta mexicana que los aztecas llamaban cuetlaxóchitl, y sus flores de verdad son diminutas. ¡Feliz Nochebuena! ¿Tienes una en casa?",
+    "reel": {
+      "titulo": "La flor de Navidad esconde un secreto",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Primer plano de una flor de pascua roja con luces navideñas",
+          "narracion": "Lo rojo de la flor de Navidad no es una flor.",
+          "pantalla": "No es una flor 🌺"
+        },
+        {
+          "tiempo": "4-8s",
+          "visual": "Varias flores de pascua en una sala decorada para Navidad",
+          "narracion": "Tiene varios secretos, y el último casi nadie lo conoce.",
+          "pantalla": "El último sorprende 🤯"
+        },
+        {
+          "tiempo": "8-13s",
+          "visual": "Paisaje de México con flores de pascua silvestres; ilustración azteca",
+          "narracion": "Es originaria de México. Los aztecas la llamaban cuetlaxóchitl.",
+          "pantalla": "🇲🇽 Cuetlaxóchitl"
+        },
+        {
+          "tiempo": "13-18s",
+          "visual": "Macro de las hojas rojas mostrando sus nervaduras",
+          "narracion": "Lo rojo no son pétalos: son hojas que cambian de color.",
+          "pantalla": "🔴 Son hojas"
+        },
+        {
+          "tiempo": "18-23s",
+          "visual": "Zoom a los botoncitos amarillos del centro de la planta",
+          "narracion": "Las flores de verdad son esos puntitos amarillos del centro.",
+          "pantalla": "🟡 La flor real"
+        },
+        {
+          "tiempo": "23-31s",
+          "visual": "Noche estrellada en transición a un arbusto gigante de flor de pascua en el campo",
+          "narracion": "Necesita noches largas para ponerse roja, por eso brilla en diciembre. Y en la naturaleza puede ser un arbusto de varios metros.",
+          "pantalla": "🌳 ¡Varios metros!"
+        },
+        {
+          "tiempo": "31-35s",
+          "visual": "Flor de pascua junto al pesebre y el árbol iluminado",
+          "narracion": "¡Feliz Nochebuena! ¿Tienes una en casa? Cuéntanos abajo.",
+          "pantalla": "¿Tienes una? 🎄👇"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-24 19:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "🦣 Animal extinto",
     "tema": "Mamut lanudo",
     "idea": "Convivió con humanos; los últimos vivieron hace unos 4.000 años.",
-    "hashtags": "#animalesextintos #prehistoria #historia #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "LOS MAMUTS VIVIERON HASTA DESPUÉS DE LAS PIRÁMIDES 🦣",
-        "imagen": "Mamut en la tundra"
-      },
-      {
-        "pieza": "Diapositiva 2",
-        "texto": "Los últimos vivieron en la isla Wrangel, en el Ártico, hasta hace unos 4.000 años.",
-        "imagen": "Mapa del Ártico con la isla marcada"
-      },
-      {
-        "pieza": "Diapositiva 3",
-        "texto": "Para entonces, la Gran Pirámide de Egipto ya estaba construida.",
-        "imagen": "Pirámide junto a un mamut (ilustración)"
-      },
-      {
-        "pieza": "Diapositiva 4",
-        "texto": "📏 Medía unos 3 metros, parecido a un elefante africano.",
-        "imagen": "Comparación de siluetas"
-      },
-      {
-        "pieza": "Diapositiva 5",
-        "texto": "🧥 Su pelo podía medir casi 1 metro. Tenía orejas y cola pequeñas para no perder calor.",
-        "imagen": "Detalle del pelaje"
-      },
-      {
-        "pieza": "Diapositiva 6",
-        "texto": "🧊 En Siberia se han encontrado mamuts congelados casi completos.",
-        "imagen": "Cría de mamut congelada en un museo"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Te gustaría ver uno vivo? 👇 · Guarda este post 📌 y síguenos para más",
-        "imagen": "Fondo con logo"
-      }
-    ],
-    "descripcion": "Los mamuts vivieron hasta después de las pirámides 🦣🤯 #mamut #animalesextintos #mundoincreible"
+    "hashtags": "#mamut #animalesextintos #prehistoria #mundoincreible",
+    "descripcion": "🦣 Cuando ya existía la Gran Pirámide, todavía había mamuts vivos.\nLos últimos sobrevivieron en una isla del Ártico hasta hace unos 4.000 años. ¿Te gustaría ver uno vivo?",
+    "reel": {
+      "titulo": "Los mamuts vivieron hasta después de las pirámides",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "La Gran Pirámide de Egipto en transición a un mamut caminando en la nieve",
+          "narracion": "Cuando ya existía la Gran Pirámide, todavía había mamuts vivos.",
+          "pantalla": "Mamuts + pirámides 🤯"
+        },
+        {
+          "tiempo": "4-8s",
+          "visual": "Paisaje helado de Siberia con viento y nieve",
+          "narracion": "Y en Siberia encontraron algo todavía más increíble. Quédate hasta el final.",
+          "pantalla": "Quédate al final 🧊"
+        },
+        {
+          "tiempo": "8-14s",
+          "visual": "Mapa del Ártico señalando la isla Wrangel; ilustración de mamuts en la tundra",
+          "narracion": "Los últimos vivieron en la isla Wrangel, en el Ártico, hasta hace unos cuatro mil años.",
+          "pantalla": "Hace 4.000 años"
+        },
+        {
+          "tiempo": "14-19s",
+          "visual": "Comparación de tamaño entre un mamut, un elefante africano y una persona",
+          "narracion": "Medían unos tres metros de alto, parecido a un elefante africano.",
+          "pantalla": "📏 Unos 3 metros"
+        },
+        {
+          "tiempo": "19-25s",
+          "visual": "Ilustración de cerca del pelaje largo, las orejas pequeñas y la cola corta",
+          "narracion": "Su pelo podía medir casi un metro. Y tenía orejas y cola pequeñas para no perder calor.",
+          "pantalla": "🧥 Pelo de casi 1 metro"
+        },
+        {
+          "tiempo": "25-30s",
+          "visual": "Científicos junto a una cría de mamut congelada en el hielo",
+          "narracion": "En el hielo de Siberia se han encontrado mamuts congelados casi completos.",
+          "pantalla": "🧊 Congelados enteros"
+        },
+        {
+          "tiempo": "30-34s",
+          "visual": "Mamut caminando bajo una aurora boreal",
+          "narracion": "¿Te gustaría ver uno vivo? Escríbelo y guarda este video.",
+          "pantalla": "¿Quieres ver uno? 👇📌"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-25 12:30": {
     "formato": "reel",
@@ -1706,64 +2216,118 @@
     "descripcion": "Silencio de Navidad ❄️🌲 #relajante #nieve #mundoincreible"
   },
   "2026-12-26 12:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "🏆 Top 5 / Récords",
     "tema": "Top 5 animales del frío extremo",
-    "idea": "Oso polar, pingüino emperador, zorro ártico, buey almizclero, foca de Weddell.",
-    "hashtags": "#top5 #records #animales #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "5 ANIMALES QUE AGUANTAN EL FRÍO EXTREMO ❄️",
-        "imagen": "Zorro ártico en la nieve"
-      },
-      {
-        "pieza": "#5",
-        "texto": "🦭 Foca de Weddell: el mamífero que vive más al sur. Usa sus dientes para mantener abiertos agujeros en el hielo.",
-        "imagen": "Foca asomando por un agujero en el hielo"
-      },
-      {
-        "pieza": "#4",
-        "texto": "🐂 Buey almizclero: su lana interna es mucho más abrigadora que la de oveja.",
-        "imagen": "Buey almizclero en tormenta de nieve"
-      },
-      {
-        "pieza": "#3",
-        "texto": "🦊 Zorro ártico: su pelaje es tan bueno que aguanta temperaturas extremas sin temblar.",
-        "imagen": "Zorro ártico enrollado"
-      },
-      {
-        "pieza": "#2",
-        "texto": "🐧 Pingüino emperador: soporta inviernos de −40 °C con vientos fortísimos.",
-        "imagen": "Colonia de pingüinos en tormenta"
-      },
-      {
-        "pieza": "#1",
-        "texto": "🐻‍❄️ Oso polar: su piel es negra y su pelo es transparente, aunque lo veamos blanco.",
-        "imagen": "Oso polar sobre el hielo"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Cuál te sorprendió más? 👇 · Guarda este post 📌 y síguenos para más",
-        "imagen": "Collage de los 5"
-      }
-    ],
-    "descripcion": "5 animales que viven donde tú no aguantarías ni un minuto ❄️ #top5 #frio #mundoincreible"
+    "idea": "Cuenta regresiva de 5 animales que aguantan el frío extremo: foca de Weddell, buey almizclero, zorro ártico, pingüino emperador y, de número 1, el oso polar con su piel negra y pelo transparente.",
+    "hashtags": "#top5 #records #animales #frio #mundoincreible",
+    "descripcion": "❄️ 5 animales que viven donde tú no aguantarías ni un minuto. Uno abre huecos en el hielo con los dientes y otro tiene el pelo transparente. ¿Cuál te sorprendió más? Guarda este video 📌",
+    "reel": {
+      "titulo": "5 animales que aguantan el frío extremo ❄️",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Paisaje polar con ventisca de nieve y hielo",
+          "narracion": "Estos 5 animales viven donde tú no aguantarías ni un minuto.",
+          "pantalla": "Frío extremo ❄️"
+        },
+        {
+          "tiempo": "4-11s",
+          "visual": "Foca de Weddell asomando la cabeza por un agujero en el hielo",
+          "narracion": "El número 1 te va a romper la cabeza. Número 5: la foca de Weddell, el mamífero que vive más al sur. Mantiene abiertos agujeros en el hielo… con los dientes.",
+          "pantalla": "#5 Foca de Weddell 🦭"
+        },
+        {
+          "tiempo": "11-16s",
+          "visual": "Buey almizclero con su pelaje largo en la tundra nevada",
+          "narracion": "Número 4: el buey almizclero. Su lana interna abriga mucho más que la de oveja.",
+          "pantalla": "#4 Buey almizclero 🐂"
+        },
+        {
+          "tiempo": "16-21s",
+          "visual": "Zorro ártico blanco caminando sobre la nieve",
+          "narracion": "Número 3: el zorro ártico. Su pelaje es tan bueno que aguanta frío extremo sin temblar.",
+          "pantalla": "#3 Zorro ártico 🦊"
+        },
+        {
+          "tiempo": "21-26s",
+          "visual": "Colonia de pingüinos emperador apiñados contra el viento",
+          "narracion": "Número 2: el pingüino emperador. Pasa inviernos de cuarenta grados bajo cero, con vientos fortísimos.",
+          "pantalla": "#2 Pingüino emperador 🐧"
+        },
+        {
+          "tiempo": "26-33s",
+          "visual": "Oso polar caminando; primer plano de su pelaje brillando al sol",
+          "narracion": "Y el número 1: el oso polar. Su piel es negra… y su pelo es transparente. Lo vemos blanco por cómo refleja la luz.",
+          "pantalla": "#1 Oso polar 🐻‍❄️"
+        },
+        {
+          "tiempo": "33-38s",
+          "visual": "Collage de los cinco animales en la nieve",
+          "narracion": "¿Cuál te sorprendió más? Cuéntame en comentarios y guarda este video.",
+          "pantalla": "¿Cuál te sorprendió? 👇"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-26 19:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "💬 Pregunta al público",
     "tema": "Comparte la naturaleza de tu ciudad",
-    "idea": "Pide fotos en comentarios para repostear las mejores.",
-    "hashtags": "#comunidad #naturaleza #opina #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: COMPARTE LA NATURALEZA DE TU CIUDAD 📸 · Sube tu foto en los comentarios · Las mejores aparecerán en nuestra página",
-        "imagen": "Collage de paisajes de varias ciudades o una cámara sobre un paisaje"
-      }
-    ],
-    "descripcion": "📸 Comparte en comentarios una foto de la naturaleza de tu ciudad. ¡Las mejores las publicaremos! #comunidad #naturaleza #mundoincreible"
+    "idea": "Mini historia de lo que vemos a diario sin notarlo (un guayacán, un cerro, un río, los pájaros del parque) para invitar a subir fotos en comentarios; las mejores se publicarán en la página.",
+    "hashtags": "#comunidad #naturaleza #opina #colombia #mundoincreible",
+    "descripcion": "📸 Pasas todos los días frente a algo increíble y quizás no lo has notado. Sube en comentarios una foto de la naturaleza de tu ciudad y dinos de dónde eres. ¡Las mejores las publicaremos! ¿Qué tiene de especial tu ciudad?",
+    "reel": {
+      "titulo": "Muéstranos la naturaleza de tu ciudad 📸",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Persona caminando por una calle de barrio, árbol florecido al fondo",
+          "narracion": "Tú pasas todos los días frente a algo increíble… y quizás no lo has notado.",
+          "pantalla": "Míralo bien 👀"
+        },
+        {
+          "tiempo": "4-9s",
+          "visual": "Cámara que se acerca lentamente a las flores del árbol",
+          "narracion": "Hoy queremos verlo. Y al final te digo cómo puede salir en nuestra página.",
+          "pantalla": "Quédate al final 📸"
+        },
+        {
+          "tiempo": "9-14s",
+          "visual": "Guayacán amarillo florecido en un parque de barrio",
+          "narracion": "Puede ser el guayacán florecido de tu barrio.",
+          "pantalla": "El árbol de tu barrio 🌳"
+        },
+        {
+          "tiempo": "14-20s",
+          "visual": "Montaje: cerro visto desde una ventana, un río, pájaros en un parque",
+          "narracion": "El cerro que ves desde la ventana, el río de tu pueblo o los pájaros del parque.",
+          "pantalla": "Cerros, ríos, aves 🐦"
+        },
+        {
+          "tiempo": "20-26s",
+          "visual": "Manos tomando una foto con el celular a un atardecer entre árboles",
+          "narracion": "Tómale una foto y súbela en los comentarios de este video. Dinos de qué ciudad eres.",
+          "pantalla": "Súbela en comentarios 📲"
+        },
+        {
+          "tiempo": "26-31s",
+          "visual": "Mosaico de fotos de paisajes publicadas en una página, apareciendo una a una",
+          "narracion": "Las mejores fotos las vamos a publicar aquí en Mundo Increíble.",
+          "pantalla": "¡Las publicamos! ⭐"
+        },
+        {
+          "tiempo": "31-36s",
+          "visual": "Atardecer sobre montañas y ciudad al fondo",
+          "narracion": "¿Qué tiene de increíble la naturaleza de tu ciudad? ¡Muéstranos!",
+          "pantalla": "¿De dónde eres? 👇"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-27 12:30": {
     "formato": "reel",
@@ -1924,69 +2488,175 @@
     "descripcion": "El papá que no come durante meses por su hijo 🐧🤍 #pinguinos #animalesbebes #mundoincreible"
   },
   "2026-12-29 12:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "💡 ¿Sabías que…?",
     "tema": "Hay árboles con más de 4.800 años",
-    "idea": "Pino \"Matusalén\" (EE. UU.): ya existía cuando se construían las pirámides.",
-    "hashtags": "#sabiasque #datoscuriosos #animales #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: ¿SABÍAS QUE HAY ÁRBOLES CON MÁS DE 4.800 AÑOS? 🌳 · El pino \"Matusalén\" vive en California, EE. UU. · Ya existía cuando se construían las pirámides de Egipto · Su ubicación exacta es secreta para protegerlo",
-        "imagen": "Pino longevo retorcido en la montaña (pino de Great Basin)"
-      }
-    ],
-    "descripcion": "Este árbol ya existía cuando se construían las pirámides 🌳🤯 #sabiasque #arboles #mundoincreible"
+    "idea": "Pino \"Matusalén\" (EE. UU.): ya existía cuando se construían las pirámides. Se promete un secreto al final: su ubicación exacta se oculta para protegerlo.",
+    "hashtags": "#sabiasque #datoscuriosos #arboles #mundoincreible",
+    "descripcion": "🌳 Este árbol ya existía cuando se construían las pirámides de Egipto.\nSe llama Matusalén, vive en las montañas de California y tiene más de 4.800 años. Su ubicación exacta es secreta para protegerlo.\nSi pudieras preguntarle algo, ¿qué le preguntarías?",
+    "reel": {
+      "titulo": "El árbol más viejo que las pirámides 🌳",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Pino retorcido y antiquísimo en una ladera rocosa al atardecer, transición a las pirámides de Egipto",
+          "narracion": "Este árbol ya estaba vivo cuando se construían las pirámides de Egipto.",
+          "pantalla": "Más viejo que las pirámides"
+        },
+        {
+          "tiempo": "4-9s",
+          "visual": "Acercamiento lento al tronco nudoso y plateado del pino",
+          "narracion": "Se llama Matusalén, y quédate hasta el final, porque su secreto es lo mejor.",
+          "pantalla": "Su nombre: Matusalén 🌳"
+        },
+        {
+          "tiempo": "9-14s",
+          "visual": "Panorámica de montañas áridas con pinos dispersos en California",
+          "narracion": "Es un pino que vive en las montañas de California, en Estados Unidos.",
+          "pantalla": "California, EE. UU. 🏔️"
+        },
+        {
+          "tiempo": "14-19s",
+          "visual": "Timelapse de nieve, sol y viento sobre un pino antiguo",
+          "narracion": "Tiene más de 4.800 años. Ha sobrevivido sequías, nevadas y vientos helados.",
+          "pantalla": "+4.800 años 🤯"
+        },
+        {
+          "tiempo": "19-24s",
+          "visual": "Detalle de las ramas cortas y las agujas del pino en un terreno seco y pedregoso",
+          "narracion": "Crece lentísimo, en un lugar seco y frío, y eso lo hace casi indestructible.",
+          "pantalla": "Lento pero eterno 🐢"
+        },
+        {
+          "tiempo": "24-30s",
+          "visual": "Mapa borroso con un signo de interrogación sobre el bosque",
+          "narracion": "¿El secreto? Nadie revela dónde está exactamente. Su ubicación se oculta para protegerlo.",
+          "pantalla": "Ubicación secreta 🤫"
+        },
+        {
+          "tiempo": "30-35s",
+          "visual": "Silueta del pino bajo un cielo estrellado",
+          "narracion": "Si pudieras preguntarle algo a este árbol, ¿qué le preguntarías? Te leo en comentarios.",
+          "pantalla": "¿Qué le preguntarías? 👇"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-29 19:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "🏞️ Paisaje del día",
     "tema": "Fiordos de Noruega",
-    "idea": "Foto de paisaje.",
-    "hashtags": "#paisajes #naturaleza #planetatierra #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Texto pequeño: Fiordos de Noruega 🇳🇴 · Valles tallados por glaciares que luego inundó el mar",
-        "imagen": "Fiordo con montañas verticales y agua quieta (p. ej., Geiranger)"
-      }
-    ],
-    "descripcion": "Fiordos de Noruega 🇳🇴 Esculpidos por glaciares. #paisajes #noruega #mundoincreible"
+    "idea": "Paisaje de los fiordos: valles tallados por glaciares que luego inundó el mar. Se promete un fiordo gigantesco al final (el Sognefjord).",
+    "hashtags": "#paisajes #naturaleza #planetatierra #noruega #mundoincreible",
+    "descripcion": "🇳🇴 Estas montañas no las talló un río, sino el hielo.\nLos fiordos de Noruega son valles excavados por glaciares que luego inundó el mar. El más largo mide unos 200 kilómetros.\n¿Te subirías a un barco para recorrerlo?",
+    "reel": {
+      "titulo": "Fiordos de Noruega: tallados por el hielo 🇳🇴",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Toma aérea de un fiordo noruego con paredes de roca altísimas y agua oscura",
+          "narracion": "Estas montañas no las talló un río, sino algo mucho más poderoso.",
+          "pantalla": "¿Quién talló esto? 🤔"
+        },
+        {
+          "tiempo": "4-9s",
+          "visual": "Dron avanzando entre acantilados verdes y cascadas que caen al agua",
+          "narracion": "Son los fiordos de Noruega. Y espera el final, porque hay uno gigantesco.",
+          "pantalla": "Fiordos de Noruega 🇳🇴"
+        },
+        {
+          "tiempo": "9-14s",
+          "visual": "Ilustración animada de un glaciar avanzando por un valle de montaña",
+          "narracion": "Hace miles de años, enormes glaciares bajaron por estos valles como lijas de hielo.",
+          "pantalla": "Lijas de hielo 🧊"
+        },
+        {
+          "tiempo": "14-19s",
+          "visual": "Paredes de roca casi verticales vistas desde el agua",
+          "narracion": "Excavaron la roca y dejaron valles profundos con paredes casi verticales.",
+          "pantalla": "Paredes de roca ⛰️"
+        },
+        {
+          "tiempo": "19-24s",
+          "visual": "Animación del hielo derritiéndose y el mar entrando al valle",
+          "narracion": "Cuando el hielo se derritió, el mar entró y los inundó.",
+          "pantalla": "Y llegó el mar 🌊"
+        },
+        {
+          "tiempo": "24-30s",
+          "visual": "Barco pequeño navegando en un fiordo enorme, se ve diminuto entre las montañas",
+          "narracion": "El más largo, el Sognefjord, mide unos 200 kilómetros y supera los mil metros de profundidad.",
+          "pantalla": "200 km de largo 🤯"
+        },
+        {
+          "tiempo": "30-35s",
+          "visual": "Atardecer dorado sobre el fiordo con reflejos en el agua",
+          "narracion": "¿Te subirías a un barco para recorrerlo? Cuéntame en comentarios.",
+          "pantalla": "¿Te subirías? 🚢👇"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-30 12:30": {
-    "formato": "carrusel",
+    "formato": "reel",
     "serie": "⭐ Fecha especial",
     "tema": "Las 10 publicaciones favoritas del año",
-    "idea": "Recopilación con las de más alcance en 2026.",
-    "hashtags": "#efemerides #naturaleza #diamundial #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "SUS 10 PUBLICACIONES FAVORITAS DE 2026 💚",
-        "imagen": "Collage de las 10 publicaciones"
-      },
-      {
-        "pieza": "#10 a #6",
-        "texto": "Una diapositiva por publicación: [imagen de la publicación] + \"#10 [nombre del tema]\"",
-        "imagen": "La imagen original de cada publicación"
-      },
-      {
-        "pieza": "#5 a #2",
-        "texto": "Igual: [imagen] + \"#5 [tema]\" … \"#2 [tema]\"",
-        "imagen": "La imagen original de cada publicación"
-      },
-      {
-        "pieza": "#1",
-        "texto": "🏆 LA FAVORITA DEL AÑO: [tema] · [número de reacciones o vistas]",
-        "imagen": "La publicación más vista con un marco dorado"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "Gracias por acompañarnos este año 💚 ¿Cuál fue tu favorita? 👇",
-        "imagen": "Logo de la página"
-      }
-    ],
-    "descripcion": "Sus 10 publicaciones favoritas de 2026 🌍💚 ¿Cuál fue la tuya? #findeaño #naturaleza #mundoincreible"
+    "idea": "Cuenta regresiva en video con las 10 publicaciones de más alcance en 2026, del #10 al #1, cerrando con agradecimiento y pidiendo a la gente que comente su favorita. Reemplazar los textos entre corchetes con los temas y cifras reales.",
+    "hashtags": "#findeaño #naturaleza #resumen2026 #mundoincreible",
+    "descripcion": "🏆 Ustedes eligieron: estas son sus 10 publicaciones favoritas de 2026.\nGracias por acompañarnos un año más descubriendo lo increíble de la naturaleza 💚\n¿Cuál fue tu favorita?",
+    "reel": {
+      "titulo": "Sus 10 favoritas de 2026 🌍💚",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Collage rápido de imágenes de las publicaciones del año pasando a toda velocidad",
+          "narracion": "Ustedes eligieron. Estas son las diez publicaciones que más amaron en 2026.",
+          "pantalla": "Sus 10 favoritas de 2026 💚"
+        },
+        {
+          "tiempo": "4-8s",
+          "visual": "Número 10 grande apareciendo sobre fondo de naturaleza",
+          "narracion": "Las contamos del diez al uno… y la número uno quizás no es la que imaginas.",
+          "pantalla": "¿Adivinas la #1? 🤔"
+        },
+        {
+          "tiempo": "8-14s",
+          "visual": "Imágenes de las publicaciones #10, #9 y #8 con su número encima",
+          "narracion": "Puestos diez, nueve y ocho: [tema #10], [tema #9] y [tema #8].",
+          "pantalla": "#10 · #9 · #8"
+        },
+        {
+          "tiempo": "14-20s",
+          "visual": "Imágenes de las publicaciones #7, #6 y #5 con su número encima",
+          "narracion": "Del siete al cinco: [tema #7], [tema #6] y [tema #5].",
+          "pantalla": "#7 · #6 · #5"
+        },
+        {
+          "tiempo": "20-26s",
+          "visual": "Imágenes de las publicaciones #4, #3 y #2 con su número encima",
+          "narracion": "Casi en la cima: [tema #4], [tema #3] y, en segundo lugar, [tema #2].",
+          "pantalla": "#4 · #3 · #2 🔥"
+        },
+        {
+          "tiempo": "26-32s",
+          "visual": "Imagen de la publicación ganadora con trofeo y confeti verde",
+          "narracion": "Y la favorita del año: [tema #1], con [número] reacciones. ¡Gracias por acompañarnos!",
+          "pantalla": "🏆 La favorita del año"
+        },
+        {
+          "tiempo": "32-36s",
+          "visual": "Paisaje natural al atardecer con el logo de Mundo Increíble",
+          "narracion": "¿Cuál fue tu favorita? Escríbela en los comentarios.",
+          "pantalla": "¿Cuál fue la tuya? 👇"
+        }
+      ]
+    },
+    "convertido": "antes carrusel"
   },
   "2026-12-30 19:30": {
     "formato": "reel",
@@ -2027,19 +2697,61 @@
     "descripcion": "La medusa que puede volver a ser joven 🪼♾️ #medusa #oceano #mundoincreible"
   },
   "2026-12-31 12:30": {
-    "formato": "imagen",
+    "formato": "reel",
     "serie": "⭐ Fecha especial",
     "tema": "Fin de año: ¿qué quieres ver en 2027?",
-    "idea": "Pregunta a la audiencia para generar comentarios e ideas.",
-    "hashtags": "#efemerides #naturaleza #diamundial #mundoincreible",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: ¿QUÉ QUIERES VER EN 2027? 🎆 · 🦎 Más animales raros · 🌊 Más océano · 🌍 Más lugares increíbles · 🌌 Más fenómenos naturales · Comenta tu opción 👇",
-        "imagen": "Fondo de paisaje nocturno con fuegos artificiales"
-      }
-    ],
-    "descripcion": "¿Qué quieres ver en 2027? Tus respuestas deciden el contenido 👇🎆 #findeaño #comunidad #mundoincreible"
+    "idea": "Encuesta a la audiencia con gancho directo: elegir entre animales raros, océano, lugares increíbles o fenómenos naturales para decidir el contenido de 2027.",
+    "hashtags": "#findeaño #naturaleza #comunidad #mundoincreible",
+    "descripcion": "🎆 Tú decides qué vas a ver en Mundo Increíble en 2027.\nAnimales raros, océano profundo, lugares increíbles o fenómenos naturales. ¿Cuál eliges? Comenta 1, 2, 3 o 4 y tus respuestas deciden el contenido.",
+    "reel": {
+      "titulo": "¿Qué quieres ver en 2027?",
+      "duracion": "35 s",
+      "escenas": [
+        {
+          "tiempo": "0-4s",
+          "visual": "Collage rápido de animales, océano, paisajes y auroras con fuegos artificiales",
+          "narracion": "Tú decides qué vas a ver aquí en 2027.",
+          "pantalla": "¿Qué quieres ver en 2027? 🎆"
+        },
+        {
+          "tiempo": "4-8s",
+          "visual": "Cuatro casillas numeradas apareciendo en pantalla",
+          "narracion": "Tenemos cuatro opciones. Y la última puede iluminar el cielo.",
+          "pantalla": "4 opciones 👀"
+        },
+        {
+          "tiempo": "8-13s",
+          "visual": "Axolote, pez gota y aye-aye en primer plano",
+          "narracion": "Uno: más animales raros. Criaturas que parecen de otro planeta.",
+          "pantalla": "1️⃣ Animales raros 🦎"
+        },
+        {
+          "tiempo": "13-18s",
+          "visual": "Profundidades del océano con medusas brillantes",
+          "narracion": "Dos: más océano. Todo lo que se esconde en lo más profundo.",
+          "pantalla": "2️⃣ Más océano 🌊"
+        },
+        {
+          "tiempo": "18-24s",
+          "visual": "Caño Cristales y el Salar de Uyuni reflejando el cielo",
+          "narracion": "Tres: lugares increíbles, como ríos de colores y desiertos de sal que parecen espejos.",
+          "pantalla": "3️⃣ Lugares increíbles 🌍"
+        },
+        {
+          "tiempo": "24-30s",
+          "visual": "Aurora boreal, rayos volcánicos y lluvia de estrellas",
+          "narracion": "Y cuatro: fenómenos naturales. Auroras, rayos volcánicos y lluvias de estrellas.",
+          "pantalla": "4️⃣ Fenómenos naturales 🌌"
+        },
+        {
+          "tiempo": "30-35s",
+          "visual": "Fuegos artificiales y las cuatro opciones en pantalla",
+          "narracion": "¿Cuál eliges? Comenta 1, 2, 3 o 4. ¡Feliz año nuevo!",
+          "pantalla": "Comenta tu opción 👇"
+        }
+      ]
+    },
+    "convertido": "antes imagen"
   },
   "2026-12-31 19:30": {
     "formato": "reel",

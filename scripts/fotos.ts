@@ -1,7 +1,6 @@
-// Fotos del tema: Claude decide qué buscar en cada diapositiva y se toman de Pixabay
+// Fotos del tema: la IA (Gemini, o Claude de respaldo) decide qué buscar en cada diapositiva y se toman de Pixabay
 // (fotos gratis, se pueden usar en redes sin dar crédito). Sin clave PIXABAY_KEY, se usan solo íconos.
-import Anthropic from "@anthropic-ai/sdk";
-import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
+import { pedirJSON } from "./ia";
 import { z } from "zod";
 
 export type Arte = { objeto?: string; busqueda: string; alternativas?: string[]; iconos: string[]; etiqueta: string | null; foto: string | null };
@@ -19,14 +18,7 @@ const ArteSchema = z.object({
 });
 
 export async function planearArte(pagina: string, descripcion: string, tema: string, diapos: { texto: string; imagen?: string; pieza?: string }[], paraVideo = false): Promise<Arte[]> {
-  const client = new Anthropic();
-  const r = await client.beta.messages.parse({
-    model: "claude-opus-5-5",
-    max_tokens: 4000,
-    betas: ["server-side-fallback-2026-07-01"],
-    fallbacks: "default",
-    output_config: { effort: "low", format: betaZodOutputFormat(ArteSchema) },
-    system: `Eres el diseñador gráfico de la página de Facebook "${pagina}". ${descripcion}
+  const r = await pedirJSON(ArteSchema, `Eres el diseñador gráfico de la página de Facebook "${pagina}". ${descripcion}
 Para cada diapositiva de una publicación decides:
 - objeto: UNA palabra en inglés, en singular, del objeto principal que tiene que verse en la foto (ej. "jar", "candle", "coat", "lantern"). La foto se descarta si no lo tiene.
 - busqueda: 2 a 4 palabras EN INGLÉS para buscar una foto en un banco de fotos gratis (Pixabay) que muestre exactamente lo que dice esa diapositiva (objetos concretos y visibles, nada abstracto). Ej.: "candle jar coarse salt", "woman beige coat outfit", "paper lantern candle". Nada de marcas ni personas famosas.
@@ -34,14 +26,10 @@ Para cada diapositiva de una publicación decides:
 - iconos: 1 a 3 emojis relacionados con esa diapositiva (se usan si no aparece foto).
 - etiqueta: texto corto en MAYÚSCULAS que la identifica ("IDEA 1", "PASO 2", "TIP 3", "MATERIALES"), o null en la portada y en el cierre.
 Devuelve exactamente una entrada por diapositiva, en el mismo orden.${paraVideo ? "\n\nOJO: aquí se buscan CLIPS DE VIDEO (no fotos), y hay menos videos que fotos. Busca acciones reales y comunes que se vean en movimiento: manos haciendo algo, una persona probándose ropa, algo vertiéndose o encendiéndose (ej. \"hands pouring wax\", \"woman trying on dress\", \"lighting candle\", \"wrapping gift\"). Las alternativas deben ser más generales pero mostrar la misma escena." : ""}`,
-    messages: [
-      {
-        role: "user",
-        content: `Tema: ${tema}\n\n` + diapos.map((d, i) => `${i + 1}. [${d.pieza ?? ""}] ${d.texto}${d.imagen ? `\n   (imagen sugerida: ${d.imagen})` : ""}`).join("\n"),
-      },
-    ],
-  });
-  const lista = r.parsed_output?.diapositivas ?? [];
+    `Tema: ${tema}\n\n` + diapos.map((d, i) => `${i + 1}. [${d.pieza ?? ""}] ${d.texto}${d.imagen ? `\n   (imagen sugerida: ${d.imagen})` : ""}`).join("\n"),
+    { esfuerzo: "low", maxTokens: 4000 },
+  );
+  const lista = r.diapositivas ?? [];
   return diapos.map((d, i) => ({
     objeto: lista[i]?.objeto,
     busqueda: lista[i]?.busqueda ?? tema,
