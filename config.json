@@ -68,6 +68,7 @@
     },
     {
       "clave": "manualidades",
+      "pausada": true,
       "nombre": "Crea tus manualidades",
       "id": "123471284194119",
       "secretoToken": "FB_TOKEN_MANUALIDADES",

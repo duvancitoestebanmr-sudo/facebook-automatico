@@ -38,6 +38,7 @@ type Pagina = {
   diseno: "simple" | "scrapbook" | "revista" | "anime";
   reel?: "animado" | "video";
   descripcion: string;
+  pausada?: boolean; // no sube nada a Facebook (con --sin-subir sí se puede probar)
 };
 type Config = { horas: string[]; zonaUTC: number; paginas: Pagina[]; soloReels?: boolean };
 type Diapo = { pieza?: string; texto: string; imagen?: string };
@@ -327,6 +328,10 @@ async function main() {
   const errores: string[] = [];
   for (const p of cfg.paginas) {
     if (soloPagina && p.clave !== soloPagina) continue;
+    if (subir && p.pausada) {
+      console.log(`\n· ${p.nombre}: en pausa, no se publica`);
+      continue;
+    }
     if (subir && historial.some((h) => h.pagina === p.clave && h.fecha === fecha && h.hora === hora && h.facebookId)) {
       console.log(`\n· ${p.nombre}: ya estaba hecha, se salta`);
       continue;
