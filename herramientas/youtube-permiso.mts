@@ -1,19 +1,29 @@
 // Saca (una sola vez) el permiso para que el robot suba videos al canal de YouTube.
-// Uso: node --import tsx herramientas/youtube-permiso.mts ruta/al/client_secret_XXXX.json
+// Uso: node --import tsx herramientas/youtube-permiso.mts [ruta/al/client_secret_XXXX.json]
 // Abre el navegador: entra con la cuenta del canal y acepta. Guarda los 3 datos en youtube-secretos.txt
 // (ese archivo NO se sube a GitHub: copia cada valor como secreto del repositorio y luego bórralo).
 import { createServer } from "node:http";
 import { exec } from "node:child_process";
 import { readFile, writeFile } from "node:fs/promises";
+import { createInterface } from "node:readline/promises";
 
+// Con el archivo JSON, o sin él: pregunta los dos datos y los pegas tú.
 const archivo = process.argv[2];
-if (!archivo) {
-  console.error("Falta el archivo del cliente OAuth (client_secret_....json) que bajaste de Google Cloud.");
+let client_id = "";
+let client_secret = "";
+if (archivo) {
+  const json = JSON.parse(await readFile(archivo, "utf8"));
+  ({ client_id, client_secret } = json.installed ?? json.web ?? {});
+} else {
+  const rl = createInterface({ input: process.stdin, output: process.stdout });
+  client_id = (await rl.question("Pega el ID de cliente y presiona Enter: ")).trim();
+  client_secret = (await rl.question("Pega el secreto del cliente y presiona Enter: ")).trim();
+  rl.close();
+}
+if (!client_id?.endsWith(".apps.googleusercontent.com") || !client_secret) {
+  console.error("Faltan datos: el ID termina en .apps.googleusercontent.com y el secreto no puede estar vacío.");
   process.exit(1);
 }
-const json = JSON.parse(await readFile(archivo, "utf8"));
-const { client_id, client_secret } = json.installed ?? json.web ?? {};
-if (!client_id || !client_secret) throw new Error("Ese archivo no parece un cliente OAuth de tipo 'App de escritorio'.");
 
 const PUERTO = 8765;
 const redirect = `http://127.0.0.1:${PUERTO}`;
