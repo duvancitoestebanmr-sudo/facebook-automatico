@@ -18,6 +18,7 @@ import { renderMedia, renderStill, selectComposition } from "@remotion/renderer"
 import { FORMATO_ESCENAS, pedirGuion } from "./guion";
 import { generarVoz } from "./voz";
 import { subirCarrusel, subirImagen, subirReel } from "./facebook";
+import { subirShort, youtubeListo } from "./youtube";
 import { buscarFotos, buscarVideos, planearArte, type Arte } from "./fotos";
 import type { PropsReelVideo } from "../src/fb/ReelVideo";
 import type { PropsReelTutorial } from "../src/fb/ReelTutorial";
@@ -57,7 +58,7 @@ type Publicacion = {
   reel?: { titulo?: string; materiales?: string; escenas: EscenaParrilla[] };
   desarrollo?: string;
 };
-type Registro = { pagina: string; fecha: string; hora: string; formato: Formato; tema: string; origen: "parrilla" | "claude"; facebookId: string | null; publicarEn: string | null; creado: string };
+type Registro = { pagina: string; fecha: string; hora: string; formato: Formato; tema: string; origen: "parrilla" | "claude"; facebookId: string | null; publicarEn: string | null; creado: string; youtubeId?: string };
 
 const args = process.argv.slice(2);
 const flag = (n: string) => args.includes(n);
@@ -395,6 +396,7 @@ async function main() {
   console.log(`Publicaciones de ${clave} (hora de Colombia)${subir ? "" : " — SIN SUBIR"}`);
 
   const errores: string[] = [];
+  const reels: { p: Pagina; mp4: string; titulo: string; texto: string; hashtags: string[]; registro?: Registro }[] = [];
   for (const p of cfg.paginas) {
     if (soloPagina && p.clave !== soloPagina) continue;
     if (subir && p.pausada) {
@@ -445,6 +447,7 @@ async function main() {
           ? await mejorarTexto(p, formato, tema, pub.descripcion, pub.hashtags)
           : `${guion.titulo}\n\n${guion.descripcion}\n\n${hashtags}`;
         await writeFile(path.join(carpeta, "texto.txt"), texto);
+        reels.push({ p, mp4, titulo: guion.titulo, texto, hashtags: guion.hashtags });
         if (subir) facebookId = await subirReel({ id: p.id, token: token! }, mp4, guion.titulo, texto, cuando);
       } else {
         if (!pub?.diapositivas?.length) pub = await escribirPublicacion(p, formato, recientes);
@@ -461,7 +464,10 @@ async function main() {
       }
       if (subir) console.log(`   Facebook: ${cuando ? "programada" : "publicada"} (id ${facebookId})`);
 
-      historial.push({ pagina: p.clave, fecha, hora, formato, tema, origen, facebookId, publicarEn: subir ? (cuando ?? new Date()).toISOString() : null, creado: new Date().toISOString() });
+      const registro: Registro = { pagina: p.clave, fecha, hora, formato, tema, origen, facebookId, publicarEn: subir ? (cuando ?? new Date()).toISOString() : null, creado: new Date().toISOString() };
+      historial.push(registro);
+      const ultimo = reels[reels.length - 1];
+      if (ultimo?.p === p && !ultimo.registro) ultimo.registro = registro;
       if (subir) {
         await mkdir(path.dirname(HISTORIAL), { recursive: true });
         await writeFile(HISTORIAL, JSON.stringify(historial, null, 2));
@@ -470,6 +476,31 @@ async function main() {
       const msg = e instanceof Error ? e.message : String(e);
       console.error(`   ERROR en ${p.nombre}: ${msg}`);
       errores.push(`${p.nombre}: ${msg}`);
+    }
+  }
+  // ---------- YouTube: 1 Short por horario (3 al día), rotando entre las páginas ----------
+  if (reels.length && !historial.some((h) => h.fecha === fecha && h.hora === hora && h.youtubeId)) {
+    const turno = numeroDia(fecha) * cfg.horas.length + Math.max(0, cfg.horas.indexOf(hora));
+    const orden = cfg.paginas.map((_, k) => cfg.paginas[(turno + k) % cfg.paginas.length].clave);
+    const elegido = orden.map((c) => reels.find((x) => x.p.clave === c)).find(Boolean)!;
+    console.log(`
+· YouTube: Short de ${elegido.p.nombre}`);
+    if (!youtubeListo()) console.log("   (YouTube todavía no está conectado: faltan los secretos YT_*)");
+    else if (!subir) console.log("   (prueba: no se sube)");
+    else {
+      try {
+        const cuando = momento.getTime() - Date.now() > 15 * 60_000 ? momento : null;
+        const id = await subirShort(elegido.mp4, elegido.titulo, elegido.texto, elegido.hashtags, cuando);
+        console.log(`   YouTube: ${cuando ? "programado" : "subido"} (id ${id})`);
+        if (elegido.registro) {
+          elegido.registro.youtubeId = id;
+          await writeFile(HISTORIAL, JSON.stringify(historial, null, 2));
+        }
+      } catch (e) {
+        const msg = e instanceof Error ? e.message : String(e);
+        console.error(`   ERROR en YouTube: ${msg}`);
+        errores.push(`YouTube: ${msg}`);
+      }
     }
   }
   if (errores.length) {
