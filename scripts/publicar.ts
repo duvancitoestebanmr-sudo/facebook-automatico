@@ -386,20 +386,17 @@ async function renderReel(p: Pagina, guion: Guion, carpeta: string, n: number, t
 const conHashtags = (texto: string, hashtags?: string) => (!hashtags || texto.includes("#") ? texto : `${texto}\n\n${hashtags}`);
 
 // ---------- Canal de YouTube ----------
-// Temas variados: cada horario le toca uno distinto, en orden
+// Un solo nicho (misterios y curiosidades): cada horario alterna el enfoque, siempre con intriga
 const TEMAS_YOUTUBE = [
-  { etiqueta: "EXPEDIENTE REAL", tema: "un misterio real: caso sin resolver, desaparición, lugar extraño o suceso que nadie ha explicado" },
-  { etiqueta: "DATO CURIOSO", tema: "una curiosidad sorprendente de animales o de la naturaleza" },
-  { etiqueta: "HISTORIA REAL", tema: "una historia real y poco conocida del pasado" },
-  { etiqueta: "UNIVERSO", tema: "un hecho asombroso del espacio, los planetas o el universo" },
-  { etiqueta: "CUERPO Y MENTE", tema: "una curiosidad del cuerpo humano o del cerebro" },
-  { etiqueta: "LUGARES INCREÍBLES", tema: "un lugar del mundo que parece imposible, y por qué es así" },
-  { etiqueta: "CIENCIA", tema: "un invento, experimento o fenómeno científico curioso" },
+  { etiqueta: "EXPEDIENTE REAL", tema: "un misterio real sin resolver: un caso, una desaparición o un suceso que nadie ha podido explicar" },
+  { etiqueta: "DATO CURIOSO", tema: "una curiosidad real tan extraña que parece mentira, contada con intriga" },
+  { etiqueta: "LUGAR EXTRAÑO", tema: "un lugar real del mundo con algo misterioso o inexplicable" },
+  { etiqueta: "DATO CURIOSO", tema: "una curiosidad inquietante de la naturaleza, el océano o el universo, con aire de misterio" },
 ];
 
 const CANAL_YOUTUBE = {
-  nombre: "Curiosidades y misterios",
-  descripcion: "Canal de curiosidades, misterios reales, historia, ciencia, naturaleza, espacio y lugares increíbles. Tono intrigante. Las imágenes que se buscan deben mostrar justo lo que se cuenta, con ambiente cinematográfico.",
+  nombre: "Misterios y curiosidades",
+  descripcion: "Canal de un solo nicho: misterios reales y curiosidades que dejan pensando. Todo se cuenta con intriga y suspenso; nada de consejos, moda, manualidades ni temas ligeros. Las imágenes que se buscan deben mostrar justo lo que se cuenta, con ambiente cinematográfico.",
   voz: "es-CO-GonzaloNeural",
   diseno: "simple" as const,
   reel: undefined,
@@ -511,7 +508,7 @@ async function main() {
       errores.push(`${p.nombre}: ${msg}`);
     }
   }
-  // ---------- YouTube: temas variados, 1 Short por horario (3 al día) ----------
+  // ---------- YouTube: misterios y curiosidades, 1 Short por horario (3 al día) ----------
   // Es un Short propio (no el de Facebook), oscuro y con música de suspenso. Para probar solo esto: --pagina youtube
   const yaHecho = historial.some((h) => h.fecha === fecha && h.hora === hora && h.youtubeId);
   if (subir && !youtubeListo()) console.log("\n· YouTube: todavía no está conectado (faltan los secretos YT_*)");
