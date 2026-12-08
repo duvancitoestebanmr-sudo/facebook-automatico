@@ -5,8 +5,10 @@ import Anthropic from "@anthropic-ai/sdk";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { z } from "zod";
 
-const MODELOS_GEMINI = (process.env.GEMINI_MODELOS ?? "gemini-3.5-flash,gemini-flash-latest,gemini-3.8-flash,gemini-2.5-flash,gemini-3.5-flash-lite").split(",");
+const MODELOS_GEMINI = (process.env.GEMINI_MODELOS ?? "gemini-3.5-flash,gemini-flash-latest,gemini-3.8-flash,gemini-3.5-flash-lite").split(",");
 const espera = (ms: number) => new Promise((r) => setTimeout(r, ms));
+// Si todos los modelos están saturados, se espera y se repite la ronda (minutos antes de cada una).
+const PAUSAS_MIN = [1, 3, 6];
 
 type Opciones = { esfuerzo?: "low" | "medium" | "high"; maxTokens?: number };
 
@@ -15,52 +17,65 @@ async function conGemini<T extends z.ZodType>(esquema: T, sistema: string, pedid
   const jsonSchema = z.toJSONSchema(esquema, { target: "draft-2020-12" }) as Record<string, unknown>;
   delete jsonSchema.$schema;
   const errores: string[] = [];
-  for (const modelo of MODELOS_GEMINI) {
-    for (let intento = 1; intento <= 2; intento++) {
-      try {
-        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modelo}:generateContent`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json", "x-goog-api-key": clave },
-          body: JSON.stringify({
-            systemInstruction: { parts: [{ text: sistema }] },
-            contents: [{ role: "user", parts: [{ text: pedido }] }],
-            generationConfig: {
-              responseMimeType: "application/json",
-              responseJsonSchema: jsonSchema,
-              maxOutputTokens: Math.max(op.maxTokens ?? 8000, 8000),
-              temperature: 1,
-            },
-          }),
-        });
-        const datos = (await r.json().catch(() => ({}))) as {
-          error?: { message?: string };
-          candidates?: { content?: { parts?: { text?: string; thought?: boolean }[] }; finishReason?: string }[];
-        };
-        if (!r.ok) {
-          const msg = `${modelo} ${r.status}: ${(datos.error?.message ?? "").slice(0, 150)}`;
-          // 429 = sin cupo / saturado, 5xx = caído: se intenta otra vez o con otro modelo
-          if (r.status === 429 || r.status >= 500) {
+  const descartados = new Set<string>(); // modelos que no existen o rechazan el pedido: no se repiten
+  for (let ronda = 0; ronda <= PAUSAS_MIN.length; ronda++) {
+    let pasajero = false; // hubo saturación o fallo de red: vale la pena volver a intentar
+    if (ronda > 0) {
+      console.log(`   Gemini saturado: nuevo intento en ${PAUSAS_MIN[ronda - 1]} min`);
+      await espera(PAUSAS_MIN[ronda - 1] * 60_000);
+      errores.length = 0;
+    }
+    for (const modelo of MODELOS_GEMINI.filter((m) => !descartados.has(m))) {
+      for (let intento = 1; intento <= 2; intento++) {
+        try {
+          const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modelo}:generateContent`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "x-goog-api-key": clave },
+            body: JSON.stringify({
+              systemInstruction: { parts: [{ text: sistema }] },
+              contents: [{ role: "user", parts: [{ text: pedido }] }],
+              generationConfig: {
+                responseMimeType: "application/json",
+                responseJsonSchema: jsonSchema,
+                maxOutputTokens: Math.max(op.maxTokens ?? 8000, 8000),
+                temperature: 1,
+              },
+            }),
+          });
+          const datos = (await r.json().catch(() => ({}))) as {
+            error?: { message?: string };
+            candidates?: { content?: { parts?: { text?: string; thought?: boolean }[] }; finishReason?: string }[];
+          };
+          if (!r.ok) {
+            const msg = `${modelo} ${r.status}: ${(datos.error?.message ?? "").slice(0, 150)}`;
+            // 429 = sin cupo / saturado, 5xx = caído: se intenta otra vez o con otro modelo
+            if (r.status === 429 || r.status >= 500) {
+              errores.push(msg);
+              pasajero = true;
+              if (intento === 1 && r.status >= 500) { await espera(5000); continue; }
+              break;
+            }
             errores.push(msg);
-            if (intento === 1 && r.status >= 500) { await espera(5000); continue; }
+            descartados.add(modelo);
             break;
           }
-          errores.push(msg);
+          const c = datos.candidates?.[0];
+          const texto = (c?.content?.parts ?? []).filter((p) => !p.thought).map((p) => p.text ?? "").join("").trim();
+          if (!texto) { errores.push(`${modelo}: respuesta vacía (${c?.finishReason ?? "?"})`); break; }
+          const limpio = texto.replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, "");
+          const ok = esquema.safeParse(JSON.parse(limpio));
+          if (ok.success) return ok.data;
+          errores.push(`${modelo}: JSON no cumple el formato (${ok.error.issues[0]?.path.join(".")}: ${ok.error.issues[0]?.message})`);
+          if (intento === 1) continue; // un reintento con el mismo modelo
+          break;
+        } catch (e) {
+          errores.push(`${modelo}: ${(e as Error).message.slice(0, 150)}`);
+          if (!(e instanceof SyntaxError)) pasajero = true;
           break;
         }
-        const c = datos.candidates?.[0];
-        const texto = (c?.content?.parts ?? []).filter((p) => !p.thought).map((p) => p.text ?? "").join("").trim();
-        if (!texto) { errores.push(`${modelo}: respuesta vacía (${c?.finishReason ?? "?"})`); break; }
-        const limpio = texto.replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, "");
-        const ok = esquema.safeParse(JSON.parse(limpio));
-        if (ok.success) return ok.data;
-        errores.push(`${modelo}: JSON no cumple el formato (${ok.error.issues[0]?.path.join(".")}: ${ok.error.issues[0]?.message})`);
-        if (intento === 1) continue; // un reintento con el mismo modelo
-        break;
-      } catch (e) {
-        errores.push(`${modelo}: ${(e as Error).message.slice(0, 150)}`);
-        break;
       }
     }
+    if (!pasajero) break;
   }
   throw new Error(`Gemini no respondió: ${errores.join(" | ")}`);
 }
