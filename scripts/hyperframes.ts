@@ -233,7 +233,7 @@ export async function crearProyectoHF(datos: DatosHF, voz: string, pagina: Pagin
           <div class="${medio ? "velo" : "sombra"}"></div>
           <div id="e${i}-rot" class="rotulo"><span>${esc(misterio ? sinEmoji(e.rotulo) : e.rotulo)}</span></div>
           <div class="centro">${cuerpo(e, i, !!medio || misterio)}</div>
-          ${e.tipo === "cierre" ? `<div id="e${i}-sigue" class="sigue"><span>${misterio ? "SIGUE EL CANAL PARA MÁS CASOS" : `Sigue a <b>${esc(pagina.nombre)}</b>`}</span></div>` : ""}
+          ${e.tipo === "cierre" ? `<div id="e${i}-sigue" class="sigue"><span>${misterio ? "SIGUE EL CANAL PARA VER MÁS" : `Sigue a <b>${esc(pagina.nombre)}</b>`}</span></div>` : ""}
         </div>
       </div>`;
     return { html, anim: animacion(e, i, t0, t1 - t0, n, medio) };

@@ -43,6 +43,7 @@ type Pagina = {
   reel?: "animado" | "video" | "tutorial";
   descripcion: string;
   estiloHF?: "misterio"; // Reels oscuros con música de suspenso (canal de YouTube)
+  etiquetaHF?: string; // letrero de arriba en el estilo misterio
   pausada?: boolean; // no sube nada a Facebook (con --sin-subir sí se puede probar)
 };
 type Config = { horas: string[]; zonaUTC: number; paginas: Pagina[]; soloReels?: boolean };
@@ -306,7 +307,7 @@ async function reelHyperFrames(p: Pagina, guion: Guion, voz: VozReel, audio: str
     return c ? { tipo: "video", url: c.url, duracion: c.duracion } : a.foto ? { tipo: "foto", url: a.foto } : null;
   });
   console.log(`   HyperFrames: ${clips.filter(Boolean).length} videos y ${sinClip.filter((a) => a.foto).length} fotos reales de ${artes.length} escenas`);
-  const dir = await crearProyectoHF({ guion, ...voz, medios }, audio, { nombre: p.nombre, tema: p.tema, estilo: p.estiloHF }, carpeta, n);
+  const dir = await crearProyectoHF({ guion, ...voz, medios }, audio, { nombre: p.nombre, tema: p.tema, estilo: p.estiloHF, etiqueta: p.etiquetaHF }, carpeta, n);
   const mp4 = await renderHF(dir, path.join(carpeta, "reel.mp4"));
   await rm(path.join(dir, "assets"), { recursive: true, force: true }); // no guardar copias pesadas
   return mp4;
@@ -385,9 +386,20 @@ async function renderReel(p: Pagina, guion: Guion, carpeta: string, n: number, t
 const conHashtags = (texto: string, hashtags?: string) => (!hashtags || texto.includes("#") ? texto : `${texto}\n\n${hashtags}`);
 
 // ---------- Canal de YouTube ----------
+// Temas variados: cada horario le toca uno distinto, en orden
+const TEMAS_YOUTUBE = [
+  { etiqueta: "EXPEDIENTE REAL", tema: "un misterio real: caso sin resolver, desaparición, lugar extraño o suceso que nadie ha explicado" },
+  { etiqueta: "DATO CURIOSO", tema: "una curiosidad sorprendente de animales o de la naturaleza" },
+  { etiqueta: "HISTORIA REAL", tema: "una historia real y poco conocida del pasado" },
+  { etiqueta: "UNIVERSO", tema: "un hecho asombroso del espacio, los planetas o el universo" },
+  { etiqueta: "CUERPO Y MENTE", tema: "una curiosidad del cuerpo humano o del cerebro" },
+  { etiqueta: "LUGARES INCREÍBLES", tema: "un lugar del mundo que parece imposible, y por qué es así" },
+  { etiqueta: "CIENCIA", tema: "un invento, experimento o fenómeno científico curioso" },
+];
+
 const CANAL_YOUTUBE = {
-  nombre: "Misterios reales",
-  descripcion: "Canal de misterios reales: casos sin resolver, desapariciones, lugares extraños y sucesos de la historia que nadie ha podido explicar. Tono de suspenso. Las imágenes que se buscan deben ser oscuras y atmosféricas (niebla, noche, mar, bosque, ruinas).",
+  nombre: "Curiosidades y misterios",
+  descripcion: "Canal de curiosidades, misterios reales, historia, ciencia, naturaleza, espacio y lugares increíbles. Tono intrigante. Las imágenes que se buscan deben mostrar justo lo que se cuenta, con ambiente cinematográfico.",
   voz: "es-CO-GonzaloNeural",
   diseno: "simple" as const,
   reel: undefined,
@@ -395,14 +407,14 @@ const CANAL_YOUTUBE = {
 };
 
 function sistemaYouTube() {
-  return `Eres el guionista de un canal de YouTube Shorts de misterios reales. ${CANAL_YOUTUBE.descripcion}
+  return `Eres el guionista de un canal de YouTube Shorts. ${CANAL_YOUTUBE.descripcion}
 
-El Short es vertical, con voz en off en español latinoamericano y subtítulos. Dura de 35 a 55 segundos (entre 90 y 150 palabras en total). Abre con la imagen más inquietante del caso, sin saludos.
+El Short es vertical, con voz en off en español latinoamericano y subtítulos. Dura de 35 a 55 segundos (entre 90 y 150 palabras en total). Abre con lo más sorprendente o inquietante, sin saludos.
 
 Reglas:
-- Solo casos reales y documentados. Nada inventado: nombres, fechas y cifras deben ser ciertos; si algo es una teoría o leyenda, dilo así.
+- Solo hechos reales y comprobados. Nada inventado: nombres, fechas y cifras deben ser ciertos; si algo es una teoría o leyenda, dilo así.
 - Sin detalles gráficos de violencia ni de cadáveres, y nada sobre crímenes recientes o personas vivas.
-- Cuenta el caso en orden, deja la teoría para el final y termina con una pregunta para comentar.
+- Cuéntalo en orden, deja lo mejor (la explicación o la teoría) para el final y termina con una pregunta para comentar.
 - No uses emojis en los rótulos. El personaje de todas las escenas es "ninguno".
 
 ${FORMATO_ESCENAS}`;
@@ -499,19 +511,24 @@ async function main() {
       errores.push(`${p.nombre}: ${msg}`);
     }
   }
-  // ---------- YouTube: canal de misterios reales, 1 Short por horario (3 al día) ----------
+  // ---------- YouTube: temas variados, 1 Short por horario (3 al día) ----------
   // Es un Short propio (no el de Facebook), oscuro y con música de suspenso. Para probar solo esto: --pagina youtube
   const yaHecho = historial.some((h) => h.fecha === fecha && h.hora === hora && h.youtubeId);
   if (subir && !youtubeListo()) console.log("\n· YouTube: todavía no está conectado (faltan los secretos YT_*)");
   else if (!yaHecho && (!soloPagina || soloPagina === "youtube")) {
     console.log("");
-    console.log("· YouTube (misterios)");
+    console.log("· YouTube");
     try {
-      const pYT: Pagina = { ...cfg.paginas[0], clave: "youtube", ...CANAL_YOUTUBE };
+      const turno = numeroDia(fecha) * cfg.horas.length + Math.max(0, cfg.horas.indexOf(hora));
+      const categoria = TEMAS_YOUTUBE[turno % TEMAS_YOUTUBE.length];
+      console.log(`   tema de este horario: ${categoria.etiqueta}`);
+      const pYT: Pagina = { ...cfg.paginas[0], clave: "youtube", ...CANAL_YOUTUBE, etiquetaHF: categoria.etiqueta };
       const anteriores = historial.filter((h) => h.pagina === "youtube");
       const carpeta = path.join("salida", fecha, `${hora.replace(":", "")}-youtube`);
       await mkdir(carpeta, { recursive: true });
-      const guion = await pedirGuion(sistemaYouTube(), pedidoNuevo(anteriores.slice(-90).map((h) => h.tema)));
+      const guion = await pedirGuion(sistemaYouTube(), `${pedidoNuevo(anteriores.slice(-90).map((h) => h.tema))}
+
+El tema de este Short tiene que ser: ${categoria.tema}.`);
       console.log(`   guion: "${guion.titulo}" — ${guion.escenas.length} escenas`);
       await writeFile(path.join(carpeta, "guion.json"), JSON.stringify(guion, null, 2));
       const mp4 = await renderReel(pYT, guion, carpeta, anteriores.length);
