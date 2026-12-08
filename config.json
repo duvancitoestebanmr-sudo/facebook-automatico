@@ -68,7 +68,6 @@
     },
     {
       "clave": "manualidades",
-      "pausada": true,
       "nombre": "Crea tus manualidades",
       "id": "123471284194119",
       "secretoToken": "FB_TOKEN_MANUALIDADES",
@@ -94,7 +93,7 @@
         "tarjeta": "rgba(0,0,0,0.15)"
       },
       "diseno": "scrapbook",
-      "reel": "video",
+      "reel": "tutorial",
       "descripcion": "Página de manualidades fáciles y baratas: reciclaje, decoración, navidad, regalos hechos a mano, ideas con niños. Siempre materiales sencillos y pasos claros numerados; si hay silicona caliente, cuchillas o calor, debe hacerlo un adulto. Público colombiano y latinoamericano."
     },
     {

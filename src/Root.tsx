@@ -6,6 +6,7 @@ import { PROPS_EJEMPLO } from "./auto/ejemplo";
 import { Diapositiva, DIAPOSITIVA_EJEMPLO } from "./fb/Diapositiva";
 import { Still } from "remotion";
 import { FPS_REEL, REEL_VIDEO_EJEMPLO, ReelVideo, metadatosReelVideo } from "./fb/ReelVideo";
+import { FPS_TUTORIAL, REEL_TUTORIAL_EJEMPLO, ReelTutorial, metadatosReelTutorial } from "./fb/ReelTutorial";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -31,6 +32,8 @@ export const RemotionRoot: React.FC = () => {
       />
       {/* Reel con clips de video reales */}
       <Composition id="ReelVideo" component={ReelVideo} durationInFrames={90} fps={FPS_REEL} width={1080} height={1920} defaultProps={REEL_VIDEO_EJEMPLO} calculateMetadata={metadatosReelVideo} />
+      {/* Tutorial paso a paso (Crea tus manualidades) */}
+      <Composition id="ReelTutorial" component={ReelTutorial} durationInFrames={90} fps={FPS_TUTORIAL} width={1080} height={1920} defaultProps={REEL_TUTORIAL_EJEMPLO} calculateMetadata={metadatosReelTutorial} />
       {/* Imagen o diapositiva de carrusel para Facebook */}
       <Still id="Diapositiva" component={Diapositiva} width={1080} height={1350} defaultProps={DIAPOSITIVA_EJEMPLO} />
     </>

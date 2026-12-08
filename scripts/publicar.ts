@@ -20,6 +20,8 @@ import { generarVoz } from "./voz";
 import { subirCarrusel, subirImagen, subirReel } from "./facebook";
 import { buscarFotos, buscarVideos, planearArte, type Arte } from "./fotos";
 import type { PropsReelVideo } from "../src/fb/ReelVideo";
+import type { PropsReelTutorial } from "../src/fb/ReelTutorial";
+import { FORMATO_TUTORIAL, comoGuion, pedirTutorial, type Tutorial } from "./tutorial";
 import type { Guion, PropsVideo } from "../src/auto/tipos";
 import type { PropsDiapositiva, Tema } from "../src/fb/Diapositiva";
 import { aparienciaDelVideo } from "../src/auto/apariencia-dia";
@@ -36,7 +38,7 @@ type Pagina = {
   rotacion: Formato[];
   tema: Tema;
   diseno: "simple" | "scrapbook" | "revista" | "anime";
-  reel?: "animado" | "video";
+  reel?: "animado" | "video" | "tutorial";
   descripcion: string;
   pausada?: boolean; // no sube nada a Facebook (con --sin-subir sí se puede probar)
 };
@@ -166,6 +168,33 @@ Termina con una pregunta que invite a comentar. Escribe para el oído: frases co
 ${FORMATO_ESCENAS}`;
 }
 
+// ---------- IA: guion del Reel tutorial (Crea tus manualidades) ----------
+function sistemaTutorial(p: Pagina) {
+  return `Eres el guionista de los Reels de la página de Facebook "${p.nombre}". ${p.descripcion}
+
+El Reel es vertical, con voz en off en español latinoamericano (voz de mujer, cercana) y subtítulos. Los primeros 2 segundos deciden todo.
+
+${REGLAS_GANCHO}
+
+${FORMATO_TUTORIAL}`;
+}
+
+function pedidoTutorial(pub: Publicacion | undefined, recientes: string[]) {
+  if (!pub) return pedidoNuevo(recientes) + "\n\nQue sea UNA sola manualidad concreta (no una lista de ideas), fácil y con materiales baratos.";
+  const r = pub.reel;
+  const contenido = r?.escenas?.length
+    ? `${r.materiales ? `Materiales: ${r.materiales}\n` : ""}Escenas de la parrilla:\n${r.escenas.map((e, i) => `${i + 1}. Se ve: ${e.visual ?? ""}\n   Narración: ${e.narracion}\n   Texto en pantalla: ${e.pantalla ?? ""}`).join("\n")}`
+    : `Contenido planeado (${pub.formato}):\n${(pub.diapositivas ?? []).map((d, i) => `${i + 1}. ${d.texto}`).join("\n") || (pub.desarrollo ?? "")}`;
+  return `Convierte esta publicación de la parrilla en el guion del tutorial. Usa sus materiales y pasos (y su narración cuando ya sirva para el oído); completa lo que falte para que se pueda seguir de verdad, sin cambiar el tema. Si trae varias ideas distintas (ej. "5 ideas para..."), elige la más vistosa y fácil y haz el tutorial de esa sola, o, si cada idea se explica en una frase, trata cada idea como un "paso" (máximo 5) y en los materiales pon los que se usan en todas.
+
+Tema: ${pub.tema}
+Serie: ${pub.serie ?? ""}
+Idea: ${pub.idea ?? ""}
+${contenido}
+
+Para el título usa el tema; para la descripción y los hashtags básate en: ${pub.descripcion ?? pub.hashtags ?? ""}`;
+}
+
 function pedidoDesdeParrilla(pub: Publicacion) {
   const r = pub.reel!;
   return `Convierte este guion de la parrilla de contenidos en el formato de escenas. Mantén la narración casi literal (solo ajusta si algo suena raro al oído), EXCEPTO la 1ª escena: si su frase no cumple las reglas del gancho (por ejemplo, si da la respuesta de una vez o es floja), reescríbela para que enganche, sin cambiar el tema ni inventar datos, y ajusta su rotulo; puedes dividir un bloque largo en dos escenas para tener de 5 a 8. Usa el "texto en pantalla" como rotulo (en MAYÚSCULAS, máximo 28 caracteres). Si la escena habla de un animal, planta u objeto, usa personaje "emoji" con ese emoji.
@@ -259,7 +288,7 @@ async function renderDiapositivas(p: Pagina, pub: Publicacion, carpeta: string):
   return archivos;
 }
 
-async function renderReel(p: Pagina, guion: Guion, carpeta: string, n: number): Promise<string> {
+async function renderReel(p: Pagina, guion: Guion, carpeta: string, n: number, tutorial?: Tutorial): Promise<string> {
   await mkdir("public/auto", { recursive: true });
   const audioRel = `auto/voz-${p.clave}-${Date.now()}.mp3`;
   const { motor, ...voz } = await generarVoz(guion, path.join("public", audioRel), {
@@ -272,8 +301,16 @@ async function renderReel(p: Pagina, guion: Guion, carpeta: string, n: number): 
   paquete = null; // el audio nuevo tiene que entrar en el paquete
   const url = await serveUrl();
   let id = "Auto";
-  let props: PropsVideo | PropsReelVideo;
-  if (p.reel === "video") {
+  let props: PropsVideo | PropsReelVideo | PropsReelTutorial;
+  if (tutorial) {
+    // Tutorial paso a paso: solo hace falta (si hay) una foto del resultado
+    id = "ReelTutorial";
+    const arte: Arte = { objeto: tutorial.objetoFoto, busqueda: tutorial.busquedaFoto, alternativas: tutorial.alternativasFoto, iconos: [], etiqueta: null, foto: null };
+    await buscarFotos([arte], true);
+    if (!arte.foto) await buscarFotos([arte], false);
+    console.log(`   foto del resultado: ${arte.foto ? "sí" : "no (se usan emojis)"}`);
+    props = { escenas: tutorial.escenas, audio: audioRel, ...voz, foto: arte.foto, pagina: p.nombre };
+  } else if (p.reel === "video") {
     // Clips de video reales: Claude decide qué buscar en cada escena y se toman de Pixabay
     id = "ReelVideo";
     const duraciones = guion.escenas.map((_, i) => (voz.cortes[i + 1] ?? voz.duracion) - voz.cortes[i]);
@@ -358,8 +395,11 @@ async function main() {
       let tema: string;
 
       if (formato === "reel") {
-        const guion =
-          pub?.reel?.escenas?.length
+        const tutorial = p.reel === "tutorial" ? await pedirTutorial(sistemaTutorial(p), pedidoTutorial(pub, recientes)) : undefined;
+        if (tutorial) await writeFile(path.join(carpeta, "tutorial.json"), JSON.stringify(tutorial, null, 2));
+        const guion = tutorial
+          ? comoGuion(tutorial)
+          : pub?.reel?.escenas?.length
             ? await pedirGuion(sistemaReel(p), pedidoDesdeParrilla(pub))
             : pub
               ? await pedirGuion(sistemaReel(p), pedidoDesdeIdea(pub))
@@ -367,7 +407,7 @@ async function main() {
         tema = pub?.tema ?? guion.tema;
         console.log(`   guion: "${guion.titulo}" — ${guion.escenas.length} escenas`);
         await writeFile(path.join(carpeta, "guion.json"), JSON.stringify(guion, null, 2));
-        const mp4 = await renderReel(p, guion, carpeta, n);
+        const mp4 = await renderReel(p, guion, carpeta, n, tutorial);
         const hashtags = guion.hashtags.map((h) => (h.startsWith("#") ? h : `#${h}`)).join(" ");
         const texto = pub?.descripcion
           ? await mejorarTexto(p, formato, tema, pub.descripcion, pub.hashtags)
