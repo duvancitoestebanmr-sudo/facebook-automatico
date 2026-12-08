@@ -44,7 +44,7 @@ type Pagina = {
   descripcion: string;
   pausada?: boolean; // no sube nada a Facebook (con --sin-subir sí se puede probar)
 };
-type Config = { horas: string[]; zonaUTC: number; paginas: Pagina[]; soloReels?: boolean };
+type Config = { horas: string[]; zonaUTC: number; paginas: Pagina[]; soloReels?: boolean; youtube?: string };
 type Diapo = { pieza?: string; texto: string; imagen?: string };
 type EscenaParrilla = { tiempo?: string; visual?: string; narracion: string; pantalla?: string };
 type Publicacion = {
@@ -478,29 +478,47 @@ async function main() {
       errores.push(`${p.nombre}: ${msg}`);
     }
   }
-  // ---------- YouTube: 1 Short por horario (3 al día), rotando entre las páginas ----------
-  if (reels.length && !historial.some((h) => h.fecha === fecha && h.hora === hora && h.youtubeId)) {
-    const turno = numeroDia(fecha) * cfg.horas.length + Math.max(0, cfg.horas.indexOf(hora));
-    const orden = cfg.paginas.map((_, k) => cfg.paginas[(turno + k) % cfg.paginas.length].clave);
-    const elegido = orden.map((c) => reels.find((x) => x.p.clave === c)).find(Boolean)!;
-    console.log(`
-· YouTube: Short de ${elegido.p.nombre}`);
-    if (!youtubeListo()) console.log("   (YouTube todavía no está conectado: faltan los secretos YT_*)");
-    else if (!subir) console.log("   (prueba: no se sube)");
-    else {
-      try {
+  // ---------- YouTube: canal SOLO de curiosidades, 1 Short por horario (3 al día) ----------
+  // Usa el Reel de Mundo Increíble si salió en este horario; si no, hace un Short de curiosidades aparte.
+  const pYT = cfg.paginas.find((x) => x.clave === (cfg.youtube ?? "mundo"));
+  const yaHecho = historial.some((h) => h.fecha === fecha && h.hora === hora && h.youtubeId);
+  if (subir && !youtubeListo()) console.log("\n· YouTube: todavía no está conectado (faltan los secretos YT_*)");
+  else if (pYT && !yaHecho && (!soloPagina || soloPagina === pYT.clave)) {
+    console.log("");
+    console.log("· YouTube (curiosidades)");
+    try {
+      let elegido = reels.find((x) => x.p.clave === pYT.clave);
+      if (!elegido) {
+        const recientes = historial.filter((h) => h.pagina === pYT.clave || h.pagina === "youtube").slice(-60).map((h) => h.tema);
+        const carpeta = path.join("salida", fecha, `${hora.replace(":", "")}-youtube`);
+        await mkdir(carpeta, { recursive: true });
+        const guion = await pedirGuion(sistemaReel(pYT), pedidoNuevo(recientes));
+        console.log(`   guion: "${guion.titulo}" — ${guion.escenas.length} escenas`);
+        await writeFile(path.join(carpeta, "guion.json"), JSON.stringify(guion, null, 2));
+        const mp4 = await renderReel(pYT, guion, carpeta, historial.filter((h) => h.pagina === "youtube").length + 1);
+        const hashtags = guion.hashtags.map((h) => (h.startsWith("#") ? h : `#${h}`));
+        const texto = `${guion.titulo}\n\n${guion.descripcion}\n\n${hashtags.join(" ")}`;
+        await writeFile(path.join(carpeta, "texto.txt"), texto);
+        const registro: Registro = { pagina: "youtube", fecha, hora, formato: "reel", tema: guion.tema, origen: "claude", facebookId: null, publicarEn: null, creado: new Date().toISOString() };
+        historial.push(registro);
+        elegido = { p: pYT, mp4, titulo: guion.titulo, texto, hashtags: guion.hashtags, registro };
+      } else console.log(`   se usa el Reel de ${pYT.nombre}: "${elegido.titulo}"`);
+      if (!subir) console.log("   (prueba: no se sube)");
+      else {
         const cuando = momento.getTime() - Date.now() > 15 * 60_000 ? momento : null;
         const id = await subirShort(elegido.mp4, elegido.titulo, elegido.texto, elegido.hashtags, cuando);
         console.log(`   YouTube: ${cuando ? "programado" : "subido"} (id ${id})`);
         if (elegido.registro) {
           elegido.registro.youtubeId = id;
-          await writeFile(HISTORIAL, JSON.stringify(historial, null, 2));
+          elegido.registro.publicarEn ??= (cuando ?? new Date()).toISOString();
         }
-      } catch (e) {
-        const msg = e instanceof Error ? e.message : String(e);
-        console.error(`   ERROR en YouTube: ${msg}`);
-        errores.push(`YouTube: ${msg}`);
+        await mkdir(path.dirname(HISTORIAL), { recursive: true });
+        await writeFile(HISTORIAL, JSON.stringify(historial, null, 2));
       }
+    } catch (e) {
+      const msg = e instanceof Error ? e.message : String(e);
+      console.error(`   ERROR en YouTube: ${msg}`);
+      errores.push(`YouTube: ${msg}`);
     }
   }
   if (errores.length) {
