@@ -8,7 +8,8 @@ import { readFile, writeFile } from "node:fs/promises";
 import { createInterface } from "node:readline/promises";
 
 // Con el archivo JSON, o sin él: pregunta los dos datos y los pegas tú.
-const archivo = process.argv[2];
+const iId = process.argv.indexOf("--id");
+const archivo = iId > 0 ? undefined : process.argv[2];
 let client_id = "";
 let client_secret = "";
 if (archivo) {
@@ -16,8 +17,12 @@ if (archivo) {
   ({ client_id, client_secret } = json.installed ?? json.web ?? {});
 } else {
   const rl = createInterface({ input: process.stdin, output: process.stdout });
-  client_id = (await rl.question("Pega el ID de cliente y presiona Enter: ")).trim();
-  client_secret = (await rl.question("Pega el secreto del cliente y presiona Enter: ")).trim();
+  client_id = iId > 0 ? process.argv[iId + 1] : (await rl.question("Pega el ID de cliente y presiona Enter: ")).trim();
+  for (;;) {
+    client_secret = (await rl.question("Pega aqui el SECRETO (empieza por GOCSPX) y presiona Enter: ")).trim();
+    if (client_secret.startsWith("GOCSPX-")) break;
+    console.log("Eso no es el secreto. Copia el texto que empieza por GOCSPX (no el que termina en .com) y pegalo otra vez.");
+  }
   rl.close();
 }
 if (!client_id?.endsWith(".apps.googleusercontent.com") || !client_secret) {
@@ -48,7 +53,7 @@ const codigo = await new Promise<string>((ok, mal) => {
     c ? ok(c) : mal(new Error(q.get("error") ?? "sin código"));
   }).listen(PUERTO, "127.0.0.1", () => {
     console.log("Se abrirá el navegador. Entra con la cuenta del canal de YouTube y acepta.\nSi no se abre, copia este enlace:\n" + url);
-    exec(process.platform === "win32" ? `start "" "${url}"` : `xdg-open "${url}"`);
+    exec(process.platform === "win32" ? `start chrome "${url}"` : `xdg-open "${url}"`);
   });
 });
 
