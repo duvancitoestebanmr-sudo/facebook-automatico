@@ -174,5 +174,27 @@
     "facebookId": "1123504987117380",
     "publicarEn": "2026-12-08T00:30:00.000Z",
     "creado": "2026-12-07T23:27:17.261Z"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-08",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "El cambio de color en los ojos de los renos",
+    "origen": "claude",
+    "facebookId": "1036609695398371",
+    "publicarEn": "2026-12-08T12:30:00.000Z",
+    "creado": "2026-12-08T10:52:17.246Z"
+  },
+  {
+    "pagina": "moda",
+    "fecha": "2026-12-08",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "La regla de los 3 colores para combinar ropa fácilmente",
+    "origen": "claude",
+    "facebookId": "29670353742558728",
+    "publicarEn": "2026-12-08T12:30:00.000Z",
+    "creado": "2026-12-08T11:01:30.250Z"
   }
 ]
