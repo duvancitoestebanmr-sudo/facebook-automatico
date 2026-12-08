@@ -42,9 +42,10 @@ type Pagina = {
   diseno: "simple" | "scrapbook" | "revista" | "anime";
   reel?: "animado" | "video" | "tutorial";
   descripcion: string;
+  estiloHF?: "misterio"; // Reels oscuros con música de suspenso (canal de YouTube)
   pausada?: boolean; // no sube nada a Facebook (con --sin-subir sí se puede probar)
 };
-type Config = { horas: string[]; zonaUTC: number; paginas: Pagina[]; soloReels?: boolean; youtube?: string };
+type Config = { horas: string[]; zonaUTC: number; paginas: Pagina[]; soloReels?: boolean };
 type Diapo = { pieza?: string; texto: string; imagen?: string };
 type EscenaParrilla = { tiempo?: string; visual?: string; narracion: string; pantalla?: string };
 type Publicacion = {
@@ -305,7 +306,7 @@ async function reelHyperFrames(p: Pagina, guion: Guion, voz: VozReel, audio: str
     return c ? { tipo: "video", url: c.url, duracion: c.duracion } : a.foto ? { tipo: "foto", url: a.foto } : null;
   });
   console.log(`   HyperFrames: ${clips.filter(Boolean).length} videos y ${sinClip.filter((a) => a.foto).length} fotos reales de ${artes.length} escenas`);
-  const dir = await crearProyectoHF({ guion, ...voz, medios }, audio, { nombre: p.nombre, tema: p.tema }, carpeta, n);
+  const dir = await crearProyectoHF({ guion, ...voz, medios }, audio, { nombre: p.nombre, tema: p.tema, estilo: p.estiloHF }, carpeta, n);
   const mp4 = await renderHF(dir, path.join(carpeta, "reel.mp4"));
   await rm(path.join(dir, "assets"), { recursive: true, force: true }); // no guardar copias pesadas
   return mp4;
@@ -383,6 +384,30 @@ async function renderReel(p: Pagina, guion: Guion, carpeta: string, n: number, t
 
 const conHashtags = (texto: string, hashtags?: string) => (!hashtags || texto.includes("#") ? texto : `${texto}\n\n${hashtags}`);
 
+// ---------- Canal de YouTube ----------
+const CANAL_YOUTUBE = {
+  nombre: "Misterios reales",
+  descripcion: "Canal de misterios reales: casos sin resolver, desapariciones, lugares extraños y sucesos de la historia que nadie ha podido explicar. Tono de suspenso. Las imágenes que se buscan deben ser oscuras y atmosféricas (niebla, noche, mar, bosque, ruinas).",
+  voz: "es-CO-GonzaloNeural",
+  diseno: "simple" as const,
+  reel: undefined,
+  estiloHF: "misterio" as const,
+};
+
+function sistemaYouTube() {
+  return `Eres el guionista de un canal de YouTube Shorts de misterios reales. ${CANAL_YOUTUBE.descripcion}
+
+El Short es vertical, con voz en off en español latinoamericano y subtítulos. Dura de 35 a 55 segundos (entre 90 y 150 palabras en total). Abre con la imagen más inquietante del caso, sin saludos.
+
+Reglas:
+- Solo casos reales y documentados. Nada inventado: nombres, fechas y cifras deben ser ciertos; si algo es una teoría o leyenda, dilo así.
+- Sin detalles gráficos de violencia ni de cadáveres, y nada sobre crímenes recientes o personas vivas.
+- Cuenta el caso en orden, deja la teoría para el final y termina con una pregunta para comentar.
+- No uses emojis en los rótulos. El personaje de todas las escenas es "ninguno".
+
+${FORMATO_ESCENAS}`;
+}
+
 // ---------- Principal ----------
 async function main() {
   const cfg = await leerJson<Config>(valor("--config") ?? "config.json", { horas: [], zonaUTC: -5, paginas: [] });
@@ -396,7 +421,6 @@ async function main() {
   console.log(`Publicaciones de ${clave} (hora de Colombia)${subir ? "" : " — SIN SUBIR"}`);
 
   const errores: string[] = [];
-  const reels: { p: Pagina; mp4: string; titulo: string; texto: string; hashtags: string[]; registro?: Registro }[] = [];
   for (const p of cfg.paginas) {
     if (soloPagina && p.clave !== soloPagina) continue;
     if (subir && p.pausada) {
@@ -447,7 +471,6 @@ async function main() {
           ? await mejorarTexto(p, formato, tema, pub.descripcion, pub.hashtags)
           : `${guion.titulo}\n\n${guion.descripcion}\n\n${hashtags}`;
         await writeFile(path.join(carpeta, "texto.txt"), texto);
-        reels.push({ p, mp4, titulo: guion.titulo, texto, hashtags: guion.hashtags });
         if (subir) facebookId = await subirReel({ id: p.id, token: token! }, mp4, guion.titulo, texto, cuando);
       } else {
         if (!pub?.diapositivas?.length) pub = await escribirPublicacion(p, formato, recientes);
@@ -466,8 +489,6 @@ async function main() {
 
       const registro: Registro = { pagina: p.clave, fecha, hora, formato, tema, origen, facebookId, publicarEn: subir ? (cuando ?? new Date()).toISOString() : null, creado: new Date().toISOString() };
       historial.push(registro);
-      const ultimo = reels[reels.length - 1];
-      if (ultimo?.p === p && !ultimo.registro) ultimo.registro = registro;
       if (subir) {
         await mkdir(path.dirname(HISTORIAL), { recursive: true });
         await writeFile(HISTORIAL, JSON.stringify(historial, null, 2));
@@ -478,40 +499,31 @@ async function main() {
       errores.push(`${p.nombre}: ${msg}`);
     }
   }
-  // ---------- YouTube: canal SOLO de curiosidades, 1 Short por horario (3 al día) ----------
-  // Usa el Reel de Mundo Increíble si salió en este horario; si no, hace un Short de curiosidades aparte.
-  const pYT = cfg.paginas.find((x) => x.clave === (cfg.youtube ?? "mundo"));
+  // ---------- YouTube: canal de misterios reales, 1 Short por horario (3 al día) ----------
+  // Es un Short propio (no el de Facebook), oscuro y con música de suspenso. Para probar solo esto: --pagina youtube
   const yaHecho = historial.some((h) => h.fecha === fecha && h.hora === hora && h.youtubeId);
   if (subir && !youtubeListo()) console.log("\n· YouTube: todavía no está conectado (faltan los secretos YT_*)");
-  else if (pYT && !yaHecho && (!soloPagina || soloPagina === pYT.clave)) {
+  else if (!yaHecho && (!soloPagina || soloPagina === "youtube")) {
     console.log("");
-    console.log("· YouTube (curiosidades)");
+    console.log("· YouTube (misterios)");
     try {
-      let elegido = reels.find((x) => x.p.clave === pYT.clave);
-      if (!elegido) {
-        const recientes = historial.filter((h) => h.pagina === pYT.clave || h.pagina === "youtube").slice(-60).map((h) => h.tema);
-        const carpeta = path.join("salida", fecha, `${hora.replace(":", "")}-youtube`);
-        await mkdir(carpeta, { recursive: true });
-        const guion = await pedirGuion(sistemaReel(pYT), pedidoNuevo(recientes));
-        console.log(`   guion: "${guion.titulo}" — ${guion.escenas.length} escenas`);
-        await writeFile(path.join(carpeta, "guion.json"), JSON.stringify(guion, null, 2));
-        const mp4 = await renderReel(pYT, guion, carpeta, historial.filter((h) => h.pagina === "youtube").length + 1);
-        const hashtags = guion.hashtags.map((h) => (h.startsWith("#") ? h : `#${h}`));
-        const texto = `${guion.titulo}\n\n${guion.descripcion}\n\n${hashtags.join(" ")}`;
-        await writeFile(path.join(carpeta, "texto.txt"), texto);
-        const registro: Registro = { pagina: "youtube", fecha, hora, formato: "reel", tema: guion.tema, origen: "claude", facebookId: null, publicarEn: null, creado: new Date().toISOString() };
-        historial.push(registro);
-        elegido = { p: pYT, mp4, titulo: guion.titulo, texto, hashtags: guion.hashtags, registro };
-      } else console.log(`   se usa el Reel de ${pYT.nombre}: "${elegido.titulo}"`);
+      const pYT: Pagina = { ...cfg.paginas[0], clave: "youtube", ...CANAL_YOUTUBE };
+      const anteriores = historial.filter((h) => h.pagina === "youtube");
+      const carpeta = path.join("salida", fecha, `${hora.replace(":", "")}-youtube`);
+      await mkdir(carpeta, { recursive: true });
+      const guion = await pedirGuion(sistemaYouTube(), pedidoNuevo(anteriores.slice(-90).map((h) => h.tema)));
+      console.log(`   guion: "${guion.titulo}" — ${guion.escenas.length} escenas`);
+      await writeFile(path.join(carpeta, "guion.json"), JSON.stringify(guion, null, 2));
+      const mp4 = await renderReel(pYT, guion, carpeta, anteriores.length);
+      const hashtags = guion.hashtags.map((h) => (h.startsWith("#") ? h : `#${h}`));
+      const texto = `${guion.titulo}\n\n${guion.descripcion}\n\n${hashtags.join(" ")}`;
+      await writeFile(path.join(carpeta, "texto.txt"), texto);
       if (!subir) console.log("   (prueba: no se sube)");
       else {
         const cuando = momento.getTime() - Date.now() > 15 * 60_000 ? momento : null;
-        const id = await subirShort(elegido.mp4, elegido.titulo, elegido.texto, elegido.hashtags, cuando);
+        const id = await subirShort(mp4, guion.titulo, texto, guion.hashtags, cuando);
         console.log(`   YouTube: ${cuando ? "programado" : "subido"} (id ${id})`);
-        if (elegido.registro) {
-          elegido.registro.youtubeId = id;
-          elegido.registro.publicarEn ??= (cuando ?? new Date()).toISOString();
-        }
+        historial.push({ pagina: "youtube", fecha, hora, formato: "reel", tema: guion.tema, origen: "claude", facebookId: null, publicarEn: (cuando ?? new Date()).toISOString(), creado: new Date().toISOString(), youtubeId: id });
         await mkdir(path.dirname(HISTORIAL), { recursive: true });
         await writeFile(HISTORIAL, JSON.stringify(historial, null, 2));
       }

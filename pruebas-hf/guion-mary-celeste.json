@@ -1,0 +1,14 @@
+{
+  "tema": "El barco fantasma Mary Celeste",
+  "titulo": "El barco que apareció sin nadie a bordo",
+  "descripcion": "En 1872 encontraron el Mary Celeste navegando solo. Las diez personas que iban a bordo nunca aparecieron.",
+  "hashtags": ["#misterio", "#curiosidades", "#historiareal", "#barcofantasma", "#shorts"],
+  "escenas": [
+    { "tipo": "gancho", "voz": "Este barco apareció navegando solo… sin una sola persona a bordo.", "rotulo": "EL BARCO FANTASMA", "entorno": "oceano", "personaje": "ninguno", "accion": "quieto", "items": [], "comparacion": null, "cifra": null, "emoji": null },
+    { "tipo": "escena", "voz": "Se llamaba Mary Celeste. En diciembre de mil ochocientos setenta y dos, otro barco lo encontró a la deriva en el Atlántico.", "rotulo": "MARY CELESTE, 1872", "entorno": "oceano", "personaje": "ninguno", "accion": "quieto", "items": [], "comparacion": null, "cifra": null, "emoji": null },
+    { "tipo": "dato", "voz": "Llevaba diez personas: el capitán, su esposa, su hija de dos años y siete marineros. No había nadie.", "rotulo": "NO HABÍA NADIE", "entorno": "noche", "personaje": "ninguno", "accion": "quieto", "items": [], "comparacion": null, "cifra": { "valor": 10, "unidad": "desaparecidos" }, "emoji": null },
+    { "tipo": "lista", "voz": "El barco podía navegar. La carga seguía ahí, las cosas de la tripulación también. Solo faltaba el bote salvavidas.", "rotulo": "LO MÁS EXTRAÑO", "entorno": "noche", "personaje": "ninguno", "accion": "quieto", "items": ["El barco flotaba bien", "La carga seguía ahí", "Faltaba el bote"], "comparacion": null, "cifra": null, "emoji": null },
+    { "tipo": "escena", "voz": "Algunos creen que los vapores del alcohol que transportaban los hicieron temer una explosión y huyeron.", "rotulo": "¿MIEDO A EXPLOTAR?", "entorno": "noche", "personaje": "ninguno", "accion": "quieto", "items": [], "comparacion": null, "cifra": null, "emoji": null },
+    { "tipo": "cierre", "voz": "Pero nunca los encontraron. ¿Tú qué crees que pasó?", "rotulo": "¿QUÉ PASÓ?", "entorno": "oceano", "personaje": "ninguno", "accion": "quieto", "items": [], "comparacion": null, "cifra": null, "emoji": null }
+  ]
+}

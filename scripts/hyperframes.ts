@@ -4,7 +4,7 @@
 //   const dir = await crearProyectoHF({ guion, palabras, cortes, duracion }, "ruta/voz.mp3", pagina, carpeta, n);
 //   await renderHF(dir, "ruta/reel.mp4");
 import { execFile } from "node:child_process";
-import { copyFile, mkdir, writeFile } from "node:fs/promises";
+import { copyFile, mkdir, rename, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
 import { promisify } from "node:util";
@@ -13,7 +13,9 @@ import type { EscenaGuion, Guion, Palabra } from "../src/auto/tipos";
 export const VERSION_HF = "0.10.23";
 
 type Tema = { fondo: string[]; texto: string; acento: string };
-export type PaginaHF = { nombre: string; tema: Tema };
+/** estilo "misterio": oscuro, con música de suspenso (como el video del Paso Diátlov). */
+export type PaginaHF = { nombre: string; tema: Tema; estilo?: "misterio"; etiqueta?: string };
+const MUSICA = "public/musica";
 /** Foto o clip real (URL de Pixabay o archivo local) para el fondo de una escena. */
 export type MedioHF = { tipo: "foto" | "video"; url: string; duracion?: number };
 export type DatosHF = { guion: Guion; palabras: Palabra[]; cortes: number[]; duracion: number; medios?: (MedioHF | null)[] };
@@ -156,10 +158,19 @@ async function bajar(m: MedioHF, destino: string): Promise<boolean> {
     if (/^https?:/i.test(m.url)) {
       const res = await fetch(m.url, { signal: AbortSignal.timeout(60_000) });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const clase = res.headers.get("content-type") ?? "";
+      if (!clase.startsWith(m.tipo === "video" ? "video/" : "image/") && clase !== "application/octet-stream") throw new Error(`no es ${m.tipo} (${clase})`);
       await writeFile(destino, Buffer.from(await res.arrayBuffer()));
     } else {
       if (!existsSync(m.url)) throw new Error("no existe");
       await copyFile(m.url, destino);
+    }
+    if (m.tipo === "foto") {
+      // JPEG normal siempre (algunas vienen como WebP o con varias imágenes dentro y el render falla)
+      const tmp = `${destino}.orig`;
+      await rename(destino, tmp);
+      await promisify(execFile)("ffmpeg", ["-loglevel", "error", "-y", "-i", tmp, "-frames:v", "1", "-vf", "scale='min(2400,iw)':-2", "-q:v", "3", destino]);
+      await rm(tmp);
     }
     return true;
   } catch (e) {
@@ -175,7 +186,9 @@ export async function crearProyectoHF(datos: DatosHF, voz: string, pagina: Pagin
   await copyFile(voz, path.join(dir, "assets", "voz" + path.extname(voz)));
   const { guion, cortes } = datos;
   const total = r(datos.duracion);
-  const { acento, texto } = pagina.tema;
+  const misterio = pagina.estilo === "misterio";
+  const { acento, texto } = misterio ? { acento: "#e8262b", texto: "#f3f3f3" } : pagina.tema;
+  if (misterio) for (const f of ["misterio.mp3", "golpe.mp3"]) await copyFile(path.join(MUSICA, f), path.join(dir, "assets", f));
 
   // Bajar los medios reales; si un clip es muy corto para su escena, se usa como si no hubiera
   const medios: ("foto" | "video" | null)[] = [];
@@ -205,8 +218,8 @@ export async function crearProyectoHF(datos: DatosHF, voz: string, pagina: Pagin
     const fondoHtml =
       medio === "video"
         ? "" // el clip va en la raíz, debajo de la escena
-        : `<div id="e${i}-cam" class="capa" style="background: linear-gradient(170deg, ${f.grad[0]}, ${f.grad[1]})">
-            ${medio === "foto" ? `<img class="foto" src="assets/m${i}.jpg" alt="" />` : `<svg class="capa" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${f.svg}</svg>`}
+        : `<div id="e${i}-cam" class="capa" style="background: linear-gradient(170deg, ${misterio ? "#1d2229" : f.grad[0]}, ${misterio ? "#050607" : f.grad[1]})">
+            ${medio === "foto" ? `<img class="foto" src="assets/m${i}.jpg" alt="" />` : misterio ? "" : `<svg class="capa" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${f.svg}</svg>`}
           </div>`;
     const video =
       medio === "video"
@@ -216,10 +229,11 @@ export async function crearProyectoHF(datos: DatosHF, voz: string, pagina: Pagin
       <div id="e${i}" class="clip escena" data-start="${r(t0)}" data-duration="${r(t1 - t0)}" data-track-index="1">
         <div id="e${i}-in" class="capa">
           ${fondoHtml}
+          ${misterio ? `<div class="gris"></div><div class="noche"></div>` : ""}
           <div class="${medio ? "velo" : "sombra"}"></div>
-          <div id="e${i}-rot" class="rotulo"><span>${esc(e.rotulo)}</span></div>
-          <div class="centro">${cuerpo(e, i, !!medio)}</div>
-          ${e.tipo === "cierre" ? `<div id="e${i}-sigue" class="sigue"><span>Sigue a <b>${esc(pagina.nombre)}</b></span></div>` : ""}
+          <div id="e${i}-rot" class="rotulo"><span>${esc(misterio ? sinEmoji(e.rotulo) : e.rotulo)}</span></div>
+          <div class="centro">${cuerpo(e, i, !!medio || misterio)}</div>
+          ${e.tipo === "cierre" ? `<div id="e${i}-sigue" class="sigue"><span>${misterio ? "SIGUE EL CANAL PARA MÁS CASOS" : `Sigue a <b>${esc(pagina.nombre)}</b>`}</span></div>` : ""}
         </div>
       </div>`;
     return { html, anim: animacion(e, i, t0, t1 - t0, n, medio) };
@@ -274,22 +288,35 @@ export async function crearProyectoHF(datos: DatosHF, voz: string, pagina: Pagin
       .sub { position: absolute; left: 120px; right: 216px; top: 1090px; height: 150px; text-align: center; opacity: 0; overflow: visible;
         font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 74px; line-height: 150px; color: #fff;
         -webkit-text-stroke: 12px #000; paint-order: stroke fill; }
-    </style>
+${misterio ? `      #root { background: #050607; }
+      .gris { position: absolute; inset: 0; background: #808890; mix-blend-mode: saturation; opacity: .75; }
+      .noche { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 62% at 50% 45%, rgba(8,11,18,.45) 35%, rgba(3,4,7,.78) 75%, rgba(0,0,0,.94) 100%); }
+      .rotulo span { background: none; box-shadow: none; border-radius: 0; color: #fff; font-family: "Oswald", sans-serif; font-weight: 700; font-size: 92px; text-transform: uppercase; letter-spacing: .02em; padding: 0 10px 22px; border-bottom: 10px solid ${acento}; text-shadow: 0 8px 34px rgba(0,0,0,.9); }
+      #pagina { font-family: "Space Mono", monospace; letter-spacing: .28em; } #pagina span { background: none; }
+      #punto { display: inline-block; width: 16px; height: 16px; border-radius: 50%; background: ${acento}; margin-right: 16px; }
+      .cifra .num { font-family: "Oswald", sans-serif; color: #fff; } .cifra .unidad { font-family: "Space Mono", monospace; font-size: 42px; color: #ff6b6f; }
+      .item { background: rgba(10,12,16,.86); color: #f3f3f3; border-left: 12px solid ${acento}; border-radius: 4px; font-family: "Oswald", sans-serif; }
+      .sub { font-family: "Oswald", sans-serif; font-size: 82px; }
+      .sigue { font-family: "Space Mono", monospace; font-size: 30px; }
+` : ""}    </style>
   </head>
   <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="${total}" data-width="${W}" data-height="${H}" data-layout-allow-overlap>
       ${escenas.map((s) => s.html).join("\n")}
-      <div id="pagina" class="clip" data-start="0" data-duration="${total}" data-track-index="2" style="z-index: 10"><span>${esc(pagina.nombre.toUpperCase())}</span></div>
+      <div id="pagina" class="clip" data-start="0" data-duration="${total}" data-track-index="2" style="z-index: 10"><span>${misterio ? `<i id="punto"></i>${esc(pagina.etiqueta ?? "EXPEDIENTE REAL")}` : esc(pagina.nombre.toUpperCase())}</span></div>
       <div id="subs" class="clip" data-start="0" data-duration="${total}" data-track-index="3" data-track-kind="captions" style="z-index: 20">
         ${subsHtml}
       </div>
-      <audio id="voz" class="clip" src="assets/voz${path.extname(voz)}" data-start="0" data-track-index="4" data-volume="1"></audio>
+      <audio id="voz" class="clip" src="assets/voz${path.extname(voz)}" data-start="0" data-track-index="4" data-volume="1"></audio>${misterio ? `
+      <audio id="musica" class="clip" src="assets/misterio.mp3" data-start="0" data-duration="${total}" data-track-index="5" data-volume="0.42"></audio>
+      ${guion.escenas.slice(1).map((_, k) => `<audio id="golpe${k}" class="clip" src="assets/golpe.mp3" data-start="${r(Math.max(0, cortes[k + 1] - 0.05))}" data-duration="1.4" data-track-index="${6 + (k % 2)}" data-volume="0.5"></audio>`).join("")}` : ""}
     </div>
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
       ${escenas.map((s) => s.anim).join("\n      ")}
       ${subsAnim}
+      ${misterio ? `tl.fromTo("#punto", { opacity: 1 }, { opacity: 0.15, duration: 0.6, ease: "power1.inOut", yoyo: true, repeat: ${Math.max(1, Math.floor(total / 0.6) - 1)} }, 0);` : ""}
       window.__timelines["main"] = tl;
     </script>
   </body>

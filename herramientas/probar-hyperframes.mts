@@ -19,7 +19,7 @@ await writeFile(path.join(carpeta, "props.json"), JSON.stringify({ guion, ...voz
 
 const iMedios = process.argv.indexOf("--medios");
 const medios = iMedios > 0 ? JSON.parse(await readFile(process.argv[iMedios + 1], "utf8")) : undefined;
-const dir = await crearProyectoHF({ guion, ...voz, medios }, vozMp3, { nombre: p.nombre, tema: p.tema }, carpeta, 0);
+const dir = await crearProyectoHF({ guion, ...voz, medios }, vozMp3, { nombre: p.nombre, tema: p.tema, estilo: process.argv.includes("--misterio") ? "misterio" : undefined }, carpeta, 0);
 console.log(`proyecto: ${dir}`);
 if (!process.argv.includes("--sin-render")) {
   const mp4 = await renderHF(dir, path.join(carpeta, "reel.mp4"));
