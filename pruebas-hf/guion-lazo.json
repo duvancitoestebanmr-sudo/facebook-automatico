@@ -1,0 +1,14 @@
+{
+  "tema": "Lazo perfecto en 1 minuto (con un tenedor)",
+  "titulo": "Lazo perfecto con un tenedor 🎀",
+  "descripcion": "El truco del tenedor para hacer lazos perfectos para tus regalos.",
+  "hashtags": ["#manualidadesfaciles", "#diy", "#ideasrapidas", "#manualidades"],
+  "escenas": [
+    { "tipo": "gancho", "voz": "Este lazo perfecto lo hice… con un tenedor.", "rotulo": "🎀 + 🍴", "entorno": "navidad", "personaje": "emoji", "accion": "saltar", "items": [], "comparacion": null, "cifra": null, "emoji": "🎁" },
+    { "tipo": "lista", "voz": "Solo necesitas cinta delgada, un tenedor y unas tijeras.", "rotulo": "MATERIALES", "entorno": "casa", "personaje": "ninguno", "accion": "quieto", "items": ["🎀 Cinta delgada", "🍴 Un tenedor", "✂️ Tijeras"], "comparacion": null, "cifra": null, "emoji": null },
+    { "tipo": "escena", "voz": "Pasa la cinta alrededor del tenedor, cruzándola por el centro.", "rotulo": "1. ENROLLA Y CRUZA", "entorno": "cocina", "personaje": "emoji", "accion": "olfatear", "items": [], "comparacion": null, "cifra": null, "emoji": "🍴" },
+    { "tipo": "escena", "voz": "Amarra por la mitad, entre los dientes, y saca el lazo.", "rotulo": "2. AMARRA Y SACA", "entorno": "casa", "personaje": "emoji", "accion": "saltar", "items": [], "comparacion": null, "cifra": null, "emoji": "🎀" },
+    { "tipo": "escena", "voz": "Corta las puntas en diagonal, y listo.", "rotulo": "3. CORTA EN DIAGONAL ✂️", "entorno": "cocina", "personaje": "emoji", "accion": "olfatear", "items": [], "comparacion": null, "cifra": null, "emoji": "✂️" },
+    { "tipo": "cierre", "voz": "Guárdalo para tus regalos de Navidad. ¿Lo vas a intentar?", "rotulo": "¿LO INTENTAS? 👇", "entorno": "navidad", "personaje": "emoji", "accion": "saltar", "items": [], "comparacion": null, "cifra": null, "emoji": "🎁" }
+  ]
+}

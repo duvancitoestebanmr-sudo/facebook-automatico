@@ -1,0 +1,14 @@
+{
+  "tema": "Lo que más se lleva en diciembre: brillo, terciopelo y rojo",
+  "titulo": "Lo que más se lleva en diciembre ✨",
+  "descripcion": "Brillo, terciopelo, rojo, metálicos y blanco total: elige uno y deja que sea el centro del look.",
+  "hashtags": ["#moda", "#modacolombia", "#tipsdemoda", "#tendencias", "#lookdefiesta"],
+  "escenas": [
+    { "tipo": "gancho", "voz": "Si en diciembre te vas a arreglar, apuesta por esto.", "rotulo": "LA MODA DE DICIEMBRE ✨", "entorno": "navidad", "personaje": "emoji", "accion": "quieto", "items": [], "comparacion": null, "cifra": null, "emoji": "👗" },
+    { "tipo": "escena", "voz": "Brillo y lentejuelas, pero en una sola prenda.", "rotulo": "1. BRILLO EN UNA PRENDA", "entorno": "noche", "personaje": "emoji", "accion": "olfatear", "items": [], "comparacion": null, "cifra": null, "emoji": "✨" },
+    { "tipo": "escena", "voz": "Terciopelo: elegante, abriga y se ve costoso.", "rotulo": "2. TERCIOPELO", "entorno": "casa", "personaje": "emoji", "accion": "quieto", "items": [], "comparacion": null, "cifra": null, "emoji": "🧥" },
+    { "tipo": "lista", "voz": "El rojo es el color de la temporada, y el dorado o plateado, en zapatos, bolso o aretes.", "rotulo": "3. ROJO Y METÁLICOS", "entorno": "calle", "personaje": "ninguno", "accion": "quieto", "items": ["❤️ Vestido rojo", "💄 Labios rojos", "👠 Zapatos dorados", "💎 Aretes plateados"], "comparacion": null, "cifra": null, "emoji": null },
+    { "tipo": "escena", "voz": "Y para recibir el año, el clásico: blanco total.", "rotulo": "4. BLANCO TOTAL 🤍", "entorno": "cielo", "personaje": "emoji", "accion": "saltar", "items": [], "comparacion": null, "cifra": null, "emoji": "🤍" },
+    { "tipo": "cierre", "voz": "La clave: elige uno, porque si todo brilla, nada brilla. ¿Cuál vas a usar tú?", "rotulo": "¿CUÁL USARÁS? 👇", "entorno": "navidad", "personaje": "emoji", "accion": "saltar", "items": [], "comparacion": null, "cifra": null, "emoji": "👠" }
+  ]
+}

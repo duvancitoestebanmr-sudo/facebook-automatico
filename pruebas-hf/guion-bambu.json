@@ -1,0 +1,13 @@
+{
+  "tema": "La historia del bambú japonés",
+  "titulo": "La historia del bambú japonés 🎋",
+  "descripcion": "Si sientes que no avanzas, quizás estás echando raíces.",
+  "hashtags": ["#historiasconenseñanza", "#reflexiones", "#parabolas", "#aprendizaje"],
+  "escenas": [
+    { "tipo": "gancho", "voz": "Hay una planta que pasa años sin crecer… o eso parece.", "rotulo": "LA HISTORIA DEL BAMBÚ 🎋", "entorno": "noche", "personaje": "emoji", "accion": "quieto", "items": [], "comparacion": null, "cifra": null, "emoji": "🌱" },
+    { "tipo": "escena", "voz": "Se dice que en sus primeros años el bambú casi no se ve. Quien lo siembra lo riega todos los días, sin ver nada.", "rotulo": "AÑOS SIN VER NADA", "entorno": "parque", "personaje": "persona", "accion": "esperar", "items": [], "comparacion": null, "cifra": null, "emoji": null },
+    { "tipo": "dato", "voz": "Pero bajo la tierra está creando raíces fuertes.", "rotulo": "ESTABA CREANDO RAÍCES 🌱", "entorno": "noche", "personaje": "ninguno", "accion": "quieto", "items": [], "comparacion": null, "cifra": { "valor": 5, "unidad": "años echando raíces" }, "emoji": null },
+    { "tipo": "escena", "voz": "Y cuando por fin sale, crece rapidísimo.", "rotulo": "Y DE PRONTO… ¡CRECE!", "entorno": "cielo", "personaje": "emoji", "accion": "saltar", "items": [], "comparacion": null, "cifra": null, "emoji": "🎋" },
+    { "tipo": "cierre", "voz": "Si sientes que no avanzas, quizás estás echando raíces. No te rindas.", "rotulo": "NO TE RINDAS 💛", "entorno": "cielo", "personaje": "emoji", "accion": "quieto", "items": [], "comparacion": null, "cifra": null, "emoji": "💛" }
+  ]
+}

@@ -3,3 +3,5 @@ out/
 .env
 public/auto/
 salida/
+
+pruebas-hf/salida/

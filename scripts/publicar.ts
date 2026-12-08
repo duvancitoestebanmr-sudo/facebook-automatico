@@ -22,9 +22,10 @@ import { buscarFotos, buscarVideos, planearArte, type Arte } from "./fotos";
 import type { PropsReelVideo } from "../src/fb/ReelVideo";
 import type { PropsReelTutorial } from "../src/fb/ReelTutorial";
 import { FORMATO_TUTORIAL, comoGuion, pedirTutorial, type Tutorial } from "./tutorial";
-import type { Guion, PropsVideo } from "../src/auto/tipos";
+import type { Guion, Palabra, PropsVideo } from "../src/auto/tipos";
 import type { PropsDiapositiva, Tema } from "../src/fb/Diapositiva";
 import { aparienciaDelVideo } from "../src/auto/apariencia-dia";
+import { crearProyectoHF, renderHF, type MedioHF } from "./hyperframes";
 
 type Formato = "imagen" | "carrusel" | "reel";
 type Pagina = {
@@ -288,6 +289,27 @@ async function renderDiapositivas(p: Pagina, pub: Publicacion, carpeta: string):
   return archivos;
 }
 
+type VozReel = { palabras: Palabra[]; cortes: number[]; duracion: number };
+
+async function reelHyperFrames(p: Pagina, guion: Guion, voz: VozReel, audio: string, carpeta: string, n: number): Promise<string> {
+  // La IA decide qué buscar en cada escena; primero clips de video reales y, si no hay, una foto real (Pixabay)
+  const duraciones = guion.escenas.map((_, i) => (voz.cortes[i + 1] ?? voz.duracion) - voz.cortes[i]);
+  const artes = await planearArte(p.nombre, p.descripcion, guion.tema, guion.escenas.map((e) => ({ texto: `${e.rotulo} — ${e.voz}` })), true);
+  const clips = await buscarVideos(artes, duraciones, p.diseno === "anime" ? "anime" : undefined);
+  const sinClip = artes.filter((_, i) => !clips[i]);
+  await buscarFotos(sinClip, true);
+  await buscarFotos(sinClip.filter((a) => !a.foto), false);
+  const medios: (MedioHF | null)[] = artes.map((a, i) => {
+    const c = clips[i];
+    return c ? { tipo: "video", url: c.url, duracion: c.duracion } : a.foto ? { tipo: "foto", url: a.foto } : null;
+  });
+  console.log(`   HyperFrames: ${clips.filter(Boolean).length} videos y ${sinClip.filter((a) => a.foto).length} fotos reales de ${artes.length} escenas`);
+  const dir = await crearProyectoHF({ guion, ...voz, medios }, audio, { nombre: p.nombre, tema: p.tema }, carpeta, n);
+  const mp4 = await renderHF(dir, path.join(carpeta, "reel.mp4"));
+  await rm(path.join(dir, "assets"), { recursive: true, force: true }); // no guardar copias pesadas
+  return mp4;
+}
+
 async function renderReel(p: Pagina, guion: Guion, carpeta: string, n: number, tutorial?: Tutorial): Promise<string> {
   await mkdir("public/auto", { recursive: true });
   const audioRel = `auto/voz-${p.clave}-${Date.now()}.mp3`;
@@ -298,6 +320,16 @@ async function renderReel(p: Pagina, guion: Guion, carpeta: string, n: number, t
     soloRespaldo: true,
   });
   console.log(`   voz ${voz.duracion.toFixed(1)} s (${motor})`);
+  // Reels con HyperFrames y fotos/videos reales. Si algo falla, se hace con Remotion como antes.
+  if (!tutorial && process.env.SIN_HYPERFRAMES !== "1") {
+    try {
+      const mp4 = await reelHyperFrames(p, guion, voz, path.join("public", audioRel), carpeta, n);
+      await rm(path.join("public", audioRel));
+      return mp4;
+    } catch (e) {
+      console.warn(`   HyperFrames falló, se usa Remotion: ${String((e as Error).message).slice(0, 400)}`);
+    }
+  }
   paquete = null; // el audio nuevo tiene que entrar en el paquete
   const url = await serveUrl();
   let id = "Auto";

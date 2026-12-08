@@ -1,0 +1,15 @@
+{
+  "tema": "Caño Cristales (Colombia)",
+  "titulo": "El río de los 5 colores 🌈",
+  "descripcion": "En Colombia hay un río de cinco colores, y su rojo no es el agua: es una planta acuática.",
+  "hashtags": ["#cañocristales", "#lugaresincreibles", "#paisajesdecolombia", "#mundoincreible"],
+  "escenas": [
+    { "tipo": "gancho", "voz": "En Colombia hay un río de cinco colores… pero el rojo no es agua.", "rotulo": "EL RÍO DE 5 COLORES 🌈", "entorno": "oceano", "personaje": "emoji", "accion": "quieto", "items": [], "comparacion": null, "cifra": null, "emoji": "🏞️" },
+    { "tipo": "escena", "voz": "Se llama Caño Cristales, en la Serranía de La Macarena. Quédate, que al final te digo cuándo verlo.", "rotulo": "📍 LA MACARENA, META", "entorno": "parque", "personaje": "persona", "accion": "caminar", "items": [], "comparacion": null, "cifra": null, "emoji": null },
+    { "tipo": "dato", "voz": "El rojo es una planta acuática, la Macarenia clavigera, que vive pegada a las rocas.", "rotulo": "UNA PLANTA, NO EL AGUA 🌿", "entorno": "oceano", "personaje": "emoji", "accion": "quieto", "items": [], "comparacion": null, "cifra": null, "emoji": "🌺" },
+    { "tipo": "lista", "voz": "El amarillo es la arena, el verde son las algas, el azul es el agua y el negro, las rocas.", "rotulo": "CADA COLOR TIENE SU RAZÓN", "entorno": "cielo", "personaje": "ninguno", "accion": "quieto", "items": ["🟡 Arena", "🟢 Algas", "🔵 Agua", "⚫ Rocas"], "comparacion": null, "cifra": null, "emoji": null },
+    { "tipo": "dato", "voz": "Por eso no puedes usar bloqueador ni repelente al bañarte: dañarían la planta.", "rotulo": "SIN BLOQUEADOR 🚫", "entorno": "parque", "personaje": "emoji", "accion": "saltar", "items": [], "comparacion": null, "cifra": null, "emoji": "🧴" },
+    { "tipo": "dato", "voz": "Y lo prometido: el mejor momento para verlo es de junio a noviembre.", "rotulo": "JUNIO A NOVIEMBRE 📅", "entorno": "cielo", "personaje": "ninguno", "accion": "quieto", "items": [], "comparacion": null, "cifra": { "valor": 6, "unidad": "meses de colores" }, "emoji": null },
+    { "tipo": "cierre", "voz": "¿Ya lo conoces o está en tu lista?", "rotulo": "¿YA LO CONOCES? 👇", "entorno": "parque", "personaje": "emoji", "accion": "saltar", "items": [], "comparacion": null, "cifra": null, "emoji": "🌈" }
+  ]
+}
