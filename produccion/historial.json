@@ -296,5 +296,61 @@
     "publicarEn": "2026-12-09T00:30:00.000Z",
     "creado": "2026-12-08T23:11:18.565Z",
     "youtubeId": "EzVmILD9_yg"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-09",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "Nutrias marinas tomadas de la mano",
+    "origen": "claude",
+    "facebookId": "2059529221369502",
+    "publicarEn": "2026-12-09T12:30:00.000Z",
+    "creado": "2026-12-09T11:35:29.702Z"
+  },
+  {
+    "pagina": "reflexiones",
+    "fecha": "2026-12-09",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "Perdonarte por lo que no lograste este año",
+    "origen": "claude",
+    "facebookId": "1190695936822354",
+    "publicarEn": "2026-12-09T12:30:00.000Z",
+    "creado": "2026-12-09T11:38:19.642Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2026-12-09",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "Muñeco de nieve hecho con una media reciclada",
+    "origen": "claude",
+    "facebookId": "2892187671174865",
+    "publicarEn": "2026-12-09T12:30:00.000Z",
+    "creado": "2026-12-09T11:39:59.945Z"
+  },
+  {
+    "pagina": "moda",
+    "fecha": "2026-12-09",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "Truco para entallar vestidos y blusas sueltas sin coser",
+    "origen": "claude",
+    "facebookId": "1842693506779632",
+    "publicarEn": "2026-12-09T12:30:00.000Z",
+    "creado": "2026-12-09T11:42:06.353Z"
+  },
+  {
+    "pagina": "youtube",
+    "fecha": "2026-12-09",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "El misterio de los fareros de Eilean Mor",
+    "origen": "claude",
+    "facebookId": null,
+    "publicarEn": "2026-12-09T12:30:00.000Z",
+    "creado": "2026-12-09T11:49:02.927Z",
+    "youtubeId": "_Z8LP2kInmk"
   }
 ]
