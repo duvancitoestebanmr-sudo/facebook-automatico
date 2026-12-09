@@ -408,5 +408,61 @@
     "publicarEn": "2026-12-09T17:30:00.000Z",
     "creado": "2026-12-09T17:07:52.505Z",
     "youtubeId": "jy5Ab_AggOM"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-09",
+    "hora": "19:30",
+    "formato": "reel",
+    "tema": "Pez gota",
+    "origen": "parrilla",
+    "facebookId": "1556441456245560",
+    "publicarEn": "2026-12-10T00:30:00.000Z",
+    "creado": "2026-12-09T23:11:59.898Z"
+  },
+  {
+    "pagina": "reflexiones",
+    "fecha": "2026-12-09",
+    "hora": "19:30",
+    "formato": "reel",
+    "tema": "¿Qué harías si no tuvieras miedo?",
+    "origen": "parrilla",
+    "facebookId": "29930950279861630",
+    "publicarEn": "2026-12-10T00:30:00.000Z",
+    "creado": "2026-12-09T23:18:02.866Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2026-12-09",
+    "hora": "19:30",
+    "formato": "reel",
+    "tema": "¿Papel, tela, madera o resina?",
+    "origen": "parrilla",
+    "facebookId": "2576682096189731",
+    "publicarEn": "2026-12-10T00:30:00.000Z",
+    "creado": "2026-12-09T23:22:22.227Z"
+  },
+  {
+    "pagina": "moda",
+    "fecha": "2026-12-09",
+    "hora": "19:30",
+    "formato": "reel",
+    "tema": "Error vs. acierto: el largo del pantalón",
+    "origen": "parrilla",
+    "facebookId": "1703952744704462",
+    "publicarEn": "2026-12-10T00:30:00.000Z",
+    "creado": "2026-12-09T23:26:24.029Z"
+  },
+  {
+    "pagina": "youtube",
+    "fecha": "2026-12-09",
+    "hora": "19:30",
+    "formato": "reel",
+    "tema": "El río hirviente de Shanay-timpishka",
+    "origen": "claude",
+    "facebookId": null,
+    "publicarEn": "2026-12-10T00:30:00.000Z",
+    "creado": "2026-12-09T23:30:10.337Z",
+    "youtubeId": "Khp2hpZvpgY"
   }
 ]
