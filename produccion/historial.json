@@ -352,5 +352,61 @@
     "publicarEn": "2026-12-09T12:30:00.000Z",
     "creado": "2026-12-09T11:49:02.927Z",
     "youtubeId": "_Z8LP2kInmk"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-09",
+    "hora": "12:30",
+    "formato": "reel",
+    "tema": "Caño Cristales (Colombia)",
+    "origen": "parrilla",
+    "facebookId": "4724117877866369",
+    "publicarEn": "2026-12-09T17:30:00.000Z",
+    "creado": "2026-12-09T16:39:54.365Z"
+  },
+  {
+    "pagina": "reflexiones",
+    "fecha": "2026-12-09",
+    "hora": "12:30",
+    "formato": "reel",
+    "tema": "La historia del bambú japonés",
+    "origen": "parrilla",
+    "facebookId": "1892883251741073",
+    "publicarEn": "2026-12-09T17:30:00.000Z",
+    "creado": "2026-12-09T16:43:00.596Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2026-12-09",
+    "hora": "12:30",
+    "formato": "reel",
+    "tema": "Lazo perfecto en 1 minuto (con un tenedor)",
+    "origen": "parrilla",
+    "facebookId": "1154662907306211",
+    "publicarEn": "2026-12-09T17:30:00.000Z",
+    "creado": "2026-12-09T16:45:47.021Z"
+  },
+  {
+    "pagina": "moda",
+    "fecha": "2026-12-09",
+    "hora": "12:30",
+    "formato": "reel",
+    "tema": "Lo que más se lleva en diciembre: brillo, terciopelo y rojo",
+    "origen": "parrilla",
+    "facebookId": "1738950777896862",
+    "publicarEn": "2026-12-09T17:30:00.000Z",
+    "creado": "2026-12-09T16:49:33.183Z"
+  },
+  {
+    "pagina": "youtube",
+    "fecha": "2026-12-09",
+    "hora": "12:30",
+    "formato": "reel",
+    "tema": "Las piedras rodantes del Valle de la Muerte",
+    "origen": "claude",
+    "facebookId": null,
+    "publicarEn": "2026-12-09T17:30:00.000Z",
+    "creado": "2026-12-09T17:07:52.505Z",
+    "youtubeId": "jy5Ab_AggOM"
   }
 ]
