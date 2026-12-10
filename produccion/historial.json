@@ -475,5 +475,38 @@
     "facebookId": "1010024415056750",
     "publicarEn": "2026-12-11T00:30:00.000Z",
     "creado": "2026-12-10T02:14:56.206Z"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-10",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "El torpor nocturno de los colibríes",
+    "origen": "claude",
+    "facebookId": "2074247259911657",
+    "publicarEn": "2026-12-10T12:30:00.000Z",
+    "creado": "2026-12-10T11:31:38.010Z"
+  },
+  {
+    "pagina": "reflexiones",
+    "fecha": "2026-12-10",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "Cuidar tu paz mental y descansar al final del año",
+    "origen": "claude",
+    "facebookId": "2155376961752106",
+    "publicarEn": "2026-12-10T12:30:00.000Z",
+    "creado": "2026-12-10T11:34:09.353Z"
+  },
+  {
+    "pagina": "moda",
+    "fecha": "2026-12-10",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "Cómo armar un outfit festivo elegante reusando prendas básicas del clóset",
+    "origen": "claude",
+    "facebookId": "1443630117751221",
+    "publicarEn": "2026-12-10T12:30:00.000Z",
+    "creado": "2026-12-10T11:36:45.731Z"
   }
 ]
