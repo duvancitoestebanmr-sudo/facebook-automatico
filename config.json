@@ -68,10 +68,10 @@
     },
     {
       "clave": "manualidades",
-      "nombre": "Crea tus manualidades",
+      "nombre": "Colombia Oculta",
       "id": "123471284194119",
       "secretoToken": "FB_TOKEN_MANUALIDADES",
-      "voz": "es-CO-SalomeNeural",
+      "voz": "es-CO-GonzaloNeural",
       "velocidad": "+4%",
       "estilos": [
         "garabato",
@@ -85,16 +85,22 @@
       ],
       "tema": {
         "fondo": [
-          "#b33a3a",
-          "#e0794d"
+          "#0b1020",
+          "#1d2b4a"
         ],
-        "texto": "#fffaf0",
-        "acento": "#fff07a",
-        "tarjeta": "rgba(0,0,0,0.15)"
+        "texto": "#fdfaf2",
+        "acento": "#ffd23f",
+        "tarjeta": "rgba(0,0,0,0.35)"
       },
-      "diseno": "scrapbook",
-      "reel": "tutorial",
-      "descripcion": "Página de manualidades fáciles y baratas: reciclaje, decoración, navidad, regalos hechos a mano, ideas con niños. Siempre materiales sencillos y pasos claros numerados; si hay silicona caliente, cuchillas o calor, debe hacerlo un adulto. Público colombiano y latinoamericano."
+      "diseno": "simple",
+      "reel": "video",
+      "descripcion": "Página 'Colombia Oculta': historias, lugares y misterios reales de Colombia, contados con mucha intensidad y suspenso para que nadie pueda dejar de ver. Abre con algo que parezca imposible, cada escena deja una duda abierta y cierra con una pregunta para comentar. Solo hechos comprobados: nada inventado; si es leyenda o teoría se dice. Sin violencia gráfica, política ni sucesos recientes con víctimas. Las imágenes buscadas deben mostrar justo lo que se cuenta. Público colombiano y latinoamericano.",
+      "horas": [
+        "19:30"
+      ],
+      "estiloHF": "misterio",
+      "etiquetaHF": "COLOMBIA OCULTA",
+      "soloParrilla": true
     },
     {
       "clave": "moda",

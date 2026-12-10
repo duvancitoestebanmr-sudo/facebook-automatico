@@ -14,7 +14,7 @@ export const VERSION_HF = "0.10.23";
 
 type Tema = { fondo: string[]; texto: string; acento: string };
 /** estilo "misterio": oscuro, con música de suspenso (como el video del Paso Diátlov). */
-export type PaginaHF = { nombre: string; tema: Tema; estilo?: "misterio"; etiqueta?: string };
+export type PaginaHF = { nombre: string; tema: Tema; estilo?: "misterio"; etiqueta?: string; fotosReales?: boolean };
 const MUSICA = "public/musica";
 /** Foto o clip real (URL de Pixabay o archivo local) para el fondo de una escena. */
 export type MedioHF = { tipo: "foto" | "video"; url: string; duracion?: number };
@@ -219,7 +219,9 @@ export async function crearProyectoHF(datos: DatosHF, voz: string, pagina: Pagin
       medio === "video"
         ? "" // el clip va en la raíz, debajo de la escena
         : `<div id="e${i}-cam" class="capa" style="background: linear-gradient(170deg, ${misterio ? "#1d2229" : f.grad[0]}, ${misterio ? "#050607" : f.grad[1]})">
-            ${medio === "foto" ? `<img class="foto" src="assets/m${i}.jpg" alt="" />` : misterio ? "" : `<svg class="capa" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${f.svg}</svg>`}
+            ${medio === "foto" ? pagina.fotosReales
+              ? `<img class="foto borrosa" src="assets/m${i}.jpg" alt="" /><img class="marco" src="assets/m${i}.jpg" alt="" />`
+              : `<img class="foto" src="assets/m${i}.jpg" alt="" />` : misterio ? "" : `<svg class="capa" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${f.svg}</svg>`}
           </div>`;
     const video =
       medio === "video"
@@ -229,11 +231,11 @@ export async function crearProyectoHF(datos: DatosHF, voz: string, pagina: Pagin
       <div id="e${i}" class="clip escena" data-start="${r(t0)}" data-duration="${r(t1 - t0)}" data-track-index="1">
         <div id="e${i}-in" class="capa">
           ${fondoHtml}
-          ${misterio ? `<div class="gris"></div><div class="noche"></div>` : ""}
-          <div class="${medio ? "velo" : "sombra"}"></div>
+          ${misterio && !pagina.fotosReales ? `<div class="gris"></div><div class="noche"></div>` : ""}
+          ${pagina.fotosReales ? "" : `<div class="${medio ? "velo" : "sombra"}"></div>`}
           <div id="e${i}-rot" class="rotulo"><span>${esc(misterio ? sinEmoji(e.rotulo) : e.rotulo)}</span></div>
           <div class="centro">${cuerpo(e, i, !!medio || misterio)}</div>
-          ${e.tipo === "cierre" ? `<div id="e${i}-sigue" class="sigue"><span>${misterio ? "SIGUE EL CANAL PARA VER MÁS" : `Sigue a <b>${esc(pagina.nombre)}</b>`}</span></div>` : ""}
+          ${e.tipo === "cierre" ? `<div id="e${i}-sigue" class="sigue"><span>${misterio ? (pagina.fotosReales ? "SIGUE LA PÁGINA PARA VER MÁS" : "SIGUE EL CANAL PARA VER MÁS") : `Sigue a <b>${esc(pagina.nombre)}</b>`}</span></div>` : ""}
         </div>
       </div>`;
     return { html, anim: animacion(e, i, t0, t1 - t0, n, medio) };
@@ -265,6 +267,8 @@ export async function crearProyectoHF(datos: DatosHF, voz: string, pagina: Pagin
       .escena { position: absolute; inset: 0; overflow: hidden; z-index: 1; }
       .fondo-video { position: absolute; left: 0; top: 0; width: ${W}px; height: ${H}px; object-fit: cover; z-index: 0; }
       .foto { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }
+      .borrosa { filter: blur(28px) brightness(.38); transform: scale(1.1); }
+      .marco { position: absolute; left: 0; top: 650px; width: 1080px; height: 420px; object-fit: cover; box-shadow: 0 20px 60px rgba(0,0,0,.7); }
       .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.1) 30%, rgba(0,0,0,.1) 50%, rgba(0,0,0,.6) 75%, rgba(0,0,0,.75) 100%); }
       .capa { position: absolute; inset: 0; }
       .sombra { position: absolute; inset: 0; background: radial-gradient(ellipse 90% 70% at 50% 45%, rgba(0,0,0,0) 50%, rgba(0,0,0,.45) 100%); }
@@ -285,7 +289,7 @@ export async function crearProyectoHF(datos: DatosHF, voz: string, pagina: Pagin
       .sigue { position: absolute; left: 120px; right: 192px; top: 1000px; text-align: center; font-size: 40px; font-weight: 700; } .sigue span { display: inline-block; color: #fff; background: rgba(0,0,0,.6); padding: 12px 26px; border-radius: 40px; }
       #pagina { position: absolute; left: 120px; right: 192px; top: 296px; text-align: center; font-size: 30px; font-weight: 800; letter-spacing: .08em; } #pagina span { display: inline-block; color: #fff; background: rgba(0,0,0,.55); padding: 8px 20px; border-radius: 30px; }
       #subs { position: absolute; inset: 0; pointer-events: none; }
-      .sub { position: absolute; left: 120px; right: 216px; top: 1090px; height: 150px; text-align: center; opacity: 0; overflow: visible;
+      .sub { position: absolute; left: 120px; right: 216px; top: 1100px; height: 150px; text-align: center; opacity: 0; overflow: visible;
         font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 74px; line-height: 150px; color: #fff;
         -webkit-text-stroke: 12px #000; paint-order: stroke fill; }
 ${misterio ? `      #root { background: #050607; }

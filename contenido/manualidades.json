@@ -1,1938 +1,387 @@
 {
-  "2026-12-03 12:30": {
-    "formato": "reel",
-    "serie": "🎄 Decoración navideña DIY",
-    "tema": "Estrella navideña con palitos de helado",
-    "idea": "Estrella de 5 puntas pintada y con escarcha para el árbol o la puerta.",
-    "hashtags": "#navidaddiy #decoracionnavideña #manualidadesnavideñas #diy",
-    "reel": {
-      "titulo": "🎄 Estrella navideña con palitos de helado",
-      "duracion": "35 s",
-      "materiales": "Palitos de helado, pegamento, pintura acrílica, escarcha, cinta",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Estrella terminada brillando en el árbol",
-          "narracion": "Esta estrella cuesta menos de lo que crees.",
-          "pantalla": "⭐ Con palitos de helado"
-        },
-        {
-          "tiempo": "3–10 s",
-          "visual": "Materiales sobre la mesa",
-          "narracion": "Solo necesitas 5 palitos de helado, pegamento, pintura y escarcha.",
-          "pantalla": "Materiales 👇"
-        },
-        {
-          "tiempo": "10–24 s",
-          "visual": "Manos pegando los palitos en forma de estrella, luego pintando",
-          "narracion": "Pega los palitos formando una estrella, pinta y, antes de que se seque, echa la escarcha.",
-          "pantalla": "1. Pega · 2. Pinta · 3. Escarcha"
-        },
-        {
-          "tiempo": "24–35 s",
-          "visual": "Pegando la cinta y colgándola",
-          "narracion": "Pega una cinta atrás y listo. ¿De qué color la harías tú?",
-          "pantalla": "¿Qué color? 👇"
-        }
-      ]
+ "2026-12-10 19:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "El tesoro hundido del galeón San José",
+  "descripcion": "Bajo el mar de Cartagena duerme uno de los tesoros más grandes del mundo 🌊\nSe hundió en una sola tarde y tardaron más de 300 años en encontrarlo.\n¿Crees que deberían sacarlo o dejarlo allá abajo? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "El tesoro que Colombia tiene bajo el mar",
+   "escenas": [
+    {
+     "visual": "mar oscuro y profundo",
+     "narracion": "Frente a Cartagena hay un tesoro hundido que nadie ha podido sacar.",
+     "pantalla": "600 METROS ABAJO",
+     "foto": "contenido/fotos/2026-12-10/1.jpg"
     },
-    "descripcion": "Estrella navideña con palitos de helado ⭐ ¿La harías? #navidaddiy #manualidades"
-  },
-  "2026-12-03 19:30": {
-    "formato": "carrusel",
-    "serie": "🧰 Materiales",
-    "tema": "Kit básico para empezar en manualidades",
-    "idea": "Los 8 materiales que todo principiante necesita.",
-    "hashtags": "#materiales #manualidades #diy #papeleria",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "KIT BÁSICO PARA EMPEZAR EN MANUALIDADES 🧰",
-        "imagen": "Mesa con materiales ordenados"
-      },
-      {
-        "pieza": "Diapositiva 2",
-        "texto": "✂️ Tijeras buenas (una para papel y otra para tela).",
-        "imagen": "Tijeras"
-      },
-      {
-        "pieza": "Diapositiva 3",
-        "texto": "🔫 Pistola de silicona y barras.",
-        "imagen": "Pistola de silicona"
-      },
-      {
-        "pieza": "Diapositiva 4",
-        "texto": "🧴 Pegante blanco y pegante en barra.",
-        "imagen": "Pegantes"
-      },
-      {
-        "pieza": "Diapositiva 5",
-        "texto": "🎨 Pinturas acrílicas y pinceles.",
-        "imagen": "Pinturas y pinceles"
-      },
-      {
-        "pieza": "Diapositiva 6",
-        "texto": "📏 Regla, lápiz y bisturí con base de corte.",
-        "imagen": "Regla, lápiz, bisturí"
-      },
-      {
-        "pieza": "Diapositiva 7",
-        "texto": "📄 Cartulina, papel de colores y cinta de enmascarar.",
-        "imagen": "Papeles y cinta"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Cuántos ya tienes? 👇 · Guarda este post 📌 y síguenos para más ideas",
-        "imagen": "Logo de la página"
-      }
-    ],
-    "descripcion": "Lo básico para empezar en manualidades 🧰 ¿Cuántos ya tienes? #materiales #manualidades"
-  },
-  "2026-12-04 12:30": {
-    "formato": "carrusel",
-    "serie": "🧒 Manualidades con niños",
-    "tema": "Muñeco de nieve con una media",
-    "idea": "Media blanca + arroz + botones: sin coser.",
-    "hashtags": "#manualidadesparaniños #niños #diyniños #manualidades",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "MUÑECO DE NIEVE CON UNA MEDIA ⛄ (SIN COSER)",
-        "imagen": "Muñeco terminado"
-      },
-      {
-        "pieza": "Materiales",
-        "texto": "Media blanca · arroz · 2 ligas · botones · cinta o retazo de tela · marcador",
-        "imagen": "Materiales sobre la mesa"
-      },
-      {
-        "pieza": "Paso 1",
-        "texto": "Corta la media a la altura del talón y llénala de arroz.",
-        "imagen": "Media llena de arroz"
-      },
-      {
-        "pieza": "Paso 2",
-        "texto": "Cierra con una liga arriba y otra en el medio para formar la cabeza.",
-        "imagen": "Dos bolitas formadas"
-      },
-      {
-        "pieza": "Paso 3",
-        "texto": "Pega los botones, dibuja la cara y ponle una bufanda de tela.",
-        "imagen": "Decorando"
-      },
-      {
-        "pieza": "Paso 4",
-        "texto": "Con la punta de la media que sobró, hazle un gorrito.",
-        "imagen": "Muñeco con gorro"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Lo harías con tus hijos? 👇 · Guarda este post 📌 y síguenos para más ideas",
-        "imagen": "Niño con su muñeco"
-      }
-    ],
-    "descripcion": "Muñeco de nieve con una media ⛄ ¡Sin coser! #manualidadesparaniños"
-  },
-  "2026-12-04 19:30": {
-    "formato": "imagen",
-    "serie": "⚠️ Error común",
-    "tema": "La silicona caliente deja \"hilos\"",
-    "idea": "Por qué pasa y cómo evitarlo.",
-    "hashtags": "#errorescomunes #trucosdiy #manualidades #diy",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: ¿LA SILICONA TE DEJA \"HILOS\"? 😩 · Pasa porque la pistola no está bien caliente o porque retiras rápido · Espera a que caliente bien · Al terminar, gira la pistola en círculo antes de retirarla · Los hilos secos se quitan con un secador",
-        "imagen": "Foto de una pieza con hilos de silicona vs. una pieza limpia"
-      }
-    ],
-    "descripcion": "¿A ti también te pasa? 😩 #errorescomunes #trucosdiy"
-  },
-  "2026-12-05 12:30": {
-    "formato": "reel",
-    "serie": "🔄 Antes y después",
-    "tema": "Frasco de vidrio → farol navideño",
-    "idea": "Transformación con pintura escarchada, cuerda y velita LED.",
-    "hashtags": "#antesydespues #upcycling #diy #manualidades",
-    "reel": {
-      "titulo": "🔄 Frasco de vidrio → farol navideño",
-      "duracion": "30 s",
-      "materiales": "Frasco de vidrio, pintura escarchada o pegante + escarcha, cuerda de yute, velita LED",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Frasco vacío y sucio → corte al farol encendido",
-          "narracion": "No botes tus frascos de vidrio.",
-          "pantalla": "❌🗑️ ¡No lo botes!"
-        },
-        {
-          "tiempo": "3–12 s",
-          "visual": "Limpiando y quitando la etiqueta",
-          "narracion": "Quita la etiqueta con agua tibia y limpia bien el vidrio.",
-          "pantalla": "Paso 1: limpiar"
-        },
-        {
-          "tiempo": "12–24 s",
-          "visual": "Pintando con pegante y escarcha, amarrando la cuerda",
-          "narracion": "Pinta el exterior con pegante y escarcha, y amarra una cuerda en la boca.",
-          "pantalla": "Paso 2: decorar"
-        },
-        {
-          "tiempo": "24–30 s",
-          "visual": "Velita LED dentro, luces apagadas",
-          "narracion": "Pon una velita LED adentro… y mira esto.",
-          "pantalla": "✨ Antes → Después"
-        }
-      ]
+    {
+     "visual": "barco de vela antiguo en tormenta",
+     "narracion": "Es el galeón San José. En mil setecientos ocho iba cargado de oro, plata y esmeraldas rumbo a España.",
+     "pantalla": "AÑO 1708",
+     "foto": "contenido/fotos/2026-12-10/2.jpg"
     },
-    "descripcion": "De frasco vacío a farol navideño ✨ #antesydespues #diy"
-  },
-  "2026-12-05 19:30": {
-    "formato": "imagen",
-    "serie": "🏆 Reto de la semana",
-    "tema": "Reto: decora un frasco",
-    "idea": "Muéstranos tu frasco decorado esta semana.",
-    "hashtags": "#retodiy #comunidad #manualidades #diy",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: RETO DE LA SEMANA 🏆 · Decora un frasco de vidrio · Sube tu foto en los comentarios o etiquétanos · Las mejores saldrán en nuestras historias",
-        "imagen": "Varios frascos decorados de distintos estilos"
-      }
-    ],
-    "descripcion": "🏆 Reto de la semana: decora un frasco y muéstranoslo #retodiy"
-  },
-  "2026-12-06 12:30": {
-    "formato": "carrusel",
-    "serie": "💡 5 ideas",
-    "tema": "5 ideas para decorar velas (Día de las Velitas)",
-    "idea": "Ideas fáciles para la noche del 7 de diciembre.",
-    "hashtags": "#ideasdiy #inspiracion #manualidades #diy",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "5 IDEAS PARA DECORAR VELAS 🕯️ (NOCHE DE VELITAS)",
-        "imagen": "Velas decoradas encendidas"
-      },
-      {
-        "pieza": "Idea 1",
-        "texto": "Vaso con sal gruesa y una ramita.",
-        "imagen": "Vela en vaso con sal"
-      },
-      {
-        "pieza": "Idea 2",
-        "texto": "Frasco envuelto en cuerda de yute.",
-        "imagen": "Frasco con yute"
-      },
-      {
-        "pieza": "Idea 3",
-        "texto": "Faroles de papel calado (usa velita LED).",
-        "imagen": "Farol de papel"
-      },
-      {
-        "pieza": "Idea 4",
-        "texto": "Velas con cinta de encaje alrededor.",
-        "imagen": "Vela con encaje"
-      },
-      {
-        "pieza": "Idea 5",
-        "texto": "Hojas secas pegadas en un vaso de vidrio.",
-        "imagen": "Vaso con hojas secas"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "⚠️ Nunca dejes velas encendidas sin vigilancia. ¿Cuál harás? 👇",
-        "imagen": "Fila de velas"
-      }
-    ],
-    "descripcion": "5 ideas para decorar velas para el Día de las Velitas 🕯️ #nochedevelitas #ideasdiy"
-  },
-  "2026-12-06 19:30": {
-    "formato": "reel",
-    "serie": "🎁 Regalo DIY",
-    "tema": "Vela aromática en taza",
-    "idea": "Regalo con cera de soya, mecha y aceite esencial.",
-    "hashtags": "#regalosdiy #regaloshechosamano #navidad #diy",
-    "reel": {
-      "titulo": "🎁 Vela aromática en taza",
-      "duracion": "40 s",
-      "materiales": "Taza resistente al calor, cera de soya en escamas, mecha con base, aceite esencial, palito para sostener la mecha",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Taza con vela encendida y vapor",
-          "narracion": "El regalo más fácil y bonito que puedes hacer esta Navidad.",
-          "pantalla": "🎁 Regalo en 10 minutos"
-        },
-        {
-          "tiempo": "3–14 s",
-          "visual": "Derritiendo la cera a baño maría",
-          "narracion": "Derrite la cera de soya a baño maría, nunca directo al fuego.",
-          "pantalla": "⚠️ Siempre a baño maría"
-        },
-        {
-          "tiempo": "14–26 s",
-          "visual": "Pegando la mecha al fondo y sosteniéndola con un palito",
-          "narracion": "Pega la mecha al fondo de la taza y sostenla derecha con un palito.",
-          "pantalla": "Mecha centrada 📍"
-        },
-        {
-          "tiempo": "26–36 s",
-          "visual": "Agregando aceite esencial y vertiendo",
-          "narracion": "Agrega unas gotas de aceite esencial, vierte la cera y deja secar varias horas.",
-          "pantalla": "+ aroma 🌿"
-        },
-        {
-          "tiempo": "36–40 s",
-          "visual": "Taza envuelta con lazo",
-          "narracion": "¿A quién se la regalarías? Etiquétalo.",
-          "pantalla": "Etiqueta a quién 👇"
-        }
-      ]
+    {
+     "visual": "explosión y humo en el mar",
+     "narracion": "Pero una flota inglesa lo atacó. En plena batalla, el barco explotó y se hundió en minutos.",
+     "pantalla": "SE HUNDIÓ EN MINUTOS",
+     "foto": "contenido/fotos/2026-12-10/3.jpg"
     },
-    "descripcion": "Vela aromática en taza: el regalo perfecto 🕯️☕ #regalosdiy #velas"
-  },
-  "2026-12-07 12:30": {
-    "formato": "reel",
-    "serie": "⭐ ⭐ Fecha especial",
-    "tema": "Farolito de papel para la Noche de Velitas",
-    "idea": "Farol con papel de colores y una velita LED.",
-    "hashtags": "#navidad #diy #manualidades #fechaespecial",
-    "reel": {
-      "titulo": "⭐ Farolito de papel para la Noche de Velitas",
-      "duracion": "35 s",
-      "materiales": "Papel de colores o papel mantequilla, pegante en barra, tijeras, velita LED, cuerda",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Fila de farolitos de papel encendidos de noche",
-          "narracion": "Tus faroles para esta noche, hechos en 5 minutos.",
-          "pantalla": "🕯️ Noche de Velitas"
-        },
-        {
-          "tiempo": "3–14 s",
-          "visual": "Doblando una hoja a la mitad y haciendo cortes",
-          "narracion": "Dobla una hoja a lo largo y haz cortes desde el doblez, sin llegar al borde.",
-          "pantalla": "Cortes sin llegar al borde ✂️"
-        },
-        {
-          "tiempo": "14–25 s",
-          "visual": "Abriendo la hoja y pegándola en forma de cilindro",
-          "narracion": "Ábrela, únela en forma de tubo y pega una tira arriba para colgarla.",
-          "pantalla": "Forma de farol 🏮"
-        },
-        {
-          "tiempo": "25–35 s",
-          "visual": "Velita LED dentro, varios colores",
-          "narracion": "Adentro, una velita LED: es más seguro con papel. ¡Feliz Noche de Velitas!",
-          "pantalla": "¡Feliz Noche de Velitas! ✨"
-        }
-      ]
+    {
+     "visual": "olas de noche",
+     "narracion": "Iban unas seiscientas personas. Casi ninguna sobrevivió.",
+     "pantalla": "CASI NADIE SOBREVIVIÓ",
+     "foto": "contenido/fotos/2026-12-10/4.jpg"
     },
-    "descripcion": "Farolito de papel para esta Noche de Velitas 🕯️🇨🇴 #nochedevelitas #diy"
-  },
-  "2026-12-07 19:30": {
-    "formato": "imagen",
-    "serie": "📌 Tip o truco",
-    "tema": "Usa velas LED en faroles de papel",
-    "idea": "Seguridad: el papel y la llama no se llevan.",
-    "hashtags": "#trucosdiy #tips #manualidades #diy",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: 📌 TIP DE SEGURIDAD · En faroles de papel usa velas LED, no velas de verdad · El papel se prende muy fácil · Las LED duran toda la noche y se ven igual de bonitas",
-        "imagen": "Farol de papel con velita LED de noche"
-      }
-    ],
-    "descripcion": "Faroles de papel + velas LED = noche segura 🕯️ #nochedevelitas #tips"
-  },
-  "2026-12-08 12:30": {
-    "formato": "carrusel",
-    "serie": "♻️ Hazlo con reciclaje",
-    "tema": "Adornos navideños con rollos de papel higiénico",
-    "idea": "Renos, estrellas y Papá Noel con rollos de cartón.",
-    "hashtags": "#reciclaje #manualidadesrecicladas #diy #ecofriendly",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "ADORNOS NAVIDEÑOS CON ROLLOS DE PAPEL ♻️🎄",
-        "imagen": "Varios adornos terminados"
-      },
-      {
-        "pieza": "Diapositiva 2",
-        "texto": "🦌 Reno: pinta el rollo de café, pega ojos móviles y cuernos de cartulina.",
-        "imagen": "Reno de rollo"
-      },
-      {
-        "pieza": "Diapositiva 3",
-        "texto": "🎅 Papá Noel: rojo abajo, piel en el medio y algodón como barba.",
-        "imagen": "Papá Noel de rollo"
-      },
-      {
-        "pieza": "Diapositiva 4",
-        "texto": "⭐ Estrella: corta el rollo en anillos, aplánalos y pégalos formando una estrella.",
-        "imagen": "Estrella de anillos"
-      },
-      {
-        "pieza": "Diapositiva 5",
-        "texto": "🐧 Pingüino: negro con barriga blanca y pico naranja.",
-        "imagen": "Pingüino de rollo"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Cuál harías primero? 👇 · Guarda este post 📌 y síguenos para más ideas",
-        "imagen": "Todos los adornos juntos"
-      }
-    ],
-    "descripcion": "Adornos navideños con rollos de papel higiénico ♻️🎄 #reciclaje #navidaddiy"
-  },
-  "2026-12-08 19:30": {
-    "formato": "reel",
-    "serie": "🎧 Proceso relajante",
-    "tema": "Bolas de Navidad marmoleadas",
-    "idea": "Técnica del esmalte sobre agua: hipnótico de ver.",
-    "hashtags": "#satisfying #asmr #manualidades #diy",
-    "reel": {
-      "titulo": "🎧 Bolas de Navidad marmoleadas",
-      "duracion": "30 s",
-      "materiales": "Bolas de Navidad blancas, esmaltes de uñas, recipiente con agua, palillo, guantes",
-      "escenas": [
-        {
-          "tiempo": "0–8 s",
-          "visual": "Gotas de esmalte cayendo en el agua y expandiéndose",
-          "narracion": "(sin narración)",
-          "pantalla": "Esmalte sobre agua 💅"
-        },
-        {
-          "tiempo": "8–16 s",
-          "visual": "Palillo mezclando colores",
-          "narracion": "(sin narración)",
-          "pantalla": "Mezcla suave con un palillo"
-        },
-        {
-          "tiempo": "16–25 s",
-          "visual": "Bola sumergiéndose y saliendo marmoleada",
-          "narracion": "(sin narración)",
-          "pantalla": "Sumerge… y gira 🔄"
-        },
-        {
-          "tiempo": "25–30 s",
-          "visual": "Bolas secas colgadas en el árbol",
-          "narracion": "(sin narración)",
-          "pantalla": "¿Cuál es tu combinación favorita? 👇"
-        }
-      ]
+    {
+     "visual": "submarino explorando el fondo del mar",
+     "narracion": "Durante tres siglos nadie supo dónde estaba. Colombia anunció su hallazgo en dos mil quince, a unos seiscientos metros de profundidad.",
+     "pantalla": "HALLADO EN 2015",
+     "foto": "contenido/fotos/2026-12-10/5.jpg"
     },
-    "descripcion": "No podrás dejar de mirarlo 😍🎄 #satisfying #navidaddiy"
-  },
-  "2026-12-09 12:30": {
-    "formato": "reel",
-    "serie": "⏱️ Manualidad en 1 minuto",
-    "tema": "Lazo perfecto en 1 minuto (con un tenedor)",
-    "idea": "Moño pequeño para regalos usando un tenedor como molde.",
-    "hashtags": "#manualidadesfaciles #diy #ideasrapidas #manualidades",
-    "reel": {
-      "titulo": "⏱️ Lazo perfecto en 1 minuto (con un tenedor)",
-      "duracion": "30 s",
-      "materiales": "Cinta de tela delgada, un tenedor, tijeras",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Lazo diminuto perfecto en un regalo",
-          "narracion": "Este lazo lo hice con un tenedor.",
-          "pantalla": "🎀 + 🍴"
-        },
-        {
-          "tiempo": "3–14 s",
-          "visual": "Enrollando la cinta entre los dientes del tenedor",
-          "narracion": "Pasa la cinta alrededor del tenedor, cruzándola por el centro.",
-          "pantalla": "Enrolla y cruza"
-        },
-        {
-          "tiempo": "14–24 s",
-          "visual": "Amarrando por el medio y sacándolo",
-          "narracion": "Amarra por la mitad, entre los dientes, y saca el lazo.",
-          "pantalla": "Amarra y saca"
-        },
-        {
-          "tiempo": "24–30 s",
-          "visual": "Cortando las puntas en diagonal",
-          "narracion": "Corta las puntas en diagonal. Guárdalo para tus regalos.",
-          "pantalla": "Guárdalo 📌"
-        }
-      ]
+    {
+     "visual": "monedas de oro antiguas",
+     "narracion": "En dos mil veinticinco subieron las primeras piezas: un cañón, monedas y porcelana. El resto sigue allá abajo.",
+     "pantalla": "EL RESTO SIGUE ALLÍ",
+     "foto": "contenido/fotos/2026-12-10/6.jpg"
     },
-    "descripcion": "El truco del tenedor para hacer lazos perfectos 🎀 #manualidadesfaciles"
+    {
+     "visual": "mar al atardecer",
+     "narracion": "¿Tú lo sacarías o lo dejarías descansar? Cuéntame en los comentarios.",
+     "pantalla": "¿QUÉ HARÍAS TÚ?",
+     "foto": "contenido/fotos/2026-12-10/7.jpg"
+    }
+   ]
   },
-  "2026-12-09 19:30": {
-    "formato": "imagen",
-    "serie": "💬 Pregunta al público",
-    "tema": "¿Papel, tela, madera o resina?",
-    "idea": "¿Con qué material te gusta más trabajar?",
-    "hashtags": "#comunidad #manualidades #diy #creativos",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: ¿CON QUÉ MATERIAL TE GUSTA MÁS TRABAJAR? · 1️⃣ Papel · 2️⃣ Tela · 3️⃣ Madera · 4️⃣ Resina · Responde con el número 👇",
-        "imagen": "Cuadrícula de 4 fotos numeradas"
-      }
-    ],
-    "descripcion": "Cuéntanos 👇 #comunidad #manualidades"
-  },
-  "2026-12-10 12:30": {
-    "formato": "reel",
-    "serie": "🎄 Decoración navideña DIY",
-    "tema": "Corona navideña con pinzas de ropa",
-    "idea": "Corona con aro de alambre y pinzas pintadas de verde.",
-    "hashtags": "#navidaddiy #decoracionnavideña #manualidadesnavideñas #diy",
-    "reel": {
-      "titulo": "🎄 Corona navideña con pinzas de ropa",
-      "duracion": "35 s",
-      "materiales": "Aro de alambre o de cartón, pinzas de ropa de madera, pintura verde, lazo rojo, pompones",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Corona colgada en una puerta",
-          "narracion": "Esta corona está hecha con pinzas de ropa.",
-          "pantalla": "🎄 Con pinzas de ropa"
-        },
-        {
-          "tiempo": "3–12 s",
-          "visual": "Pintando las pinzas de verde",
-          "narracion": "Pinta unas 40 pinzas de verde y déjalas secar.",
-          "pantalla": "Unas 40 pinzas"
-        },
-        {
-          "tiempo": "12–25 s",
-          "visual": "Prensando las pinzas alrededor del aro",
-          "narracion": "Préndelas alrededor de un aro, bien juntas, sin pegamento.",
-          "pantalla": "Sin pegamento 👌"
-        },
-        {
-          "tiempo": "25–35 s",
-          "visual": "Pegando el lazo y los pompones",
-          "narracion": "Termina con un lazo rojo y pompones. ¿La pondrías en tu puerta?",
-          "pantalla": "¿La pondrías? 👇"
-        }
-      ]
+  "creditos": "Fotos: Wikimedia Commons · Jdmacarenoq (CC BY-SA 4.0) · Peter Monamy (Public domain) · Samuel Scott (Public domain) · Johan Christian Dahl (Public domain) · nattou (Public domain) · portableantiquities (CC BY 2.0) · Bernard Gagnon (CC BY-SA 4.0)"
+ },
+ "2026-12-11 19:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "Armero, el pueblo que desapareció en una noche",
+  "descripcion": "Se acostaron en un pueblo próspero. Al amanecer ya no existía 🌋\nArmero, 13 de noviembre de 1985.\nSi en tu familia recuerdan esa noche, cuéntalo con respeto en los comentarios 🕯️",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "El pueblo que desapareció en una noche",
+   "escenas": [
+    {
+     "visual": "volcán nevado de noche",
+     "narracion": "Un pueblo entero de Colombia desapareció en una sola noche.",
+     "pantalla": "UNA SOLA NOCHE",
+     "foto": "contenido/fotos/2026-12-11/1.jpg"
     },
-    "descripcion": "Corona navideña con pinzas de ropa 🎄 ¡Súper económica! #decoracionnavideña #diy"
-  },
-  "2026-12-10 19:30": {
-    "formato": "carrusel",
-    "serie": "🧰 Materiales",
-    "tema": "Qué pegamento usar para cada material",
-    "idea": "Guía rápida: papel, tela, madera, vidrio, plástico.",
-    "hashtags": "#materiales #manualidades #diy #papeleria",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "¿QUÉ PEGAMENTO USAR PARA CADA MATERIAL? 🧴",
-        "imagen": "Varios pegamentos"
-      },
-      {
-        "pieza": "Papel",
-        "texto": "Pegante en barra o pegante blanco en poca cantidad.",
-        "imagen": "Papel pegado"
-      },
-      {
-        "pieza": "Tela",
-        "texto": "Pegante textil o silicona caliente.",
-        "imagen": "Tela pegada"
-      },
-      {
-        "pieza": "Madera",
-        "texto": "Pegante blanco para madera (colbón de carpintería).",
-        "imagen": "Palitos pegados"
-      },
-      {
-        "pieza": "Vidrio",
-        "texto": "Silicona transparente o pegante especial para vidrio.",
-        "imagen": "Frasco decorado"
-      },
-      {
-        "pieza": "Plástico",
-        "texto": "Silicona caliente o pegante de contacto (con ventilación).",
-        "imagen": "Botella decorada"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "Guarda este post 📌 y síguenos para más ideas",
-        "imagen": "Logo"
-      }
-    ],
-    "descripcion": "¿Qué pegamento usar? Guárdalo 📌 #materiales #trucosdiy"
-  },
-  "2026-12-11 12:30": {
-    "formato": "carrusel",
-    "serie": "🧒 Manualidades con niños",
-    "tema": "Renos con huellas de manos",
-    "idea": "Manualidad para niños con pintura y ojos móviles.",
-    "hashtags": "#manualidadesparaniños #niños #diyniños #manualidades",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "RENOS CON HUELLAS DE MANOS 🦌🖐️",
-        "imagen": "Reno terminado en cartulina"
-      },
-      {
-        "pieza": "Materiales",
-        "texto": "Cartulina · pintura café (lavable) · ojos móviles · pompón rojo · marcador",
-        "imagen": "Materiales"
-      },
-      {
-        "pieza": "Paso 1",
-        "texto": "Pinta la mano del niño de café y estámpala en la cartulina con los dedos abiertos: esos son los cuernos.",
-        "imagen": "Huella en cartulina"
-      },
-      {
-        "pieza": "Paso 2",
-        "texto": "Estampa el pie o un óvalo café abajo para la cara.",
-        "imagen": "Cara del reno"
-      },
-      {
-        "pieza": "Paso 3",
-        "texto": "Pega los ojos y el pompón rojo como nariz.",
-        "imagen": "Detalle de la cara"
-      },
-      {
-        "pieza": "Paso 4",
-        "texto": "Escribe el nombre y el año: será un recuerdo.",
-        "imagen": "Cartulina con nombre y 2026"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "Etiqueta a alguien que lo haría con sus hijos 👇",
-        "imagen": "Niño mostrando su reno"
-      }
-    ],
-    "descripcion": "Renos con huellas de manos 🦌🖐️ Un recuerdo para toda la vida #manualidadesparaniños"
-  },
-  "2026-12-11 19:30": {
-    "formato": "imagen",
-    "serie": "⚠️ Error común",
-    "tema": "La pintura acrílica se pela en plástico",
-    "idea": "Cómo prepararlo para que la pintura agarre.",
-    "hashtags": "#errorescomunes #trucosdiy #manualidades #diy",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: ¿LA PINTURA SE PELA DEL PLÁSTICO? 😩 · Lija suave la superficie · Limpia con alcohol · Aplica una base o imprimante · Luego pinta en capas delgadas",
-        "imagen": "Botella con pintura pelada vs. botella bien pintada"
-      }
-    ],
-    "descripcion": "¿Se te pela la pintura? 😩 #errorescomunes #trucosdiy"
-  },
-  "2026-12-12 12:30": {
-    "formato": "reel",
-    "serie": "🔄 Antes y después",
-    "tema": "Botella de vidrio → lámpara con luces",
-    "idea": "Botella decorada con luces LED por dentro.",
-    "hashtags": "#antesydespues #upcycling #diy #manualidades",
-    "reel": {
-      "titulo": "🔄 Botella de vidrio → lámpara con luces",
-      "duracion": "30 s",
-      "materiales": "Botella de vidrio vacía, luces LED de alambre con pilas, pintura o vinilo, cinta",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Botella vacía → corte a la botella brillando",
-          "narracion": "Esta botella iba a la basura.",
-          "pantalla": "🗑️ → ✨"
-        },
-        {
-          "tiempo": "3–12 s",
-          "visual": "Limpiando y quitando la etiqueta",
-          "narracion": "Límpiala y quita la etiqueta.",
-          "pantalla": "Paso 1: limpiar"
-        },
-        {
-          "tiempo": "12–22 s",
-          "visual": "Introduciendo las luces LED de alambre por el pico",
-          "narracion": "Mete una tira de luces LED de alambre por la boca de la botella.",
-          "pantalla": "Paso 2: luces"
-        },
-        {
-          "tiempo": "22–30 s",
-          "visual": "Decorando con cinta y encendiendo",
-          "narracion": "Decórala como quieras y enciéndela. ¿Dónde la pondrías?",
-          "pantalla": "¿Dónde la pondrías? 👇"
-        }
-      ]
+    {
+     "visual": "pueblo antiguo tranquilo",
+     "narracion": "Se llamaba Armero, en el Tolima, y vivían allí decenas de miles de personas.",
+     "pantalla": "ARMERO, TOLIMA",
+     "foto": "contenido/fotos/2026-12-11/2.jpg"
     },
-    "descripcion": "De botella vacía a lámpara mágica ✨ #upcycling #diy"
-  },
-  "2026-12-12 19:30": {
-    "formato": "imagen",
-    "serie": "🏆 Reto de la semana",
-    "tema": "Reto: muestra tu corona navideña",
-    "idea": "Comparte la corona que hiciste.",
-    "hashtags": "#retodiy #comunidad #manualidades #diy",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: RETO DE LA SEMANA 🏆 · Muéstranos tu corona navideña · Comenta con tu foto o etiquétanos · Las mejores saldrán en historias",
-        "imagen": "Collage de coronas navideñas"
-      }
-    ],
-    "descripcion": "🏆 Reto: muéstranos tu corona navideña #retodiy"
-  },
-  "2026-12-13 12:30": {
-    "formato": "carrusel",
-    "serie": "💡 5 ideas",
-    "tema": "5 ideas de envoltura de regalos creativas",
-    "idea": "Envolturas lindas y baratas.",
-    "hashtags": "#ideasdiy #inspiracion #manualidades #diy",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "5 ENVOLTURAS DE REGALO CREATIVAS 🎁",
-        "imagen": "Regalos envueltos de forma original"
-      },
-      {
-        "pieza": "Idea 1",
-        "texto": "Papel kraft con sellos hechos con papa.",
-        "imagen": "Papel kraft estampado"
-      },
-      {
-        "pieza": "Idea 2",
-        "texto": "Tela estilo furoshiki (sin cinta).",
-        "imagen": "Regalo envuelto en tela"
-      },
-      {
-        "pieza": "Idea 3",
-        "texto": "Papel periódico con lazo rojo.",
-        "imagen": "Regalo con periódico"
-      },
-      {
-        "pieza": "Idea 4",
-        "texto": "Ramita de pino y canela en el lazo.",
-        "imagen": "Detalle de pino y canela"
-      },
-      {
-        "pieza": "Idea 5",
-        "texto": "Dibujos hechos por los niños como papel de regalo.",
-        "imagen": "Papel con dibujos infantiles"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Cuál usarás este año? 👇 · Guarda este post 📌 y síguenos para más ideas",
-        "imagen": "Todos los regalos juntos"
-      }
-    ],
-    "descripcion": "5 ideas para envolver regalos sin gastar mucho 🎁 #ideasdiy #regalos"
-  },
-  "2026-12-13 19:30": {
-    "formato": "reel",
-    "serie": "🎁 Regalo DIY",
-    "tema": "Tarjeta navideña pop-up",
-    "idea": "Tarjeta con un árbol que \"salta\" al abrirla.",
-    "hashtags": "#regalosdiy #regaloshechosamano #navidad #diy",
-    "reel": {
-      "titulo": "🎁 Tarjeta navideña pop-up",
-      "duracion": "35 s",
-      "materiales": "Cartulina, papel de colores, tijeras, pegante en barra, marcadores",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Tarjeta abriéndose y el árbol \"saltando\"",
-          "narracion": "Mira lo que pasa cuando abres esta tarjeta.",
-          "pantalla": "💌 ¡Sorpresa!"
-        },
-        {
-          "tiempo": "3–14 s",
-          "visual": "Doblando la cartulina y haciendo 3 cortes paralelos de distinto largo",
-          "narracion": "Dobla una cartulina y, desde el doblez, haz tres cortes de diferente tamaño.",
-          "pantalla": "3 cortes: largo, medio, corto"
-        },
-        {
-          "tiempo": "14–26 s",
-          "visual": "Empujando los cortes hacia adentro y pegando triángulos verdes",
-          "narracion": "Empuja los cortes hacia adentro y pega encima triángulos verdes: ese es tu árbol.",
-          "pantalla": "Empuja hacia adentro"
-        },
-        {
-          "tiempo": "26–35 s",
-          "visual": "Escribiendo un mensaje",
-          "narracion": "Pégala dentro de otra cartulina y escribe tu mensaje. ¿A quién se la darías?",
-          "pantalla": "¿Para quién sería? 👇"
-        }
-      ]
+    {
+     "visual": "ceniza cayendo",
+     "narracion": "El trece de noviembre de mil novecientos ochenta y cinco empezó a caer ceniza del cielo.",
+     "pantalla": "13 DE NOVIEMBRE DE 1985",
+     "foto": "contenido/fotos/2026-12-11/3.jpg"
     },
-    "descripcion": "Tarjeta navideña pop-up 🎄💌 ¡Sorprende a alguien! #regalosdiy #tarjetas"
-  },
-  "2026-12-14 12:30": {
-    "formato": "reel",
-    "serie": "✂️ Tutorial paso a paso",
-    "tema": "Árbol de Navidad de fieltro para pared",
-    "idea": "Árbol con adornos que se pegan con velcro: ideal si hay niños pequeños.",
-    "hashtags": "#manualidades #diy #tutorial #hazlotumismo",
-    "reel": {
-      "titulo": "✂️ Árbol de Navidad de fieltro para pared",
-      "duracion": "40 s",
-      "materiales": "Fieltro verde y de colores, tijeras, velcro adhesivo, cinta doble faz, plantilla de papel",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Niño pegando adornos en un árbol de fieltro en la pared",
-          "narracion": "El árbol de Navidad que los niños no pueden romper.",
-          "pantalla": "🎄 A prueba de niños"
-        },
-        {
-          "tiempo": "3–14 s",
-          "visual": "Recortando un triángulo grande de fieltro verde con plantilla",
-          "narracion": "Recorta un árbol grande de fieltro verde usando una plantilla de papel.",
-          "pantalla": "Usa una plantilla"
-        },
-        {
-          "tiempo": "14–26 s",
-          "visual": "Recortando adornos de colores y pegando velcro atrás",
-          "narracion": "Recorta bolas, estrellas y regalos de colores, y pégales velcro por detrás.",
-          "pantalla": "Velcro en cada adorno"
-        },
-        {
-          "tiempo": "26–40 s",
-          "visual": "Pegando el árbol en la pared y el niño decorando",
-          "narracion": "Pega el árbol en la pared y deja que lo decoren y desdecoren todo diciembre.",
-          "pantalla": "¡Juego para todo diciembre! 👇"
-        }
-      ]
+    {
+     "visual": "volcán en erupción",
+     "narracion": "El Nevado del Ruiz había hecho erupción y derritió parte de su hielo.",
+     "pantalla": "EL VOLCÁN DESPERTÓ",
+     "foto": "contenido/fotos/2026-12-11/4.jpg"
     },
-    "descripcion": "Árbol de Navidad de fieltro: los niños pueden decorarlo mil veces 🎄🧒 #navidaddiy #manualidadesparaniños"
-  },
-  "2026-12-14 19:30": {
-    "formato": "imagen",
-    "serie": "📌 Tip o truco",
-    "tema": "Cortar fieltro sin que quede feo",
-    "idea": "Truco de la plantilla con cinta de enmascarar.",
-    "hashtags": "#trucosdiy #tips #manualidades #diy",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: 📌 TRUCO: CORTAR FIELTRO PERFECTO · Pega la plantilla al fieltro con cinta de enmascarar · Corta por el borde de la cinta · Usa tijeras bien afiladas solo para tela · Bordes limpios, sin marcas de lápiz",
-        "imagen": "Plantilla pegada con cinta sobre fieltro y tijera"
-      }
-    ],
-    "descripcion": "Truco para cortar fieltro perfecto ✂️ #trucosdiy #fieltro"
-  },
-  "2026-12-15 12:30": {
-    "formato": "carrusel",
-    "serie": "♻️ Hazlo con reciclaje",
-    "tema": "Pesebre con material reciclado",
-    "idea": "Pesebre con cartón, rollos y tapas.",
-    "hashtags": "#reciclaje #manualidadesrecicladas #diy #ecofriendly",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "PESEBRE CON MATERIAL RECICLADO ♻️⭐",
-        "imagen": "Pesebre terminado"
-      },
-      {
-        "pieza": "Diapositiva 2",
-        "texto": "🏠 El portal: una caja de cartón cortada, pintada de café.",
-        "imagen": "Portal de caja"
-      },
-      {
-        "pieza": "Diapositiva 3",
-        "texto": "👥 Figuras: rollos de papel pintados como María, José y los Reyes.",
-        "imagen": "Figuras de rollos"
-      },
-      {
-        "pieza": "Diapositiva 4",
-        "texto": "👶 El niño Dios: una tapa con algodón y un pompón.",
-        "imagen": "Niño Dios en tapa"
-      },
-      {
-        "pieza": "Diapositiva 5",
-        "texto": "🐑 Animales: tapas y algodón para las ovejas.",
-        "imagen": "Ovejas de algodón"
-      },
-      {
-        "pieza": "Diapositiva 6",
-        "texto": "⭐ La estrella: cartón cubierto con papel aluminio.",
-        "imagen": "Estrella brillante"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Ya armaste tu pesebre? 👇 · Guarda este post 📌 y síguenos para más ideas",
-        "imagen": "Pesebre con luces"
-      }
-    ],
-    "descripcion": "Pesebre con material reciclado ♻️⭐ #reciclaje #pesebre"
-  },
-  "2026-12-15 19:30": {
-    "formato": "reel",
-    "serie": "🎧 Proceso relajante",
-    "tema": "Velas vertiéndose en moldes",
-    "idea": "Video relajante del proceso de hacer velas.",
-    "hashtags": "#satisfying #asmr #manualidades #diy",
-    "reel": {
-      "titulo": "🎧 Velas vertiéndose en moldes",
-      "duracion": "30 s",
-      "materiales": "Cera de soya, moldes de silicona, colorante para velas, mechas",
-      "escenas": [
-        {
-          "tiempo": "0–8 s",
-          "visual": "Cera derritiéndose lentamente",
-          "narracion": "(sin narración)",
-          "pantalla": "Respira… 😌"
-        },
-        {
-          "tiempo": "8–16 s",
-          "visual": "Gota de colorante girando en la cera",
-          "narracion": "(sin narración)",
-          "pantalla": "Un toque de color 🎨"
-        },
-        {
-          "tiempo": "16–25 s",
-          "visual": "Cera vertiéndose en moldes de estrella y árbol",
-          "narracion": "(sin narración)",
-          "pantalla": "Moldes navideños ⭐🎄"
-        },
-        {
-          "tiempo": "25–30 s",
-          "visual": "Velas desmoldándose",
-          "narracion": "(sin narración)",
-          "pantalla": "¿Cuál te gustó más? 👇"
-        }
-      ]
+    {
+     "visual": "río de lodo",
+     "narracion": "Cerca de la medianoche, una avalancha de lodo y piedras cayó sobre el pueblo mientras muchos dormían.",
+     "pantalla": "LLEGÓ EL LODO",
+     "foto": "contenido/fotos/2026-12-11/5.jpg"
     },
-    "descripcion": "El proceso más relajante 🕯️😌 #satisfying #velas"
-  },
-  "2026-12-16 12:30": {
-    "formato": "reel",
-    "serie": "⭐ ⭐ Fecha especial",
-    "tema": "Maraca para la novena con una botella",
-    "idea": "Inicio de la Novena de Aguinaldos: maraca con botella y arroz.",
-    "hashtags": "#navidad #diy #manualidades #fechaespecial",
-    "reel": {
-      "titulo": "⭐ Maraca para la novena con una botella",
-      "duracion": "30 s",
-      "materiales": "Botella plástica pequeña, arroz o lentejas, cinta de colores, papel de regalo",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Niños sacudiendo maracas cantando",
-          "narracion": "Hoy empieza la novena… ¿ya tienes tu maraca?",
-          "pantalla": "🎶 ¡Llegó la novena!"
-        },
-        {
-          "tiempo": "3–12 s",
-          "visual": "Llenando la botella con arroz",
-          "narracion": "Llena una botella pequeña con un poco de arroz o lentejas.",
-          "pantalla": "Solo un poquito 🍚"
-        },
-        {
-          "tiempo": "12–22 s",
-          "visual": "Forrando con papel de regalo y cinta",
-          "narracion": "Ciérrala bien y fórrala con papel de regalo y cinta.",
-          "pantalla": "Ciérrala bien 🔒"
-        },
-        {
-          "tiempo": "22–30 s",
-          "visual": "Familia cantando un villancico con maracas",
-          "narracion": "¡Lista para cantar los villancicos! ¿Cuál es tu favorito?",
-          "pantalla": "¿Tu villancico favorito? 👇"
-        }
-      ]
+    {
+     "visual": "velas encendidas",
+     "narracion": "Murieron más de veinte mil personas. Muchos creen que se pudo evitar, porque hubo advertencias.",
+     "pantalla": "HUBO ADVERTENCIAS",
+     "foto": "contenido/fotos/2026-12-11/6.jpg"
     },
-    "descripcion": "¡Hoy empieza la novena! 🎶 Haz tu maraca en 1 minuto. #novenadeaguinaldos #manualidadesparaniños"
+    {
+     "visual": "ruinas cubiertas de vegetación",
+     "narracion": "¿Conocías esta historia? Déjame un mensaje en los comentarios.",
+     "pantalla": "PARA NO OLVIDAR",
+     "foto": "contenido/fotos/2026-12-11/7.jpg"
+    }
+   ]
   },
-  "2026-12-16 19:30": {
-    "formato": "imagen",
-    "serie": "💬 Pregunta al público",
-    "tema": "¿En tu casa hacen la novena?",
-    "idea": "¿Cuál es tu villancico favorito?",
-    "hashtags": "#comunidad #manualidades #diy #creativos",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: ¿EN TU CASA HACEN LA NOVENA? 🎶 · ¿Cuál es tu villancico favorito? · 1️⃣ Tutaina · 2️⃣ Los peces en el río · 3️⃣ Mi burrito sabanero · 4️⃣ Otro (escríbelo) 👇",
-        "imagen": "Familia con maracas y panderetas junto al pesebre"
-      }
-    ],
-    "descripcion": "¡Comenzó la novena! 🎶 Cuéntanos #novenadeaguinaldos #comunidad"
-  },
-  "2026-12-17 12:30": {
-    "formato": "reel",
-    "serie": "🎄 Decoración navideña DIY",
-    "tema": "Guirnalda de copos de nieve de papel",
-    "idea": "Copos recortados unidos con hilo.",
-    "hashtags": "#navidaddiy #decoracionnavideña #manualidadesnavideñas #diy",
-    "reel": {
-      "titulo": "🎄 Guirnalda de copos de nieve de papel",
-      "duracion": "35 s",
-      "materiales": "Hojas blancas o de colores, tijeras, hilo, cinta adhesiva",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Guirnalda de copos colgada en una ventana",
-          "narracion": "Decoración navideña con solo papel.",
-          "pantalla": "❄️ Solo papel"
-        },
-        {
-          "tiempo": "3–14 s",
-          "visual": "Doblando un cuadrado en triángulo varias veces",
-          "narracion": "Dobla un cuadrado de papel en triángulo tres veces.",
-          "pantalla": "Dobla 3 veces"
-        },
-        {
-          "tiempo": "14–26 s",
-          "visual": "Cortando figuras en los bordes y abriendo el copo",
-          "narracion": "Haz cortes en los bordes… y ábrelo. Cada uno queda diferente.",
-          "pantalla": "Corta y abre ✂️"
-        },
-        {
-          "tiempo": "26–35 s",
-          "visual": "Pegando los copos a un hilo",
-          "narracion": "Pégalos a un hilo y cuélgalos. ¿Cuántos harías?",
-          "pantalla": "¿Cuántos harías? 👇"
-        }
-      ]
+  "creditos": "Fotos: Wikimedia Commons · Crista Castellanos (CC BY-SA 3.0) · Ridiculopathy (CC0) · The NASA Expedition 23 crew (Public domain) · U.S. Geological Survey (Public domain) · Montoya Conde (CC BY-SA 4.0) · Johan Andrés Toro (CC BY-SA 4.0)"
+ },
+ "2026-12-12 19:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "Chiribiquete y sus miles de pinturas",
+  "descripcion": "En medio de la selva colombiana hay miles de dibujos hechos hace siglos 🐆\nY casi nadie puede ir a verlos.\n¿Te atreverías a entrar? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "La selva que guarda miles de pinturas",
+   "escenas": [
+    {
+     "visual": "selva vista desde el aire",
+     "narracion": "En Colombia hay un lugar tan escondido que casi nadie puede entrar.",
+     "pantalla": "PROHIBIDO ENTRAR",
+     "foto": "contenido/fotos/2026-12-12/1.jpg"
     },
-    "descripcion": "Guirnalda de copos de nieve ❄️ Ningún copo queda igual. #navidaddiy #manualidades"
-  },
-  "2026-12-17 19:30": {
-    "formato": "carrusel",
-    "serie": "🧰 Materiales",
-    "tema": "Materiales baratos que ya tienes en casa",
-    "idea": "Lo que no deberías botar si haces manualidades.",
-    "hashtags": "#materiales #manualidades #diy #papeleria",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "NO BOTES ESTO SI HACES MANUALIDADES ♻️",
-        "imagen": "Materiales reciclados"
-      },
-      {
-        "pieza": "Diapositiva 2",
-        "texto": "🧻 Rollos de papel higiénico.",
-        "imagen": "Rollos"
-      },
-      {
-        "pieza": "Diapositiva 3",
-        "texto": "🫙 Frascos de vidrio.",
-        "imagen": "Frascos"
-      },
-      {
-        "pieza": "Diapositiva 4",
-        "texto": "📦 Cajas de cereal y de zapatos.",
-        "imagen": "Cajas"
-      },
-      {
-        "pieza": "Diapositiva 5",
-        "texto": "🔴 Tapas de botella.",
-        "imagen": "Tapas"
-      },
-      {
-        "pieza": "Diapositiva 6",
-        "texto": "🧦 Medias sin par y retazos de tela.",
-        "imagen": "Medias y retazos"
-      },
-      {
-        "pieza": "Diapositiva 7",
-        "texto": "🍦 Palitos de helado.",
-        "imagen": "Palitos"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Qué más guardas tú? 👇 · Guarda este post 📌 y síguenos para más ideas",
-        "imagen": "Caja organizada con todo"
-      }
-    ],
-    "descripcion": "No botes esto si haces manualidades ♻️ #materiales #reciclaje"
-  },
-  "2026-12-18 12:30": {
-    "formato": "carrusel",
-    "serie": "🧒 Manualidades con niños",
-    "tema": "Pandereta navideña para la novena",
-    "idea": "Con platos desechables y tapas de gaseosa.",
-    "hashtags": "#manualidadesparaniños #niños #diyniños #manualidades",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "PANDERETA NAVIDEÑA PARA LA NOVENA 🎶",
-        "imagen": "Pandereta terminada"
-      },
-      {
-        "pieza": "Materiales",
-        "texto": "2 platos desechables · tapas de gaseosa · cinta o lana · pintura · grapadora",
-        "imagen": "Materiales"
-      },
-      {
-        "pieza": "Paso 1",
-        "texto": "Decora los platos por la parte de abajo con pintura o stickers.",
-        "imagen": "Platos decorados"
-      },
-      {
-        "pieza": "Paso 2",
-        "texto": "Un adulto hace un hueco a las tapas y las ensarta con lana alrededor del borde.",
-        "imagen": "Tapas con lana"
-      },
-      {
-        "pieza": "Paso 3",
-        "texto": "Une los dos platos con grapas y amarra las tapas en el borde.",
-        "imagen": "Platos unidos"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¡A cantar los villancicos! 👇 · Guarda este post 📌 y síguenos para más ideas",
-        "imagen": "Niños tocando panderetas"
-      }
-    ],
-    "descripcion": "Pandereta navideña para la novena 🎶 #manualidadesparaniños #novena"
-  },
-  "2026-12-18 19:30": {
-    "formato": "imagen",
-    "serie": "⚠️ Error común",
-    "tema": "El papel se arruga con el pegante",
-    "idea": "Cómo pegar papel sin que se ondule.",
-    "hashtags": "#errorescomunes #trucosdiy #manualidades #diy",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: ¿EL PAPEL SE ARRUGA AL PEGARLO? 😩 · Pasa por exceso de pegante líquido · Usa pegante en barra o esparce poco con una tarjeta · Pon un libro pesado encima mientras seca",
-        "imagen": "Papel ondulado vs. papel liso"
-      }
-    ],
-    "descripcion": "¿Se te arruga el papel? 😩 #errorescomunes #trucosdiy"
-  },
-  "2026-12-19 12:30": {
-    "formato": "reel",
-    "serie": "🔄 Antes y después",
-    "tema": "Caja de zapatos → caja de regalo elegante",
-    "idea": "Transformación con papel kraft, cinta y etiqueta.",
-    "hashtags": "#antesydespues #upcycling #diy #manualidades",
-    "reel": {
-      "titulo": "🔄 Caja de zapatos → caja de regalo elegante",
-      "duracion": "30 s",
-      "materiales": "Caja de zapatos, papel kraft, cinta de tela, ramita de pino, etiqueta",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Caja de zapatos vieja → caja elegante",
-          "narracion": "¿Me creerías que esto era una caja de zapatos?",
-          "pantalla": "👟 → 🎁"
-        },
-        {
-          "tiempo": "3–14 s",
-          "visual": "Forrando caja y tapa con papel kraft por separado",
-          "narracion": "Forra la caja y la tapa por separado, así se puede abrir y reutilizar.",
-          "pantalla": "Forra por separado"
-        },
-        {
-          "tiempo": "14–24 s",
-          "visual": "Amarrando la cinta y una ramita de pino",
-          "narracion": "Amarra una cinta de tela y pon una ramita de pino.",
-          "pantalla": "Cinta + ramita 🌲"
-        },
-        {
-          "tiempo": "24–30 s",
-          "visual": "Pegando la etiqueta con nombre",
-          "narracion": "Y una etiqueta con el nombre. ¿Quedó elegante o no?",
-          "pantalla": "¿Elegante? 👇"
-        }
-      ]
+    {
+     "visual": "montañas planas en la selva",
+     "narracion": "Se llama Chiribiquete: montañas gigantes de cima plana en medio de la selva.",
+     "pantalla": "CHIRIBIQUETE",
+     "foto": "contenido/fotos/2026-12-12/2.jpg"
     },
-    "descripcion": "De caja de zapatos a caja de regalo elegante 🎁 #antesydespues #regalosdiy"
-  },
-  "2026-12-19 19:30": {
-    "formato": "imagen",
-    "serie": "🏆 Reto de la semana",
-    "tema": "Reto: tu copo de nieve de papel",
-    "idea": "Muéstranos tu copo más original.",
-    "hashtags": "#retodiy #comunidad #manualidades #diy",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: RETO DE LA SEMANA 🏆 · Haz tu copo de nieve de papel más original · Muéstralo en los comentarios · El más votado sale en historias",
-        "imagen": "Varios copos de papel diferentes"
-      }
-    ],
-    "descripcion": "🏆 Reto: tu copo de nieve de papel ❄️ #retodiy"
-  },
-  "2026-12-20 12:30": {
-    "formato": "carrusel",
-    "serie": "💡 5 ideas",
-    "tema": "5 ideas de centros de mesa navideños",
-    "idea": "Para la cena del 24.",
-    "hashtags": "#ideasdiy #inspiracion #manualidades #diy",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "5 CENTROS DE MESA NAVIDEÑOS 🎄",
-        "imagen": "Mesa navideña decorada"
-      },
-      {
-        "pieza": "Idea 1",
-        "texto": "Bandeja con piñas de pino, velas y canela.",
-        "imagen": "Bandeja con piñas"
-      },
-      {
-        "pieza": "Idea 2",
-        "texto": "Frasco con bolas de Navidad y luces LED.",
-        "imagen": "Frasco con bolas"
-      },
-      {
-        "pieza": "Idea 3",
-        "texto": "Tronco de madera con velas.",
-        "imagen": "Tronco con velas"
-      },
-      {
-        "pieza": "Idea 4",
-        "texto": "Florero con ramas secas pintadas de blanco.",
-        "imagen": "Ramas blancas"
-      },
-      {
-        "pieza": "Idea 5",
-        "texto": "Corona en el centro con una vela grande.",
-        "imagen": "Corona con vela"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "⚠️ Mantén las velas lejos de ramas y servilletas. ¿Cuál pondrías? 👇",
-        "imagen": "Mesa completa"
-      }
-    ],
-    "descripcion": "5 centros de mesa para la cena del 24 🎄🍽️ #ideasdiy #navidad"
-  },
-  "2026-12-20 19:30": {
-    "formato": "reel",
-    "serie": "🎁 Regalo DIY",
-    "tema": "Jabones artesanales con glicerina",
-    "idea": "Regalo bonito y económico.",
-    "hashtags": "#regalosdiy #regaloshechosamano #navidad #diy",
-    "reel": {
-      "titulo": "🎁 Jabones artesanales con glicerina",
-      "duracion": "40 s",
-      "materiales": "Base de glicerina para jabón, moldes de silicona, colorante para jabón, aceite esencial, alcohol en spray",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Jabones de colores con forma de estrella envueltos",
-          "narracion": "Regalos para toda la familia por muy poco dinero.",
-          "pantalla": "🧼 Regalos baratos"
-        },
-        {
-          "tiempo": "3–14 s",
-          "visual": "Cortando la glicerina en cubos y derritiéndola",
-          "narracion": "Corta la base de glicerina en cubitos y derrítela a baño maría o en microondas en tandas cortas.",
-          "pantalla": "Derrite en tandas cortas"
-        },
-        {
-          "tiempo": "14–26 s",
-          "visual": "Agregando colorante y aceite esencial",
-          "narracion": "Agrega colorante y unas gotas de aceite esencial.",
-          "pantalla": "Color + aroma 🌿"
-        },
-        {
-          "tiempo": "26–35 s",
-          "visual": "Vertiendo en moldes y rociando alcohol para quitar burbujas",
-          "narracion": "Vierte en los moldes y rocía un poco de alcohol para quitar las burbujas.",
-          "pantalla": "Truco: alcohol = sin burbujas"
-        },
-        {
-          "tiempo": "35–40 s",
-          "visual": "Desmoldando",
-          "narracion": "Desmolda cuando endurezca. ¿Qué aroma elegirías?",
-          "pantalla": "¿Qué aroma? 👇"
-        }
-      ]
+    {
+     "visual": "pinturas rupestres rojas en roca",
+     "narracion": "En sus paredes hay decenas de miles de pinturas hechas hace miles de años.",
+     "pantalla": "MILES DE PINTURAS",
+     "foto": "contenido/fotos/2026-12-12/3.jpg"
     },
-    "descripcion": "Jabones artesanales: regalo bonito y económico 🧼🎁 #regalosdiy #jabonesartesanales"
-  },
-  "2026-12-21 12:30": {
-    "formato": "reel",
-    "serie": "✂️ Tutorial paso a paso",
-    "tema": "Bolas de Navidad con nombre",
-    "idea": "Bolas personalizadas con marcador de pintura.",
-    "hashtags": "#manualidades #diy #tutorial #hazlotumismo",
-    "reel": {
-      "titulo": "✂️ Bolas de Navidad con nombre",
-      "duracion": "35 s",
-      "materiales": "Bolas de Navidad lisas, marcador de pintura (paint marker) blanco o dorado, alcohol, algodón",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Árbol con bolas que tienen nombres",
-          "narracion": "Una bola con el nombre de cada persona de tu familia.",
-          "pantalla": "🎄 Personalizadas"
-        },
-        {
-          "tiempo": "3–12 s",
-          "visual": "Limpiando la bola con alcohol",
-          "narracion": "Primero limpia la bola con alcohol para que la tinta agarre.",
-          "pantalla": "Limpia con alcohol"
-        },
-        {
-          "tiempo": "12–25 s",
-          "visual": "Escribiendo un nombre con marcador de pintura",
-          "narracion": "Escribe el nombre con un marcador de pintura. Engrosa las líneas que bajan para que parezca caligrafía.",
-          "pantalla": "Truco: engrosa las bajadas"
-        },
-        {
-          "tiempo": "25–35 s",
-          "visual": "Agregando puntitos y copos, colgando",
-          "narracion": "Decora con puntitos y cuélgala. ¿Qué nombre pondrías primero?",
-          "pantalla": "¿Qué nombre? 👇"
-        }
-      ]
+    {
+     "visual": "jaguar en la selva",
+     "narracion": "Se ven cazadores, danzas, animales y, sobre todo, jaguares.",
+     "pantalla": "EL JAGUAR",
+     "foto": "contenido/fotos/2026-12-12/4.jpg"
     },
-    "descripcion": "Bolas de Navidad con el nombre de tu familia 🎄✍️ #navidaddiy #personalizado"
-  },
-  "2026-12-21 19:30": {
-    "formato": "imagen",
-    "serie": "📌 Tip o truco",
-    "tema": "Letras bonitas sin saber caligrafía",
-    "idea": "Técnica de \"falsa caligrafía\".",
-    "hashtags": "#trucosdiy #tips #manualidades #diy",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: 📌 LETRAS BONITAS SIN SABER CALIGRAFÍA · Escribe la palabra en letra pegada · Engrosa con doble línea todos los trazos que van hacia abajo · Rellena esas partes · ¡Parece caligrafía!",
-        "imagen": "Palabra \"Navidad\" antes y después de engrosar los trazos"
-      }
-    ],
-    "descripcion": "Letras bonitas sin saber caligrafía ✍️ #trucosdiy #lettering"
-  },
-  "2026-12-22 12:30": {
-    "formato": "carrusel",
-    "serie": "♻️ Hazlo con reciclaje",
-    "tema": "Etiquetas de regalo con cajas de cereal",
-    "idea": "Recicla cartón para hacer etiquetas.",
-    "hashtags": "#reciclaje #manualidadesrecicladas #diy #ecofriendly",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "ETIQUETAS DE REGALO CON CAJAS DE CEREAL ♻️🏷️",
-        "imagen": "Etiquetas terminadas en regalos"
-      },
-      {
-        "pieza": "Paso 1",
-        "texto": "Recorta la caja en rectángulos con la parte gris hacia afuera.",
-        "imagen": "Rectángulos de cartón"
-      },
-      {
-        "pieza": "Paso 2",
-        "texto": "Corta las esquinas de un lado en diagonal.",
-        "imagen": "Forma de etiqueta"
-      },
-      {
-        "pieza": "Paso 3",
-        "texto": "Haz un hueco con una perforadora y pasa una cuerda.",
-        "imagen": "Etiqueta con cuerda"
-      },
-      {
-        "pieza": "Paso 4",
-        "texto": "Decora con sellos, marcadores o recortes de papel de regalo.",
-        "imagen": "Etiquetas decoradas"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Las harías? 👇 · Guarda este post 📌 y síguenos para más ideas",
-        "imagen": "Regalos con sus etiquetas"
-      }
-    ],
-    "descripcion": "Etiquetas de regalo con cajas de cereal ♻️🏷️ #reciclaje #regalos"
-  },
-  "2026-12-22 19:30": {
-    "formato": "reel",
-    "serie": "🎧 Proceso relajante",
-    "tema": "Envolviendo un regalo perfecto",
-    "idea": "Video relajante de envoltura con esquinas perfectas.",
-    "hashtags": "#satisfying #asmr #manualidades #diy",
-    "reel": {
-      "titulo": "🎧 Envolviendo un regalo perfecto",
-      "duracion": "35 s",
-      "materiales": "Caja, papel de regalo, cinta doble faz, tijeras, regla",
-      "escenas": [
-        {
-          "tiempo": "0–8 s",
-          "visual": "Midiendo y cortando el papel con precisión",
-          "narracion": "(sin narración)",
-          "pantalla": "Mide antes de cortar 📏"
-        },
-        {
-          "tiempo": "8–18 s",
-          "visual": "Doblando el borde y pegando con doble faz",
-          "narracion": "(sin narración)",
-          "pantalla": "Cinta doble faz = sin cinta visible"
-        },
-        {
-          "tiempo": "18–28 s",
-          "visual": "Doblando las esquinas en triángulo perfecto",
-          "narracion": "(sin narración)",
-          "pantalla": "Esquinas perfectas 📐"
-        },
-        {
-          "tiempo": "28–35 s",
-          "visual": "Regalo terminado con lazo",
-          "narracion": "(sin narración)",
-          "pantalla": "¿Lo envuelves así? 👇"
-        }
-      ]
+    {
+     "visual": "niebla sobre la selva",
+     "narracion": "Se cree que allí viven pueblos indígenas que nunca han tenido contacto con nosotros.",
+     "pantalla": "PUEBLOS AISLADOS",
+     "foto": "contenido/fotos/2026-12-12/5.jpg"
     },
-    "descripcion": "El envoltorio perfecto 🎁😌 #satisfying #envolverregalos"
-  },
-  "2026-12-23 12:30": {
-    "formato": "reel",
-    "serie": "⏱️ Manualidad en 1 minuto",
-    "tema": "Servilletas en forma de árbol de Navidad",
-    "idea": "Doblado de servilleta en 1 minuto para la cena.",
-    "hashtags": "#manualidadesfaciles #diy #ideasrapidas #manualidades",
-    "reel": {
-      "titulo": "⏱️ Servilletas en forma de árbol de Navidad",
-      "duracion": "30 s",
-      "materiales": "Servilleta de tela o papel verde, estrella pequeña o botón",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Mesa navideña con servilletas en forma de árbol",
-          "narracion": "Tu mesa de Navidad en 1 minuto.",
-          "pantalla": "🍽️ 1 minuto"
-        },
-        {
-          "tiempo": "3–14 s",
-          "visual": "Doblando la servilleta en cuatro y luego doblando capas en triángulo",
-          "narracion": "Dobla la servilleta en cuatro y dobla cada capa en triángulo, una encima de la otra.",
-          "pantalla": "Capa por capa"
-        },
-        {
-          "tiempo": "14–24 s",
-          "visual": "Volteando y doblando los lados, girando",
-          "narracion": "Voltéala, dobla los lados hacia el centro y vuelve a girarla.",
-          "pantalla": "Voltea y gira 🔄"
-        },
-        {
-          "tiempo": "24–30 s",
-          "visual": "Poniendo una estrella arriba",
-          "narracion": "Una estrellita arriba y listo. ¿La harás mañana?",
-          "pantalla": "¿La harás? 👇"
-        }
-      ]
+    {
+     "visual": "río en la selva",
+     "narracion": "Por eso está protegido: para no hacerles daño ni a ellos ni a la selva.",
+     "pantalla": "PATRIMONIO DEL MUNDO",
+     "foto": "contenido/fotos/2026-12-12/6.jpg"
     },
-    "descripcion": "Servilleta en forma de árbol para la cena 🎄🍽️ #ideasrapidas #navidad"
+    {
+     "visual": "selva al atardecer",
+     "narracion": "¿Qué crees que querían contar con esos dibujos? Te leo.",
+     "pantalla": "¿QUÉ QUERÍAN DECIR?",
+     "foto": "contenido/fotos/2026-12-12/7.jpg"
+    }
+   ]
   },
-  "2026-12-23 19:30": {
-    "formato": "imagen",
-    "serie": "💬 Pregunta al público",
-    "tema": "¿Regalos hechos a mano o comprados?",
-    "idea": "Encuesta a la comunidad.",
-    "hashtags": "#comunidad #manualidades #diy #creativos",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: ¿QUÉ PREFIERES RECIBIR? 🎁 · 1️⃣ Un regalo hecho a mano · 2️⃣ Un regalo comprado · Responde con el número 👇",
-        "imagen": "Imagen dividida: regalo artesanal vs. regalo de tienda"
-      }
-    ],
-    "descripcion": "Queremos saber 👇 #comunidad #regalosdiy"
-  },
-  "2026-12-24 12:30": {
-    "formato": "reel",
-    "serie": "⭐ ⭐ Fecha especial",
-    "tema": "Decoración de último minuto para la cena",
-    "idea": "Portavelas con vasos de vidrio, ramas y sal gruesa.",
-    "hashtags": "#navidad #diy #manualidades #fechaespecial",
-    "reel": {
-      "titulo": "⭐ Decoración de último minuto para la cena",
-      "duracion": "30 s",
-      "materiales": "Vasos o frascos de vidrio, sal gruesa, ramitas de pino o romero, velitas, cinta",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Mesa con portavelas brillando",
-          "narracion": "¿Se te olvidó la decoración? Tienes 5 minutos.",
-          "pantalla": "⏰ Último minuto"
-        },
-        {
-          "tiempo": "3–12 s",
-          "visual": "Llenando vasos con sal gruesa",
-          "narracion": "Llena unos vasos con sal gruesa: parece nieve.",
-          "pantalla": "Sal = nieve ❄️"
-        },
-        {
-          "tiempo": "12–22 s",
-          "visual": "Poniendo ramitas y amarrando cinta",
-          "narracion": "Agrega ramitas de pino o romero y amarra una cinta.",
-          "pantalla": "Ramitas + cinta"
-        },
-        {
-          "tiempo": "22–30 s",
-          "visual": "Encendiendo las velitas en la mesa",
-          "narracion": "Pon una velita en el centro y listo. ¡Feliz Nochebuena!",
-          "pantalla": "🎄 ¡Feliz Nochebuena!"
-        }
-      ]
+  "creditos": "Fotos: Wikimedia Commons · Charles J. Sharp (CC BY-SA 4.0) · Ministerio de Ambiente de Colombia (CC BY-SA 4.0) · Carlos Castaño Uribe (CC BY-SA 3.0)"
+ },
+ "2026-12-13 19:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "Ciudad Perdida, más antigua que Machu Picchu",
+  "descripcion": "Colombia tiene una ciudad de piedra escondida en la montaña 🌿\nY es más antigua que Machu Picchu.\n¿Ya la conocías? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "La ciudad que la selva escondió",
+   "escenas": [
+    {
+     "visual": "escaleras de piedra en la selva",
+     "narracion": "Colombia tiene una ciudad más antigua que Machu Picchu, y estuvo siglos escondida.",
+     "pantalla": "MÁS ANTIGUA QUE MACHU PICCHU",
+     "foto": "contenido/fotos/2026-12-13/1.jpg"
     },
-    "descripcion": "Decoración de último minuto para la cena de hoy 🎄🕯️ #nochebuena #diy"
-  },
-  "2026-12-24 19:30": {
-    "formato": "imagen",
-    "serie": "⭐ ⭐ Fecha especial",
-    "tema": "¡Feliz Nochebuena!",
-    "idea": "Comparte una foto de tu decoración hecha a mano.",
-    "hashtags": "#navidad #diy #manualidades #fechaespecial",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: ¡FELIZ NOCHEBUENA! 🎄 · Muéstranos tu decoración hecha a mano · Comenta con tu foto 👇",
-        "imagen": "Mesa navideña decorada con manualidades"
-      }
-    ],
-    "descripcion": "¡Feliz Nochebuena! 🎄 Muéstranos tu decoración hecha a mano #nochebuena #comunidad"
-  },
-  "2026-12-25 12:30": {
-    "formato": "carrusel",
-    "serie": "⭐ ⭐ Fecha especial",
-    "tema": "Qué hacer con el papel de regalo sobrante",
-    "idea": "Ideas para no botarlo: manualidades con niños.",
-    "hashtags": "#navidad #diy #manualidades #fechaespecial",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "¿QUÉ HACER CON EL PAPEL DE REGALO QUE SOBRÓ? 🎁",
-        "imagen": "Papel de regalo arrugado"
-      },
-      {
-        "pieza": "Idea 1",
-        "texto": "Collage: recortes pegados en una cartulina.",
-        "imagen": "Collage infantil"
-      },
-      {
-        "pieza": "Idea 2",
-        "texto": "Bolitas de papel para rellenar dibujos.",
-        "imagen": "Dibujo relleno de bolitas"
-      },
-      {
-        "pieza": "Idea 3",
-        "texto": "Coronas de papel para jugar.",
-        "imagen": "Niño con corona"
-      },
-      {
-        "pieza": "Idea 4",
-        "texto": "Forrar cuadernos para el próximo año escolar.",
-        "imagen": "Cuaderno forrado"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¡Feliz Navidad! 🎄 Guarda este post 📌 y síguenos para más ideas",
-        "imagen": "Familia haciendo manualidades"
-      }
-    ],
-    "descripcion": "No botes el papel de regalo: 4 ideas para los niños 🎁♻️ #navidad #manualidadesparaniños"
-  },
-  "2026-12-25 19:30": {
-    "formato": "imagen",
-    "serie": "⭐ ⭐ Fecha especial",
-    "tema": "¡Feliz Navidad!",
-    "idea": "Mensaje de agradecimiento a la comunidad.",
-    "hashtags": "#navidad #diy #manualidades #fechaespecial",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: ¡FELIZ NAVIDAD! 🎄 · Gracias por crear con nosotros este año · Que tu casa se llene de cosas hechas con amor 💛",
-        "imagen": "Mesa de trabajo con decoraciones hechas a mano y luces"
-      }
-    ],
-    "descripcion": "¡Feliz Navidad! 🎄💛 #navidad #manualidades"
-  },
-  "2026-12-26 12:30": {
-    "formato": "reel",
-    "serie": "🔄 Antes y después",
-    "tema": "Papel de regalo sobrante → sobres y bolsitas",
-    "idea": "Transformación del papel que quedó de Navidad.",
-    "hashtags": "#antesydespues #upcycling #diy #manualidades",
-    "reel": {
-      "titulo": "🔄 Papel de regalo sobrante → sobres y bolsitas",
-      "duracion": "30 s",
-      "materiales": "Papel de regalo sobrante, plantilla de sobre, tijeras, pegante en barra",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Montón de papel arrugado → sobres bonitos",
-          "narracion": "Lo que quedó de Navidad… no lo botes.",
-          "pantalla": "❌🗑️"
-        },
-        {
-          "tiempo": "3–12 s",
-          "visual": "Planchando el papel con la mano y usando una plantilla",
-          "narracion": "Alisa el papel y marca un sobre con una plantilla.",
-          "pantalla": "Usa una plantilla"
-        },
-        {
-          "tiempo": "12–24 s",
-          "visual": "Recortando, doblando y pegando",
-          "narracion": "Recorta, dobla y pega: sobres para tarjetas del próximo año.",
-          "pantalla": "Recorta · dobla · pega"
-        },
-        {
-          "tiempo": "24–30 s",
-          "visual": "Bolsitas pequeñas y sobres terminados",
-          "narracion": "También salen bolsitas para dulces. ¿Qué harías tú?",
-          "pantalla": "¿Qué harías? 👇"
-        }
-      ]
+    {
+     "visual": "montañas con selva",
+     "narracion": "Está en la Sierra Nevada de Santa Marta. Se llama Teyuna, o Ciudad Perdida.",
+     "pantalla": "CIUDAD PERDIDA",
+     "foto": "contenido/fotos/2026-12-13/2.jpg"
     },
-    "descripcion": "No botes el papel de regalo 🎁♻️ #reciclaje #antesydespues"
-  },
-  "2026-12-26 19:30": {
-    "formato": "imagen",
-    "serie": "🏆 Reto de la semana",
-    "tema": "Reto: recicla tu Navidad",
-    "idea": "Muéstranos qué hiciste con cajas o papel de regalo.",
-    "hashtags": "#retodiy #comunidad #manualidades #diy",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: RETO DE LA SEMANA 🏆 · ¿Qué hiciste con las cajas y el papel de regalo? · Muéstranoslo en los comentarios · Las mejores ideas saldrán en historias",
-        "imagen": "Cajas y papel de regalo transformados"
-      }
-    ],
-    "descripcion": "🏆 Reto: recicla tu Navidad ♻️ #retodiy #reciclaje"
-  },
-  "2026-12-27 12:30": {
-    "formato": "carrusel",
-    "serie": "💡 5 ideas",
-    "tema": "5 ideas de decoración para Año Nuevo",
-    "idea": "Decoración fácil para el 31.",
-    "hashtags": "#ideasdiy #inspiracion #manualidades #diy",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "5 IDEAS PARA DECORAR EN AÑO NUEVO 🎆",
-        "imagen": "Fiesta de fin de año decorada"
-      },
-      {
-        "pieza": "Idea 1",
-        "texto": "Números \"2027\" en cartón forrados con escarcha.",
-        "imagen": "Números brillantes"
-      },
-      {
-        "pieza": "Idea 2",
-        "texto": "Guirnalda de estrellas doradas.",
-        "imagen": "Guirnalda dorada"
-      },
-      {
-        "pieza": "Idea 3",
-        "texto": "Globos con confeti adentro.",
-        "imagen": "Globos con confeti"
-      },
-      {
-        "pieza": "Idea 4",
-        "texto": "Cortina de cintas metalizadas para fotos.",
-        "imagen": "Cortina para fotos"
-      },
-      {
-        "pieza": "Idea 5",
-        "texto": "Reloj de cuenta regresiva de cartón.",
-        "imagen": "Reloj de cartón"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¿Cuál harás para el 31? 👇 · Guarda este post 📌 y síguenos para más ideas",
-        "imagen": "Mesa de Año Nuevo"
-      }
-    ],
-    "descripcion": "5 ideas para decorar en Año Nuevo 🎆 #ideasdiy #añonuevo"
-  },
-  "2026-12-27 19:30": {
-    "formato": "reel",
-    "serie": "🎁 Regalo DIY",
-    "tema": "Frasco de recuerdos para 2027",
-    "idea": "Regalo para empezar el año.",
-    "hashtags": "#regalosdiy #regaloshechosamano #navidad #diy",
-    "reel": {
-      "titulo": "🎁 Frasco de recuerdos para 2027",
-      "duracion": "35 s",
-      "materiales": "Frasco de vidrio con tapa, papelitos de colores, cinta, etiqueta, marcadores",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Frasco lleno de papelitos doblados",
-          "narracion": "El mejor regalo para empezar el año.",
-          "pantalla": "💌 Frasco de recuerdos"
-        },
-        {
-          "tiempo": "3–14 s",
-          "visual": "Decorando el frasco con cinta y etiqueta \"2027\"",
-          "narracion": "Decora un frasco y ponle una etiqueta que diga 2027.",
-          "pantalla": "Etiqueta: 2027"
-        },
-        {
-          "tiempo": "14–26 s",
-          "visual": "Escribiendo en un papelito y metiéndolo",
-          "narracion": "La idea: cada semana escribes algo bueno que te pasó y lo guardas aquí.",
-          "pantalla": "1 recuerdo por semana ✍️"
-        },
-        {
-          "tiempo": "26–35 s",
-          "visual": "Abriendo el frasco y leyendo recuerdos",
-          "narracion": "El 31 de diciembre de 2027 lo abres y lees todo. ¿A quién se lo regalarías?",
-          "pantalla": "¿A quién? 👇"
-        }
-      ]
+    {
+     "visual": "terrazas de piedra antiguas",
+     "narracion": "Los taironas empezaron a construirla hacia el año ochocientos.",
+     "pantalla": "HACIA EL AÑO 800",
+     "foto": "contenido/fotos/2026-12-13/3.jpg"
     },
-    "descripcion": "Frasco de recuerdos para 2027 💌✨ #regalosdiy #añonuevo"
-  },
-  "2026-12-28 12:30": {
-    "formato": "reel",
-    "serie": "⭐ ⭐ Fecha especial",
-    "tema": "Día de los Inocentes: pastel falso de esponja",
-    "idea": "Broma DIY: un \"pastel\" hecho con esponja de cocina.",
-    "hashtags": "#navidad #diy #manualidades #fechaespecial",
-    "reel": {
-      "titulo": "⭐ Día de los Inocentes: pastel falso de esponja",
-      "duracion": "35 s",
-      "materiales": "Esponja de cocina nueva, crema de afeitar o pintura blanca, cerezas falsas, plato",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Persona a punto de morder un \"pastel\"",
-          "narracion": "Este pastel no se puede comer… y ese es el chiste.",
-          "pantalla": "🍰 ¿Pastel?"
-        },
-        {
-          "tiempo": "3–14 s",
-          "visual": "Cortando una esponja en forma de tajada",
-          "narracion": "Corta una esponja de cocina nueva en forma de tajada de pastel.",
-          "pantalla": "Esponja nueva 🧽"
-        },
-        {
-          "tiempo": "14–24 s",
-          "visual": "Decorando con \"crema\" y una cereza",
-          "narracion": "Decórala con crema de afeitar o pintura blanca y una cereza falsa.",
-          "pantalla": "Decora como pastel"
-        },
-        {
-          "tiempo": "24–35 s",
-          "visual": "Reacción de la persona al morder",
-          "narracion": "Sírvela en un plato… y espera la reacción. ¡Feliz Día de los Inocentes!",
-          "pantalla": "😂 ¿A quién se la harías? 👇"
-        }
-      ]
+    {
+     "visual": "niebla en la selva",
+     "narracion": "Con la conquista quedó abandonada y la selva se la tragó.",
+     "pantalla": "LA SELVA LA CUBRIÓ",
+     "foto": "contenido/fotos/2026-12-13/4.jpg"
     },
-    "descripcion": "¡Feliz Día de los Inocentes! 🍰😂 ¿A quién le harías esta broma? #inocentes #diy"
-  },
-  "2026-12-28 19:30": {
-    "formato": "imagen",
-    "serie": "📌 Tip o truco",
-    "tema": "Organiza tus materiales con latas",
-    "idea": "Organizador con latas recicladas.",
-    "hashtags": "#trucosdiy #tips #manualidades #diy",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: 📌 ORGANIZA TUS MATERIALES CON LATAS · Lava latas vacías · Cubre el borde con cinta · Fórralas con papel o pintura · Pégalas juntas en una tabla · Lápices, pinceles y tijeras siempre a la mano",
-        "imagen": "Organizador de latas de colores con materiales"
-      }
-    ],
-    "descripcion": "Organiza tus materiales con latas ♻️🧰 #organizacion #trucosdiy"
-  },
-  "2026-12-29 12:30": {
-    "formato": "carrusel",
-    "serie": "♻️ Hazlo con reciclaje",
-    "tema": "Gafas y coronas de Año Nuevo con cartulina",
-    "idea": "Accesorios para la foto del 31.",
-    "hashtags": "#reciclaje #manualidadesrecicladas #diy #ecofriendly",
-    "diapositivas": [
-      {
-        "pieza": "Portada",
-        "texto": "ACCESORIOS DE AÑO NUEVO CON CARTULINA 🎉",
-        "imagen": "Personas con gafas y coronas de cartulina"
-      },
-      {
-        "pieza": "Gafas",
-        "texto": "Dibuja unas gafas con forma de \"2027\", recórtalas y fórralas con escarcha.",
-        "imagen": "Gafas 2027"
-      },
-      {
-        "pieza": "Corona",
-        "texto": "Tira de cartulina dorada en zigzag, unida con grapa a la medida de la cabeza.",
-        "imagen": "Corona dorada"
-      },
-      {
-        "pieza": "Bigotes y labios",
-        "texto": "Recórtalos en cartulina negra y roja y pégalos a un palito de pincho.",
-        "imagen": "Bigotes en palito"
-      },
-      {
-        "pieza": "Cierre",
-        "texto": "¡Listos para la foto! 📸 Guarda este post 📌 y síguenos para más ideas",
-        "imagen": "Grupo posando"
-      }
-    ],
-    "descripcion": "Gafas y coronas para la foto del 31 🎉📸 #añonuevo #diy"
-  },
-  "2026-12-29 19:30": {
-    "formato": "reel",
-    "serie": "🎧 Proceso relajante",
-    "tema": "Globos llenos de confeti",
-    "idea": "Video relajante del proceso.",
-    "hashtags": "#satisfying #asmr #manualidades #diy",
-    "reel": {
-      "titulo": "🎧 Globos llenos de confeti",
-      "duracion": "30 s",
-      "materiales": "Globos transparentes, confeti, embudo, inflador",
-      "escenas": [
-        {
-          "tiempo": "0–8 s",
-          "visual": "Confeti cayendo por un embudo dentro del globo",
-          "narracion": "(sin narración)",
-          "pantalla": "Confeti adentro ✨"
-        },
-        {
-          "tiempo": "8–16 s",
-          "visual": "Inflando el globo",
-          "narracion": "(sin narración)",
-          "pantalla": "Infla… 🎈"
-        },
-        {
-          "tiempo": "16–25 s",
-          "visual": "Frotando el globo para que el confeti se pegue a las paredes",
-          "narracion": "(sin narración)",
-          "pantalla": "Frótalo: el confeti se pega"
-        },
-        {
-          "tiempo": "25–30 s",
-          "visual": "Racimo de globos brillantes",
-          "narracion": "(sin narración)",
-          "pantalla": "¿Los usarás el 31? 👇"
-        }
-      ]
+    {
+     "visual": "excursionista en la selva",
+     "narracion": "En los años setenta, buscadores de tesoros la encontraron y empezaron a saquearla.",
+     "pantalla": "LOS SAQUEADORES",
+     "foto": "contenido/fotos/2026-12-13/5.jpg"
     },
-    "descripcion": "Globos con confeti para el 31 🎈✨ #satisfying #añonuevo"
-  },
-  "2026-12-30 12:30": {
-    "formato": "reel",
-    "serie": "⏱️ Manualidad en 1 minuto",
-    "tema": "Cañón de confeti con un rollo de papel",
-    "idea": "Lanzador de confeti con rollo de cartón y un globo.",
-    "hashtags": "#manualidadesfaciles #diy #ideasrapidas #manualidades",
-    "reel": {
-      "titulo": "⏱️ Cañón de confeti con un rollo de papel",
-      "duracion": "30 s",
-      "materiales": "Rollo de papel higiénico (cartón), globo, cinta, confeti, papel decorativo",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Explosión de confeti a cámara",
-          "narracion": "Tu cañón de confeti para la medianoche.",
-          "pantalla": "🎉 Cañón de confeti"
-        },
-        {
-          "tiempo": "3–12 s",
-          "visual": "Haciendo un nudo al globo y cortando la punta",
-          "narracion": "Haz un nudo al globo y corta la parte de arriba.",
-          "pantalla": "Nudo + corte ✂️"
-        },
-        {
-          "tiempo": "12–22 s",
-          "visual": "Poniendo el globo en un extremo del rollo y asegurándolo con cinta",
-          "narracion": "Estíralo sobre un extremo del rollo y asegúralo con cinta.",
-          "pantalla": "Asegura con cinta"
-        },
-        {
-          "tiempo": "22–30 s",
-          "visual": "Echando confeti, halando el nudo y soltando",
-          "narracion": "Echa confeti, hala el nudo y suelta. ¡Feliz Año Nuevo anticipado!",
-          "pantalla": "Hala y suelta 🎊👇"
-        }
-      ]
+    {
+     "visual": "escalones de piedra",
+     "narracion": "Hoy, para llegar, hay que caminar varios días y subir más de mil escalones.",
+     "pantalla": "MÁS DE 1.000 ESCALONES",
+     "foto": "contenido/fotos/2026-12-13/6.jpg"
     },
-    "descripcion": "Cañón de confeti casero 🎉 ¡Listo para la medianoche! #manualidadesfaciles #añonuevo"
+    {
+     "visual": "amanecer en la montaña",
+     "narracion": "¿Harías esa caminata? Responde en los comentarios.",
+     "pantalla": "¿TE ATREVES?",
+     "foto": "contenido/fotos/2026-12-13/7.jpg"
+    }
+   ]
   },
-  "2026-12-30 19:30": {
-    "formato": "imagen",
-    "serie": "💬 Pregunta al público",
-    "tema": "¿Qué quieres aprender a hacer en 2027?",
-    "idea": "Pregunta para planear el contenido del próximo año.",
-    "hashtags": "#comunidad #manualidades #diy #creativos",
-    "diapositivas": [
-      {
-        "pieza": "Imagen",
-        "texto": "Título: ¿QUÉ QUIERES APRENDER A HACER EN 2027? · 1️⃣ Resina · 2️⃣ Velas y jabones · 3️⃣ Tejido · 4️⃣ Decoración con reciclaje · Comenta tu opción 👇",
-        "imagen": "Collage de las 4 técnicas"
-      }
-    ],
-    "descripcion": "Ayúdanos a planear 2027 👇 #comunidad #manualidades"
-  },
-  "2026-12-31 12:30": {
-    "formato": "reel",
-    "serie": "⭐ ⭐ Fecha especial",
-    "tema": "Cuenta regresiva de Año Nuevo con plato de cartón",
-    "idea": "Reloj para la medianoche.",
-    "hashtags": "#navidad #diy #manualidades #fechaespecial",
-    "reel": {
-      "titulo": "⭐ Cuenta regresiva de Año Nuevo con plato de cartón",
-      "duracion": "35 s",
-      "materiales": "Plato de cartón, cartulina dorada, broche mariposa (encuadernador), marcadores, escarcha",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Niños moviendo las manecillas de un reloj de plato",
-          "narracion": "Para que los niños vivan la cuenta regresiva.",
-          "pantalla": "🕛 Cuenta regresiva"
-        },
-        {
-          "tiempo": "3–14 s",
-          "visual": "Escribiendo los números en el plato",
-          "narracion": "Escribe los números del reloj en un plato de cartón.",
-          "pantalla": "Números del 1 al 12"
-        },
-        {
-          "tiempo": "14–24 s",
-          "visual": "Recortando manecillas doradas y uniéndolas con un broche",
-          "narracion": "Recorta dos manecillas de cartulina dorada y únelas al centro con un broche mariposa.",
-          "pantalla": "Broche en el centro 📍"
-        },
-        {
-          "tiempo": "24–35 s",
-          "visual": "Decorando con escarcha y \"2027\"",
-          "narracion": "Decora con escarcha y escribe 2027. ¡Feliz Año Nuevo!",
-          "pantalla": "🎆 ¡Feliz 2027!"
-        }
-      ]
+  "creditos": "Fotos: Wikimedia Commons · McKay Savage (CC BY 2.0) · Gicaman (CC BY-SA 4.0) · William Neuheisel from DC, US (CC BY 2.0) · Uhkabu (CC BY-SA 3.0) · Reduvida3 (CC BY-SA 4.0)"
+ },
+ "2026-12-14 19:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "La laguna de Guatavita y la leyenda de El Dorado",
+  "descripcion": "Hombres enteros perdieron todo buscando El Dorado 🏆\nY la historia nació en una laguna cerca de Bogotá.\n¿Crees que todavía hay oro en el fondo? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "El oro que obsesionó a los conquistadores",
+   "escenas": [
+    {
+     "visual": "laguna redonda entre montañas",
+     "narracion": "El Dorado, la leyenda que enloqueció a media Europa, nació en esta laguna de Colombia.",
+     "pantalla": "EL DORADO",
+     "foto": "contenido/fotos/2026-12-14/1.jpg"
     },
-    "descripcion": "Reloj de cuenta regresiva para esta noche 🕛🎆 #añonuevo #manualidadesparaniños"
-  },
-  "2026-12-31 19:30": {
-    "formato": "reel",
-    "serie": "⭐ ⭐ Fecha especial",
-    "tema": "Lo mejor que creamos en 2026",
-    "idea": "Reel resumen del año.",
-    "hashtags": "#navidad #diy #manualidades #fechaespecial",
-    "reel": {
-      "titulo": "⭐ Lo mejor que creamos en 2026",
-      "duracion": "40 s",
-      "materiales": "Tus clips del año",
-      "escenas": [
-        {
-          "tiempo": "0–3 s",
-          "visual": "Cortes rápidos de manos haciendo manualidades",
-          "narracion": "Este año creamos muchas cosas juntos.",
-          "pantalla": "✂️ 2026"
-        },
-        {
-          "tiempo": "3–20 s",
-          "visual": "Clips de las manualidades más vistas",
-          "narracion": "Faroles, coronas, regalos, velas… y mucha escarcha.",
-          "pantalla": "[tus 5 clips más vistos]"
-        },
-        {
-          "tiempo": "20–32 s",
-          "visual": "Fotos de las manualidades que mandaron los seguidores",
-          "narracion": "Y lo mejor fueron las que ustedes hicieron.",
-          "pantalla": "💛 Gracias por compartir"
-        },
-        {
-          "tiempo": "32–40 s",
-          "visual": "Mesa de trabajo con un letrero \"2027\"",
-          "narracion": "¡Feliz 2027! ¿Qué quieres aprender a hacer el próximo año?",
-          "pantalla": "🎆 ¡Feliz 2027! 👇"
-        }
-      ]
+    {
+     "visual": "laguna con niebla",
+     "narracion": "Es Guatavita, a pocas horas de Bogotá.",
+     "pantalla": "GUATAVITA",
+     "foto": "contenido/fotos/2026-12-14/2.jpg"
     },
-    "descripcion": "Gracias por crear con nosotros este año 💛 ¡Feliz 2027! #findeaño #manualidades"
-  }
+    {
+     "visual": "polvo de oro brillando",
+     "narracion": "Según la tradición muisca, el nuevo cacique se cubría de oro en polvo.",
+     "pantalla": "CUBIERTO DE ORO",
+     "foto": "contenido/fotos/2026-12-14/3.jpg"
+    },
+    {
+     "visual": "balsa en el agua",
+     "narracion": "Luego entraba en una balsa hasta el centro y se entregaban ofrendas de oro al agua.",
+     "pantalla": "OFRENDAS AL AGUA",
+     "foto": "contenido/fotos/2026-12-14/4.jpg"
+    },
+    {
+     "visual": "conquistadores y montañas",
+     "narracion": "Los españoles escucharon la historia e intentaron vaciar la laguna para sacar el tesoro.",
+     "pantalla": "QUISIERON VACIARLA",
+     "foto": "contenido/fotos/2026-12-14/5.jpg"
+    },
+    {
+     "visual": "grieta en una montaña",
+     "narracion": "Abrieron un corte en la montaña que todavía se ve, pero solo sacaron una parte pequeña.",
+     "pantalla": "EL CORTE SIGUE AHÍ",
+     "foto": "contenido/fotos/2026-12-14/6.jpg"
+    },
+    {
+     "visual": "laguna al atardecer",
+     "narracion": "¿Quedará oro allá abajo? Dime qué piensas.",
+     "pantalla": "¿QUEDA ORO?",
+     "foto": "contenido/fotos/2026-12-14/7.jpg"
+    }
+   ]
+  },
+  "creditos": "Fotos: Wikimedia Commons · Burkhard Mücke (CC BY-SA 4.0) · MdelPVD (CC BY-SA 4.0) · Muisca (CC0) · Mariordo (Mario Roberto Durán Ortiz) (CC BY-SA 4.0)"
+ },
+ "2026-12-15 19:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "Santa Cruz del Islote",
+  "descripcion": "Una isla diminuta del Caribe colombiano, repleta de casas 🏝️\nSin carros y con las puertas abiertas.\n¿Podrías vivir allí? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "La isla donde no cabe una casa más",
+   "escenas": [
+    {
+     "visual": "isla pequeña llena de casas",
+     "narracion": "En Colombia hay una isla tan llena que casi no cabe una casa más.",
+     "pantalla": "NO CABE NADIE",
+     "foto": "contenido/fotos/2026-12-15/1.jpg"
+    },
+    {
+     "visual": "mar caribe turquesa",
+     "narracion": "Es Santa Cruz del Islote, en el archipiélago de San Bernardo.",
+     "pantalla": "SANTA CRUZ DEL ISLOTE",
+     "foto": "contenido/fotos/2026-12-15/2.jpg"
+    },
+    {
+     "visual": "casas de colores junto al mar",
+     "narracion": "Mide más o menos como una cancha y media de fútbol, y viven cientos de personas.",
+     "pantalla": "CIENTOS EN 1 HECTÁREA",
+     "foto": "contenido/fotos/2026-12-15/3.jpg"
+    },
+    {
+     "visual": "callejón estrecho",
+     "narracion": "No hay carros y las calles son pasillos entre casas.",
+     "pantalla": "SIN CARROS",
+     "foto": "contenido/fotos/2026-12-15/4.jpg"
+    },
+    {
+     "visual": "lanchas de pescadores",
+     "narracion": "Casi todo llega en lancha, y muchos viven de la pesca y el turismo.",
+     "pantalla": "TODO LLEGA EN LANCHA",
+     "foto": "contenido/fotos/2026-12-15/5.jpg"
+    },
+    {
+     "visual": "niños jugando junto al mar",
+     "narracion": "Sus habitantes dicen que es un lugar tranquilo donde todos se conocen.",
+     "pantalla": "TODOS SE CONOCEN",
+     "foto": "contenido/fotos/2026-12-15/6.jpg"
+    },
+    {
+     "visual": "atardecer en el mar",
+     "narracion": "¿Tú aguantarías vivir ahí? Cuéntame.",
+     "pantalla": "¿VIVIRÍAS AQUÍ?",
+     "foto": "contenido/fotos/2026-12-15/7.jpg"
+    }
+   ]
+  },
+  "creditos": "Fotos: Wikimedia Commons · Uhkabu (CC BY-SA 3.0) · Juan Sebastián Echeverry from Manizales, Colombia (CC BY 2.0)"
+ },
+ "2026-12-16 19:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "Las estatuas de San Agustín",
+  "descripcion": "Rostros de piedra con colmillos cuidan tumbas desde hace siglos 🗿\nY aún no sabemos bien quiénes los tallaron.\n¿Qué crees que protegen? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "Los guardianes de piedra del Huila",
+   "escenas": [
+    {
+     "visual": "estatua de piedra antigua",
+     "narracion": "En el sur de Colombia hay rostros de piedra con colmillos que cuidan tumbas.",
+     "pantalla": "GUARDIANES DE PIEDRA",
+     "foto": "contenido/fotos/2026-12-16/1.jpg"
+    },
+    {
+     "visual": "montañas verdes",
+     "narracion": "Están en San Agustín, Huila, entre montañas donde nace el río Magdalena.",
+     "pantalla": "SAN AGUSTÍN, HUILA",
+     "foto": "contenido/fotos/2026-12-16/2.jpg"
+    },
+    {
+     "visual": "esculturas de piedra",
+     "narracion": "Hay cientos de estatuas, algunas más altas que una persona.",
+     "pantalla": "CIENTOS DE ESTATUAS",
+     "foto": "contenido/fotos/2026-12-16/3.jpg"
+    },
+    {
+     "visual": "figura de felino en piedra",
+     "narracion": "Muchas mezclan rasgos humanos y de animales, como el jaguar.",
+     "pantalla": "MITAD HUMANOS",
+     "foto": "contenido/fotos/2026-12-16/4.jpg"
+    },
+    {
+     "visual": "niebla sobre ruinas",
+     "narracion": "El pueblo que las hizo desapareció mucho antes de que llegaran los españoles.",
+     "pantalla": "¿QUIÉNES ERAN?",
+     "foto": "contenido/fotos/2026-12-16/5.jpg"
+    },
+    {
+     "visual": "río en cañón",
+     "narracion": "No dejaron escritura, así que su significado sigue siendo un misterio.",
+     "pantalla": "SIN ESCRITURA",
+     "foto": "contenido/fotos/2026-12-16/6.jpg"
+    },
+    {
+     "visual": "estatua al atardecer",
+     "narracion": "¿Qué crees que estaban protegiendo? Te leo.",
+     "pantalla": "¿QUÉ PROTEGEN?",
+     "foto": "contenido/fotos/2026-12-16/7.jpg"
+    }
+   ]
+  },
+  "creditos": "Fotos: Wikimedia Commons · Anfecaro (CC0) · CarlosE Duarte (CC BY 3.0) · Bernard Gagnon (CC BY-SA 4.0) · Chillurco (CC BY-SA 3.0) · Jorge Láscar from Australia (CC BY 2.0) · www.amazoniavirtual.com (CC BY 3.0)"
+ }
 }

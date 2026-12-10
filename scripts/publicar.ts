@@ -44,11 +44,13 @@ type Pagina = {
   descripcion: string;
   estiloHF?: "misterio"; // Reels oscuros con música de suspenso (canal de YouTube)
   etiquetaHF?: string; // letrero de arriba en el estilo misterio
+  horas?: string[]; // si se indica, solo publica en esos horarios
+  soloParrilla?: boolean; // solo publica lo que esté escrito en la parrilla (nunca inventa)
   pausada?: boolean; // no sube nada a Facebook (con --sin-subir sí se puede probar)
 };
 type Config = { horas: string[]; zonaUTC: number; paginas: Pagina[]; soloReels?: boolean };
 type Diapo = { pieza?: string; texto: string; imagen?: string };
-type EscenaParrilla = { tiempo?: string; visual?: string; narracion: string; pantalla?: string };
+type EscenaParrilla = { tiempo?: string; visual?: string; narracion: string; pantalla?: string; foto?: string };
 type Publicacion = {
   formato: Formato;
   serie?: string;
@@ -59,6 +61,7 @@ type Publicacion = {
   diapositivas?: Diapo[];
   reel?: { titulo?: string; materiales?: string; escenas: EscenaParrilla[] };
   desarrollo?: string;
+  creditos?: string;
 };
 type Registro = { pagina: string; fecha: string; hora: string; formato: Formato; tema: string; origen: "parrilla" | "claude"; facebookId: string | null; publicarEn: string | null; creado: string; youtubeId?: string };
 
@@ -234,6 +237,19 @@ function pedidoNuevo(recientes: string[]) {
   );
 }
 
+// Guion ya revisado y con foto en cada escena: se usa tal cual, sin pasar por la IA
+const guionExacto = (pub?: Publicacion) => (pub?.reel?.escenas?.length && pub.reel.escenas.every((e) => e.foto) ? pub.reel.escenas : null);
+function guionDeParrilla(pub: Publicacion): Guion {
+  const escenas = pub.reel!.escenas;
+  return {
+    tema: pub.tema,
+    titulo: pub.reel!.titulo ?? pub.tema,
+    descripcion: pub.descripcion ?? "",
+    hashtags: (pub.hashtags ?? "").split(/\s+/).filter(Boolean),
+    escenas: escenas.map((e, i) => ({ tipo: i === 0 ? "gancho" : i === escenas.length - 1 ? "cierre" : "escena", voz: e.narracion, rotulo: e.pantalla ?? "", entorno: "noche", personaje: "ninguno", accion: "quieto", items: [], comparacion: null })),
+  };
+}
+
 // ---------- Render ----------
 const chromiumOptions = { gl: process.platform === "linux" ? ("swangle" as const) : ("angle" as const) };
 let paquete: string | null = null;
@@ -294,7 +310,14 @@ async function renderDiapositivas(p: Pagina, pub: Publicacion, carpeta: string):
 
 type VozReel = { palabras: Palabra[]; cortes: number[]; duracion: number };
 
-async function reelHyperFrames(p: Pagina, guion: Guion, voz: VozReel, audio: string, carpeta: string, n: number): Promise<string> {
+async function reelHyperFrames(p: Pagina, guion: Guion, voz: VozReel, audio: string, carpeta: string, n: number, fotos?: string[]): Promise<string> {
+  if (fotos) {
+    const medios: MedioHF[] = fotos.map((url) => ({ tipo: "foto", url }));
+    const dir = await crearProyectoHF({ guion, ...voz, medios }, audio, { nombre: p.nombre, tema: p.tema, estilo: p.estiloHF, etiqueta: p.etiquetaHF, fotosReales: true }, carpeta, n);
+    const mp4 = await renderHF(dir, path.join(carpeta, "reel.mp4"));
+    await rm(path.join(dir, "assets"), { recursive: true, force: true });
+    return mp4;
+  }
   // La IA decide qué buscar en cada escena; primero clips de video reales y, si no hay, una foto real (Pixabay)
   const duraciones = guion.escenas.map((_, i) => (voz.cortes[i + 1] ?? voz.duracion) - voz.cortes[i]);
   const artes = await planearArte(p.nombre, p.descripcion, guion.tema, guion.escenas.map((e) => ({ texto: `${e.rotulo} — ${e.voz}` })), true);
@@ -313,7 +336,7 @@ async function reelHyperFrames(p: Pagina, guion: Guion, voz: VozReel, audio: str
   return mp4;
 }
 
-async function renderReel(p: Pagina, guion: Guion, carpeta: string, n: number, tutorial?: Tutorial): Promise<string> {
+async function renderReel(p: Pagina, guion: Guion, carpeta: string, n: number, tutorial?: Tutorial, fotos?: string[]): Promise<string> {
   await mkdir("public/auto", { recursive: true });
   const audioRel = `auto/voz-${p.clave}-${Date.now()}.mp3`;
   const { motor, ...voz } = await generarVoz(guion, path.join("public", audioRel), {
@@ -326,10 +349,11 @@ async function renderReel(p: Pagina, guion: Guion, carpeta: string, n: number, t
   // Reels con HyperFrames y fotos/videos reales. Si algo falla, se hace con Remotion como antes.
   if (!tutorial && process.env.SIN_HYPERFRAMES !== "1") {
     try {
-      const mp4 = await reelHyperFrames(p, guion, voz, path.join("public", audioRel), carpeta, n);
+      const mp4 = await reelHyperFrames(p, guion, voz, path.join("public", audioRel), carpeta, n, fotos);
       await rm(path.join("public", audioRel));
       return mp4;
     } catch (e) {
+      if (fotos) throw e; // sin sus fotos el video no sirve: mejor no publicar
       console.warn(`   HyperFrames falló, se usa Remotion: ${String((e as Error).message).slice(0, 400)}`);
     }
   }
@@ -432,6 +456,7 @@ async function main() {
   const errores: string[] = [];
   for (const p of cfg.paginas) {
     if (soloPagina && p.clave !== soloPagina) continue;
+    if (p.horas && !soloPagina && !p.horas.includes(hora)) continue; // páginas que no publican en todos los horarios
     if (subir && p.pausada) {
       console.log(`\n· ${p.nombre}: en pausa, no se publica`);
       continue;
@@ -449,6 +474,11 @@ async function main() {
       const n = historial.filter((h) => h.pagina === p.clave).length;
 
       let pub = parrilla[clave];
+      if (p.soloParrilla && !pub) {
+        console.log(`
+· ${p.nombre}: no hay nada en la parrilla para ${clave}`);
+        continue;
+      }
       const origen: Registro["origen"] = pub ? "parrilla" : "claude";
       const formato: Formato = cfg.soloReels ? "reel" : pub?.formato ?? (valor("--formato") as Formato | null) ?? p.rotacion[idx % p.rotacion.length];
       console.log(`\n· ${p.nombre}: ${formato} (${origen === "parrilla" ? `parrilla: ${pub!.tema}` : "la IA escribe uno nuevo"})`);
@@ -464,8 +494,11 @@ async function main() {
       if (formato === "reel") {
         const tutorial = p.reel === "tutorial" ? await pedirTutorial(sistemaTutorial(p), pedidoTutorial(pub, recientes)) : undefined;
         if (tutorial) await writeFile(path.join(carpeta, "tutorial.json"), JSON.stringify(tutorial, null, 2));
+        const exacto = guionExacto(pub);
         const guion = tutorial
           ? comoGuion(tutorial)
+          : exacto
+          ? guionDeParrilla(pub!)
           : pub?.reel?.escenas?.length
             ? await pedirGuion(sistemaReel(p), pedidoDesdeParrilla(pub))
             : pub
@@ -474,9 +507,15 @@ async function main() {
         tema = pub?.tema ?? guion.tema;
         console.log(`   guion: "${guion.titulo}" — ${guion.escenas.length} escenas`);
         await writeFile(path.join(carpeta, "guion.json"), JSON.stringify(guion, null, 2));
-        const mp4 = await renderReel(p, guion, carpeta, n, tutorial);
+        const mp4 = await renderReel(p, guion, carpeta, n, tutorial, exacto?.map((e) => e.foto!));
         const hashtags = guion.hashtags.map((h) => (h.startsWith("#") ? h : `#${h}`)).join(" ");
-        const texto = pub?.descripcion
+        const texto = exacto
+          ? `${pub!.descripcion}
+
+${pub!.hashtags}
+
+${pub!.creditos ?? ""}`
+          : pub?.descripcion
           ? await mejorarTexto(p, formato, tema, pub.descripcion, pub.hashtags)
           : `${guion.titulo}\n\n${guion.descripcion}\n\n${hashtags}`;
         await writeFile(path.join(carpeta, "texto.txt"), texto);
