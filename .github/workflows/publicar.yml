@@ -41,6 +41,8 @@ jobs:
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # lee el historial más reciente aunque la corrida haya esperado en cola
 
       - uses: actions/setup-node@v4
         with:
