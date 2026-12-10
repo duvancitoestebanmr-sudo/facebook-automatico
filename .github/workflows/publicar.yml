@@ -74,9 +74,10 @@ jobs:
           FB_TOKEN_MANUALIDADES: ${{ secrets.FB_TOKEN_MANUALIDADES }}
           FB_TOKEN_MODA: ${{ secrets.FB_TOKEN_MODA }}
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          # YouTube apagado el 2026-12-09 (quitar el # para reactivar)
+          # YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          # YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          # YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           HORA: ${{ github.event.inputs.hora }}
           FECHA: ${{ github.event.inputs.fecha }}
           PAGINA: ${{ github.event.inputs.pagina }}
