@@ -475,9 +475,14 @@ async function main() {
 
       let pub = parrilla[clave];
       if (p.soloParrilla && !pub) {
-        console.log(`
-· ${p.nombre}: no hay nada en la parrilla para ${clave}`);
-        continue;
+        // Respaldo para no parar nunca: si se acaba la parrilla, repite en orden los guiones ya verificados
+        const claves = Object.keys(parrilla).sort();
+        if (!claves.length) {
+          console.log(`\n· ${p.nombre}: la parrilla está vacía`);
+          continue;
+        }
+        pub = parrilla[claves[idx % claves.length]];
+        console.log(`\n· ${p.nombre}: no hay guion nuevo para ${clave}, se repite uno anterior`);
       }
       const origen: Registro["origen"] = pub ? "parrilla" : "claude";
       const formato: Formato = cfg.soloReels ? "reel" : pub?.formato ?? (valor("--formato") as Formato | null) ?? p.rotacion[idx % p.rotacion.length];

@@ -1,4 +1,114 @@
 {
+ "2026-12-10 17:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "La Titanoboa de La Guajira",
+  "descripcion": "Una serpiente más larga que un bus vivió en La Guajira 🐍\n¿Te imaginas encontrártela? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "La serpiente gigante que vivió en Colombia",
+   "escenas": [
+    {
+     "visual": "Titanoboa",
+     "narracion": "En Colombia vivió una serpiente más larga que un bus.",
+     "pantalla": "MÁS LARGA QUE UN BUS",
+     "foto": "contenido/fotos/2026-12-10-1730/1.jpg"
+    },
+    {
+     "visual": "Cerrejon mine Colombia",
+     "narracion": "Sus restos aparecieron donde menos se esperaba: en la mina de carbón del Cerrejón, en La Guajira.",
+     "pantalla": "EN UNA MINA",
+     "foto": "contenido/fotos/2026-12-10-1730/2.jpg"
+    },
+    {
+     "visual": "Titanoboa model",
+     "narracion": "La llamaron Titanoboa. Los científicos calculan que medía unos trece metros.",
+     "pantalla": "13 METROS",
+     "foto": "contenido/fotos/2026-12-10-1730/3.jpg"
+    },
+    {
+     "visual": "Titanoboa skeleton vertebra",
+     "narracion": "Pesaba más de una tonelada, como un carro pequeño.",
+     "pantalla": "MÁS DE 1 TONELADA",
+     "foto": "contenido/fotos/2026-12-10-1730/4.jpg"
+    },
+    {
+     "visual": "fossil vertebra snake",
+     "narracion": "Vivió hace unos sesenta millones de años, poco después de los dinosaurios.",
+     "pantalla": "HACE 60 MILLONES DE AÑOS",
+     "foto": "contenido/fotos/2026-12-10-1730/5.jpg"
+    },
+    {
+     "visual": "tropical rainforest swamp Colombia",
+     "narracion": "En ese tiempo, esa zona seca era una selva húmeda y muy caliente.",
+     "pantalla": "ANTES ERA SELVA",
+     "foto": "contenido/fotos/2026-12-10-1730/6.jpg"
+    },
+    {
+     "visual": "green anaconda",
+     "narracion": "¿Qué harías si te la encontraras de frente? Cuéntame.",
+     "pantalla": "¿QUÉ HARÍAS?",
+     "foto": "contenido/fotos/2026-12-10-1730/7.jpg"
+    }
+   ]
+  },
+  "creditos": "Fotos: Wikimedia Commons · Mojmir Churavy (CC BY-SA 4.0) · Hour.poing (CC BY-SA 3.0) · Anfecaro (CC0) · Diego Delso (CC BY-SA 3.0) · Gretarsson (CC BY 4.0) · TimVickers (Public domain) · Photo by David J. Stang (CC BY-SA 4.0)"
+ },
+ "2026-12-10 18:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "Caño Cristales, el río de colores",
+  "descripcion": "Hay un río en Colombia que cambia de color 🌈\nY solo pasa unos meses al año.\n¿Ya lo conocías? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "El río que se pinta de rojo",
+   "escenas": [
+    {
+     "visual": "Caño Cristales red",
+     "narracion": "En Colombia hay un río que se pone rojo, y no es por contaminación.",
+     "pantalla": "UN RÍO ROJO",
+     "foto": "contenido/fotos/2026-12-10-1830/1.jpg"
+    },
+    {
+     "visual": "Caño Cristales river",
+     "narracion": "Se llama Caño Cristales y está en la Sierra de la Macarena, en el Meta.",
+     "pantalla": "CAÑO CRISTALES",
+     "foto": "contenido/fotos/2026-12-10-1830/2.jpg"
+    },
+    {
+     "visual": "Macarenia clavigera",
+     "narracion": "El color lo da una planta acuática que crece pegada a las rocas.",
+     "pantalla": "ES UNA PLANTA",
+     "foto": "contenido/fotos/2026-12-10-1830/3.jpg"
+    },
+    {
+     "visual": "Caño Cristales waterfall",
+     "narracion": "Solo se ve así unos meses al año, cuando el agua tiene la altura justa.",
+     "pantalla": "SOLO UNOS MESES",
+     "foto": "contenido/fotos/2026-12-10-1830/4.jpg"
+    },
+    {
+     "visual": "Caño Cristales rocks",
+     "narracion": "Con mucha agua le falta sol, y con muy poca se seca.",
+     "pantalla": "NI MUCHA NI POCA",
+     "foto": "contenido/fotos/2026-12-10-1830/5.jpg"
+    },
+    {
+     "visual": "Caño Cristales Macarena",
+     "narracion": "Por eso se cuida tanto: no se puede entrar al agua con bloqueador ni repelente.",
+     "pantalla": "HAY REGLAS",
+     "foto": "contenido/fotos/2026-12-10-1830/6.jpg"
+    },
+    {
+     "visual": "Serrania de la Macarena",
+     "narracion": "¿Irías a verlo? Déjame tu respuesta en los comentarios.",
+     "pantalla": "¿IRÍAS?",
+     "foto": "contenido/fotos/2026-12-10-1830/7.jpg"
+    }
+   ]
+  },
+  "creditos": "Fotos: Wikimedia Commons · Ricardo Gonzalez Arango (CC BY-SA 4.0) · Astromario (CC BY-SA 3.0) · Mario Carvajal (CC BY 3.0) · Gicaman (CC BY-SA 4.0) · Jukahogo (CC BY-SA 4.0)"
+ },
  "2026-12-10 19:30": {
   "formato": "reel",
   "serie": "Colombia Oculta",
@@ -53,6 +163,116 @@
    ]
   },
   "creditos": "Fotos: Wikimedia Commons · Jdmacarenoq (CC BY-SA 4.0) · Peter Monamy (Public domain) · Samuel Scott (Public domain) · Johan Christian Dahl (Public domain) · nattou (Public domain) · portableantiquities (CC BY 2.0) · Bernard Gagnon (CC BY-SA 4.0)"
+ },
+ "2026-12-11 07:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "El Salto del Tequendama y la casona",
+  "descripcion": "Una casona al borde de una cascada y cientos de leyendas 👻\n¿Entrarías de noche? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "La casona frente al abismo",
+   "escenas": [
+    {
+     "visual": "Salto del Tequendama hotel",
+     "narracion": "Al borde de este abismo hay una casona de la que se cuentan historias de fantasmas.",
+     "pantalla": "FRENTE AL ABISMO",
+     "foto": "contenido/fotos/2026-12-11-0730/1.jpg"
+    },
+    {
+     "visual": "Salto del Tequendama waterfall",
+     "narracion": "Es el Salto del Tequendama, a las afueras de Bogotá, con más de ciento cincuenta metros de caída.",
+     "pantalla": "MÁS DE 150 METROS",
+     "foto": "contenido/fotos/2026-12-11-0730/2.jpg"
+    },
+    {
+     "visual": "Bochica Tequendama painting",
+     "narracion": "Según la leyenda muisca, Bochica rompió la roca con su vara para salvar la sabana de una inundación.",
+     "pantalla": "LA LEYENDA",
+     "foto": "contenido/fotos/2026-12-11-0730/3.jpg"
+    },
+    {
+     "visual": "Casa Museo Tequendama",
+     "narracion": "En los años veinte construyeron allí un elegante edificio para la alta sociedad.",
+     "pantalla": "AÑOS 20",
+     "foto": "contenido/fotos/2026-12-11-0730/4.jpg"
+    },
+    {
+     "visual": "Hotel del Salto Colombia",
+     "narracion": "Después quedó abandonado, y nacieron los relatos de espantos. Son solo leyendas.",
+     "pantalla": "SOLO LEYENDAS",
+     "foto": "contenido/fotos/2026-12-11-0730/5.jpg"
+    },
+    {
+     "visual": "Casa Museo Salto del Tequendama",
+     "narracion": "Hoy la casona fue restaurada y funciona como museo.",
+     "pantalla": "HOY ES MUSEO",
+     "foto": "contenido/fotos/2026-12-11-0730/6.jpg"
+    },
+    {
+     "visual": "Tequendama falls mist",
+     "narracion": "¿Te atreverías a pasar la noche ahí? Te leo.",
+     "pantalla": "¿TE QUEDARÍAS?",
+     "foto": "contenido/fotos/2026-12-11-0730/7.jpg"
+    }
+   ]
+  },
+  "creditos": "Fotos: Wikimedia Commons · Felipe Restrepo Acosta (CC BY-SA 3.0) · Rijksmuseum (CC0) · Johan Andrés Toro (CC BY-SA 4.0) · Alberto Alonso G from London, United Kingdom (CC BY 2.0) · ArturoAparicio (CC BY-SA 4.0)"
+ },
+ "2026-12-11 12:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "La Catedral de Sal de Zipaquirá",
+  "descripcion": "Hay una iglesia escondida dentro de una montaña de sal ⛏️\n¿Ya bajaste? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "La iglesia bajo la tierra",
+   "escenas": [
+    {
+     "visual": "Zipaquira salt cathedral cross",
+     "narracion": "Bajo una montaña de Colombia hay una iglesia gigante tallada en sal.",
+     "pantalla": "BAJO LA TIERRA",
+     "foto": "contenido/fotos/2026-12-11-1230/1.jpg"
+    },
+    {
+     "visual": "Zipaquira town plaza",
+     "narracion": "Está en Zipaquirá, muy cerca de Bogotá.",
+     "pantalla": "ZIPAQUIRÁ",
+     "foto": "contenido/fotos/2026-12-11-1230/2.jpg"
+    },
+    {
+     "visual": "Salt cathedral tunnel Zipaquira",
+     "narracion": "Para llegar hay que bajar cerca de ciento ochenta metros bajo la superficie.",
+     "pantalla": "180 METROS ABAJO",
+     "foto": "contenido/fotos/2026-12-11-1230/3.jpg"
+    },
+    {
+     "visual": "salt mine Zipaquira",
+     "narracion": "Los mineros sacaban sal y levantaron allí un lugar para rezar.",
+     "pantalla": "OBRA DE MINEROS",
+     "foto": "contenido/fotos/2026-12-11-1230/4.jpg"
+    },
+    {
+     "visual": "Zipaquira salt cathedral nave",
+     "narracion": "La primera catedral se cerró en mil novecientos noventa y dos porque podía derrumbarse.",
+     "pantalla": "PODÍA CAERSE",
+     "foto": "contenido/fotos/2026-12-11-1230/5.jpg"
+    },
+    {
+     "visual": "Catedral de Sal Zipaquira interior",
+     "narracion": "La actual se abrió en mil novecientos noventa y cinco, más abajo y más segura.",
+     "pantalla": "SE HIZO OTRA",
+     "foto": "contenido/fotos/2026-12-11-1230/6.jpg"
+    },
+    {
+     "visual": "Catedral de Sal Zipaquira lights",
+     "narracion": "¿Ya la conoces? Cuéntame cómo te pareció.",
+     "pantalla": "¿YA FUISTE?",
+     "foto": "contenido/fotos/2026-12-11-1230/7.jpg"
+    }
+   ]
+  },
+  "creditos": "Fotos: Wikimedia Commons · Novoaparra (CC BY-SA 3.0) · Remi Jouan (CC BY-SA 3.0) · Nestor Gonzalez Alonso (CC BY-SA 4.0) · Javadumper (CC BY-SA 3.0) · Jonny Green (CC BY 2.0)"
  },
  "2026-12-11 19:30": {
   "formato": "reel",
@@ -109,6 +329,116 @@
   },
   "creditos": "Fotos: Wikimedia Commons · Crista Castellanos (CC BY-SA 3.0) · Ridiculopathy (CC0) · The NASA Expedition 23 crew (Public domain) · U.S. Geological Survey (Public domain) · Montoya Conde (CC BY-SA 4.0) · Johan Andrés Toro (CC BY-SA 4.0)"
  },
+ "2026-12-12 07:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "El Santuario de Las Lajas",
+  "descripcion": "Una iglesia levantada en medio de un abismo ⛪\n¿La conocías? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "La iglesia que cuelga sobre un cañón",
+   "escenas": [
+    {
+     "visual": "Santuario de Las Lajas",
+     "narracion": "En Colombia hay una iglesia construida en medio de un abismo.",
+     "pantalla": "SOBRE UN ABISMO",
+     "foto": "contenido/fotos/2026-12-12-0730/1.jpg"
+    },
+    {
+     "visual": "Las Lajas sanctuary Ipiales",
+     "narracion": "Es el Santuario de Las Lajas, en Ipiales, Nariño.",
+     "pantalla": "IPIALES, NARIÑO",
+     "foto": "contenido/fotos/2026-12-12-0730/2.jpg"
+    },
+    {
+     "visual": "Guaitara canyon",
+     "narracion": "Se levanta sobre el cañón del río Guáitara, unida por un puente.",
+     "pantalla": "EL CAÑÓN",
+     "foto": "contenido/fotos/2026-12-12-0730/3.jpg"
+    },
+    {
+     "visual": "Virgen de Las Lajas image",
+     "narracion": "La tradición cuenta que en mil setecientos cincuenta y cuatro una niña sordomuda habló al ver allí a la Virgen.",
+     "pantalla": "DICE LA TRADICIÓN",
+     "foto": "contenido/fotos/2026-12-12-0730/4.jpg"
+    },
+    {
+     "visual": "Las Lajas church interior",
+     "narracion": "Donde hubo una choza de paja se fueron levantando capillas.",
+     "pantalla": "EMPEZÓ CON UNA CHOZA",
+     "foto": "contenido/fotos/2026-12-12-0730/5.jpg"
+    },
+    {
+     "visual": "Santuario de Las Lajas bridge",
+     "narracion": "El templo que ves hoy se construyó entre mil novecientos dieciséis y mil novecientos cuarenta y nueve.",
+     "pantalla": "MÁS DE 30 AÑOS",
+     "foto": "contenido/fotos/2026-12-12-0730/6.jpg"
+    },
+    {
+     "visual": "Las Lajas night",
+     "narracion": "¿Crees en los milagros? Te leo con respeto.",
+     "pantalla": "¿CREES?",
+     "foto": "contenido/fotos/2026-12-12-0730/7.jpg"
+    }
+   ]
+  },
+  "creditos": "Fotos: Wikimedia Commons · Diego Delso (CC BY-SA 4.0) · Jimena Espinoza Muñoz (CC BY-SA 3.0) · William Sosa (CC BY-SA 3.0) · GameOfLight (CC BY-SA 3.0) · Laurian Verre (CC BY-SA 4.0)"
+ },
+ "2026-12-12 12:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "San Basilio de Palenque",
+  "descripcion": "Escaparon de la esclavitud y fundaron su propio pueblo ✊🏿\n¿Conocías su historia? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "El pueblo que se liberó solo",
+   "escenas": [
+    {
+     "visual": "San Basilio de Palenque",
+     "narracion": "En Colombia hay un pueblo fundado por personas que escaparon de la esclavitud.",
+     "pantalla": "ESCAPARON",
+     "foto": "contenido/fotos/2026-12-12-1230/1.jpg"
+    },
+    {
+     "visual": "San Basilio de Palenque street",
+     "narracion": "Es San Basilio de Palenque, cerca de Cartagena.",
+     "pantalla": "PALENQUE",
+     "foto": "contenido/fotos/2026-12-12-1230/2.jpg"
+    },
+    {
+     "visual": "Benkos Bioho statue",
+     "narracion": "Su gran líder fue Benkos Biohó, que encabezó a quienes huían a los montes.",
+     "pantalla": "BENKOS BIOHÓ",
+     "foto": "contenido/fotos/2026-12-12-1230/3.jpg"
+    },
+    {
+     "visual": "Montes de Maria Colombia",
+     "narracion": "Resistieron durante años, hasta que la corona española reconoció su libertad.",
+     "pantalla": "RESISTIERON",
+     "foto": "contenido/fotos/2026-12-12-1230/4.jpg"
+    },
+    {
+     "visual": "Palenque Colombia people",
+     "narracion": "Muchos lo llaman el primer pueblo libre de América.",
+     "pantalla": "PUEBLO LIBRE",
+     "foto": "contenido/fotos/2026-12-12-1230/5.jpg"
+    },
+    {
+     "visual": "Palenquera woman Cartagena",
+     "narracion": "Allí todavía se habla una lengua única, el palenquero. La Unesco reconoció su cultura en dos mil cinco.",
+     "pantalla": "SU PROPIA LENGUA",
+     "foto": "contenido/fotos/2026-12-12-1230/6.jpg"
+    },
+    {
+     "visual": "Palenque tambores Colombia",
+     "narracion": "¿Sabías esto? Compártelo con alguien que deba saberlo.",
+     "pantalla": "¿LO SABÍAS?",
+     "foto": "contenido/fotos/2026-12-12-1230/7.jpg"
+    }
+   ]
+  },
+  "creditos": "Fotos: Wikimedia Commons · kosmel bonfante (CC BY 3.0) · Madonna Nera (CC BY-SA 3.0) · Jair Armando Beltrán Hernández (CC BY-SA 4.0) · TecnoCol (CC BY-SA 4.0)"
+ },
  "2026-12-12 19:30": {
   "formato": "reel",
   "serie": "Colombia Oculta",
@@ -163,6 +493,116 @@
    ]
   },
   "creditos": "Fotos: Wikimedia Commons · Charles J. Sharp (CC BY-SA 4.0) · Ministerio de Ambiente de Colombia (CC BY-SA 4.0) · Carlos Castaño Uribe (CC BY-SA 3.0)"
+ },
+ "2026-12-13 07:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "La isla de Malpelo y sus tiburones",
+  "descripcion": "En medio del Pacífico hay una roca colombiana rodeada de tiburones 🦈\n¿Te meterías al agua? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "La roca rodeada de tiburones",
+   "escenas": [
+    {
+     "visual": "hammerhead shark school",
+     "narracion": "Colombia tiene una isla rodeada por cientos de tiburones.",
+     "pantalla": "CIENTOS DE TIBURONES",
+     "foto": "contenido/fotos/2026-12-13-0730/1.jpg"
+    },
+    {
+     "visual": "Malpelo island",
+     "narracion": "Se llama Malpelo, y es una roca enorme en mitad del Pacífico.",
+     "pantalla": "MALPELO",
+     "foto": "contenido/fotos/2026-12-13-0730/2.jpg"
+    },
+    {
+     "visual": "Isla Malpelo rock",
+     "narracion": "Está a casi quinientos kilómetros de Buenaventura, y el viaje en barco puede durar más de un día.",
+     "pantalla": "A 500 KM",
+     "foto": "contenido/fotos/2026-12-13-0730/3.jpg"
+    },
+    {
+     "visual": "Sphyrna lewini",
+     "narracion": "Bajo el agua nadan tiburones martillo, tiburones sedosos y mantarrayas gigantes.",
+     "pantalla": "TIBURÓN MARTILLO",
+     "foto": "contenido/fotos/2026-12-13-0730/4.jpg"
+    },
+    {
+     "visual": "silky shark",
+     "narracion": "Es un santuario protegido: allí está prohibido pescar.",
+     "pantalla": "PROHIBIDO PESCAR",
+     "foto": "contenido/fotos/2026-12-13-0730/5.jpg"
+    },
+    {
+     "visual": "Malpelo booby birds",
+     "narracion": "La Unesco lo declaró Patrimonio de la Humanidad en dos mil seis.",
+     "pantalla": "PATRIMONIO DEL MUNDO",
+     "foto": "contenido/fotos/2026-12-13-0730/6.jpg"
+    },
+    {
+     "visual": "scuba diver sharks",
+     "narracion": "¿Bucearías allí? Responde sí o no en los comentarios.",
+     "pantalla": "¿BUCEARÍAS?",
+     "foto": "contenido/fotos/2026-12-13-0730/7.jpg"
+    }
+   ]
+  },
+  "creditos": "Fotos: Wikimedia Commons · RYO SATO from Hamamatsu, Shizuoka, Japan (CC BY-SA 2.0) · Jdmacarenoq (CC BY-SA 4.0) · Barry Peters` (CC BY 2.0) · Alex Chernikh (CC BY 2.5) · Diego Delso (CC BY-SA 4.0)"
+ },
+ "2026-12-13 12:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "La palma de cera del Cocora",
+  "descripcion": "Palmas tan altas como un edificio de veinte pisos 🌴\n¿Ya caminaste entre ellas? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "Las palmas más altas del mundo",
+   "escenas": [
+    {
+     "visual": "Ceroxylon quindiuense Cocora",
+     "narracion": "En Colombia hay palmas tan altas como un edificio de veinte pisos.",
+     "pantalla": "COMO 20 PISOS",
+     "foto": "contenido/fotos/2026-12-13-1230/1.jpg"
+    },
+    {
+     "visual": "Valle de Cocora",
+     "narracion": "Están en el Valle de Cocora, en Salento, Quindío.",
+     "pantalla": "VALLE DE COCORA",
+     "foto": "contenido/fotos/2026-12-13-1230/2.jpg"
+    },
+    {
+     "visual": "Cocora wax palms fog",
+     "narracion": "Es la palma de cera del Quindío y puede llegar a unos sesenta metros.",
+     "pantalla": "60 METROS",
+     "foto": "contenido/fotos/2026-12-13-1230/3.jpg"
+    },
+    {
+     "visual": "Salento Quindio palms",
+     "narracion": "Desde mil novecientos ochenta y cinco es el árbol nacional de Colombia.",
+     "pantalla": "ÁRBOL NACIONAL",
+     "foto": "contenido/fotos/2026-12-13-1230/4.jpg"
+    },
+    {
+     "visual": "Ognorhynchus icterotis",
+     "narracion": "En ellas anida el loro orejiamarillo, un ave que estuvo muy cerca de desaparecer.",
+     "pantalla": "EL LORO",
+     "foto": "contenido/fotos/2026-12-13-1230/5.jpg"
+    },
+    {
+     "visual": "Ceroxylon palm trunk",
+     "narracion": "La especie sigue amenazada, por eso no se puede cortar.",
+     "pantalla": "EN PELIGRO",
+     "foto": "contenido/fotos/2026-12-13-1230/6.jpg"
+    },
+    {
+     "visual": "Cocora valley sunset",
+     "narracion": "¿Ya las viste en persona? Cuéntame.",
+     "pantalla": "¿YA FUISTE?",
+     "foto": "contenido/fotos/2026-12-13-1230/7.jpg"
+    }
+   ]
+  },
+  "creditos": "Fotos: Wikimedia Commons · Bernard Gagnon (CC BY-SA 4.0) · Laura Páez (CC BY-SA 4.0) · Milentezoom (CC BY-SA 4.0) · Félix Uribe from Rionegro, Antioquia, Colombia (CC BY-SA 2.0) · Dick Culbert from Gibsons, B.C., Canada (CC BY 2.0) · Peterfitzgerald (CC BY-SA 3.0)"
  },
  "2026-12-13 19:30": {
   "formato": "reel",
@@ -219,6 +659,116 @@
   },
   "creditos": "Fotos: Wikimedia Commons · McKay Savage (CC BY 2.0) · Gicaman (CC BY-SA 4.0) · William Neuheisel from DC, US (CC BY 2.0) · Uhkabu (CC BY-SA 3.0) · Reduvida3 (CC BY-SA 4.0)"
  },
+ "2026-12-14 07:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "El meteorito de Santa Rosa de Viterbo",
+  "descripcion": "Un pueblo de Boyacá tuvo una piedra del espacio... y la usó de yunque ☄️\n¿Qué habrías hecho tú? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "La roca que cayó del cielo",
+   "escenas": [
+    {
+     "visual": "iron meteorite",
+     "narracion": "En Boyacá usaron como yunque una roca que venía del espacio.",
+     "pantalla": "VENÍA DEL ESPACIO",
+     "foto": "contenido/fotos/2026-12-14-0730/1.jpg"
+    },
+    {
+     "visual": "Santa Rosa de Viterbo Boyaca",
+     "narracion": "Todo empezó en mil ochocientos diez, en Santa Rosa de Viterbo.",
+     "pantalla": "AÑO 1810",
+     "foto": "contenido/fotos/2026-12-14-0730/2.jpg"
+    },
+    {
+     "visual": "Boyaca hills landscape",
+     "narracion": "Cecilia Corredor encontró una piedra rarísima y pesadísima en una colina.",
+     "pantalla": "UNA PIEDRA RARA",
+     "foto": "contenido/fotos/2026-12-14-0730/3.jpg"
+    },
+    {
+     "visual": "Santa Rosa de Viterbo meteorite",
+     "narracion": "Era un meteorito de hierro de cientos de kilos.",
+     "pantalla": "CIENTOS DE KILOS",
+     "foto": "contenido/fotos/2026-12-14-0730/4.jpg"
+    },
+    {
+     "visual": "blacksmith anvil forge",
+     "narracion": "Y años después terminó sirviendo de yunque en la herrería del pueblo.",
+     "pantalla": "DE YUNQUE",
+     "foto": "contenido/fotos/2026-12-14-0730/5.jpg"
+    },
+    {
+     "visual": "Museo Nacional de Colombia building",
+     "narracion": "Hoy una gran pieza está en el Museo Nacional, en Bogotá.",
+     "pantalla": "EN EL MUSEO",
+     "foto": "contenido/fotos/2026-12-14-0730/6.jpg"
+    },
+    {
+     "visual": "meteor night sky",
+     "narracion": "¿Qué harías si encontraras una piedra del cielo? Te leo.",
+     "pantalla": "¿Y TÚ?",
+     "foto": "contenido/fotos/2026-12-14-0730/7.jpg"
+    }
+   ]
+  },
+  "creditos": "Fotos: Wikimedia Commons · Raimond Spekking (CC BY-SA 4.0) · Ccardenastorres (CC BY-SA 4.0) · Petruss (CC BY-SA 3.0) · Felipe Restrepo Acosta (CC BY-SA 4.0) · Tool Dude8mm (CC BY 2.0) · Peter Angritt (CC BY-SA 4.0) · Michael Eberth (CC BY-SA 4.0)"
+ },
+ "2026-12-14 12:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "Los cerros de Mavecure",
+  "descripcion": "Tres montañas de roca que salen de la selva 🪨\n¿Sabías que existían? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "Los gigantes de piedra del Guainía",
+   "escenas": [
+    {
+     "visual": "Cerros de Mavecure",
+     "narracion": "En medio de la selva colombiana se levantan tres gigantes de piedra.",
+     "pantalla": "TRES GIGANTES",
+     "foto": "contenido/fotos/2026-12-14-1230/1.jpg"
+    },
+    {
+     "visual": "Mavecure Inirida river",
+     "narracion": "Son los cerros de Mavecure, en el Guainía, junto al río Inírida.",
+     "pantalla": "GUAINÍA",
+     "foto": "contenido/fotos/2026-12-14-1230/2.jpg"
+    },
+    {
+     "visual": "Inirida river boat",
+     "narracion": "Solo se llega en lancha desde Inírida.",
+     "pantalla": "SOLO EN LANCHA",
+     "foto": "contenido/fotos/2026-12-14-1230/3.jpg"
+    },
+    {
+     "visual": "Mavicure hill",
+     "narracion": "Son parte del Escudo Guayanés, donde están algunas de las rocas más antiguas del planeta.",
+     "pantalla": "MUY ANTIGUOS",
+     "foto": "contenido/fotos/2026-12-14-1230/4.jpg"
+    },
+    {
+     "visual": "Guainia indigenous community",
+     "narracion": "Para los indígenas de la región son lugares sagrados.",
+     "pantalla": "SON SAGRADOS",
+     "foto": "contenido/fotos/2026-12-14-1230/5.jpg"
+    },
+    {
+     "visual": "Guacamaya superba Inirida flower",
+     "narracion": "Una leyenda dice que la princesa Inírida todavía vive escondida en uno de ellos.",
+     "pantalla": "LA LEYENDA",
+     "foto": "contenido/fotos/2026-12-14-1230/6.jpg"
+    },
+    {
+     "visual": "Cerros de Mavicure sunset",
+     "narracion": "¿Los subirías? Dime en los comentarios.",
+     "pantalla": "¿SUBIRÍAS?",
+     "foto": "contenido/fotos/2026-12-14-1230/7.jpg"
+    }
+   ]
+  },
+  "creditos": "Fotos: Wikimedia Commons · Friedrich Kircher (CC BY 3.0) · CarlosE Duarte (CC BY 3.0) · Gicaman (CC BY-SA 4.0) · Lamoraleja (CC BY-SA 4.0) · Mateo FERNÁNDEZ LUCERO\nDep Ciencias Biológicas - Universidad (CC BY-SA 4.0) · AA Lombana-Bermudez (CC BY-SA 2.0)"
+ },
  "2026-12-14 19:30": {
   "formato": "reel",
   "serie": "Colombia Oculta",
@@ -274,6 +824,116 @@
   },
   "creditos": "Fotos: Wikimedia Commons · Burkhard Mücke (CC BY-SA 4.0) · MdelPVD (CC BY-SA 4.0) · Muisca (CC0) · Mariordo (Mario Roberto Durán Ortiz) (CC BY-SA 4.0)"
  },
+ "2026-12-15 07:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "Las tumbas de Tierradentro",
+  "descripcion": "Escaleras que bajan a salas pintadas hace más de mil años 🏺\n¿Bajarías? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "La ciudad de los muertos bajo tierra",
+   "escenas": [
+    {
+     "visual": "Tierradentro tomb stairs",
+     "narracion": "En el Cauca hay escaleras que bajan a habitaciones pintadas bajo la tierra.",
+     "pantalla": "BAJO TIERRA",
+     "foto": "contenido/fotos/2026-12-15-0730/1.jpg"
+    },
+    {
+     "visual": "Tierradentro hypogeum",
+     "narracion": "Es Tierradentro, y esas habitaciones son tumbas.",
+     "pantalla": "SON TUMBAS",
+     "foto": "contenido/fotos/2026-12-15-0730/2.jpg"
+    },
+    {
+     "visual": "Tierradentro hipogeo interior",
+     "narracion": "Fueron excavadas en la roca hace más de mil años.",
+     "pantalla": "MÁS DE 1.000 AÑOS",
+     "foto": "contenido/fotos/2026-12-15-0730/3.jpg"
+    },
+    {
+     "visual": "Tierradentro archaeological park",
+     "narracion": "Algunas cámaras llegan a medir doce metros de ancho.",
+     "pantalla": "12 METROS",
+     "foto": "contenido/fotos/2026-12-15-0730/4.jpg"
+    },
+    {
+     "visual": "Tierradentro painting",
+     "narracion": "Sus paredes y columnas tienen figuras y rostros en rojo y negro.",
+     "pantalla": "ROJO Y NEGRO",
+     "foto": "contenido/fotos/2026-12-15-0730/5.jpg"
+    },
+    {
+     "visual": "Tierradentro Cauca landscape",
+     "narracion": "La Unesco las declaró Patrimonio de la Humanidad en mil novecientos noventa y cinco.",
+     "pantalla": "PATRIMONIO",
+     "foto": "contenido/fotos/2026-12-15-0730/6.jpg"
+    },
+    {
+     "visual": "Tierradentro statue",
+     "narracion": "¿Te atreverías a bajar? Te leo.",
+     "pantalla": "¿BAJARÍAS?",
+     "foto": "contenido/fotos/2026-12-15-0730/7.jpg"
+    }
+   ]
+  },
+  "creditos": "Fotos: Wikimedia Commons · inyucho (CC BY 2.0) · MG (CC BY-SA 4.0) · Nelsonc (CC BY-SA 3.0)"
+ },
+ "2026-12-15 12:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "La Tatacoa no es un desierto",
+  "descripcion": "La Tatacoa esconde un secreto de millones de años 🌵\n¿Ya la visitaste? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "El desierto que no es desierto",
+   "escenas": [
+    {
+     "visual": "Desierto de la Tatacoa",
+     "narracion": "La Tatacoa parece un desierto, pero en realidad no lo es.",
+     "pantalla": "NO ES DESIERTO",
+     "foto": "contenido/fotos/2026-12-15-1230/1.jpg"
+    },
+    {
+     "visual": "Tatacoa cactus",
+     "narracion": "Está en el Huila, y es un bosque seco tropical.",
+     "pantalla": "BOSQUE SECO",
+     "foto": "contenido/fotos/2026-12-15-1230/2.jpg"
+    },
+    {
+     "visual": "Tatacoa red desert",
+     "narracion": "Hace unos trece millones de años, aquí había ríos y mucha vegetación.",
+     "pantalla": "HABÍA RÍOS",
+     "foto": "contenido/fotos/2026-12-15-1230/3.jpg"
+    },
+    {
+     "visual": "La Venta fossil Miocene",
+     "narracion": "Por eso la tierra guarda fósiles de animales que ya no existen.",
+     "pantalla": "FÓSILES",
+     "foto": "contenido/fotos/2026-12-15-1230/4.jpg"
+    },
+    {
+     "visual": "Purussaurus",
+     "narracion": "Allí han aparecido restos de cocodrilos gigantes y perezosos antiguos.",
+     "pantalla": "BESTIAS ANTIGUAS",
+     "foto": "contenido/fotos/2026-12-15-1230/5.jpg"
+    },
+    {
+     "visual": "Tatacoa night stars",
+     "narracion": "Y de noche, su cielo es de los mejores para ver las estrellas.",
+     "pantalla": "MIRA EL CIELO",
+     "foto": "contenido/fotos/2026-12-15-1230/6.jpg"
+    },
+    {
+     "visual": "Tatacoa gray desert",
+     "narracion": "¿La conoces? Cuéntame qué viste.",
+     "pantalla": "¿YA FUISTE?",
+     "foto": "contenido/fotos/2026-12-15-1230/7.jpg"
+    }
+   ]
+  },
+  "creditos": "Fotos: Wikimedia Commons · Sara Pons (CC BY-SA 4.0) · Julianruizp (CC BY-SA 4.0) · Jameselliot (CC BY 3.0) · Anfecaro (CC0) · JosiasZ (CC BY-SA 4.0) · Juan Giraldo (CC BY 3.0) · Cathetovar (CC0)"
+ },
  "2026-12-15 19:30": {
   "formato": "reel",
   "serie": "Colombia Oculta",
@@ -328,6 +988,116 @@
    ]
   },
   "creditos": "Fotos: Wikimedia Commons · Uhkabu (CC BY-SA 3.0) · Juan Sebastián Echeverry from Manizales, Colombia (CC BY 2.0)"
+ },
+ "2026-12-16 07:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "El castillo de San Felipe y Blas de Lezo",
+  "descripcion": "Una flota enorme atacó Cartagena y no pudo con ella ⚔️\n¿Conocías esta historia? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "El día que Cartagena resistió",
+   "escenas": [
+    {
+     "visual": "British fleet Cartagena 1741",
+     "narracion": "En mil setecientos cuarenta y uno, una enorme flota inglesa llegó a tomarse Cartagena.",
+     "pantalla": "AÑO 1741",
+     "foto": "contenido/fotos/2026-12-16-0730/1.jpg"
+    },
+    {
+     "visual": "Cartagena de Indias old map",
+     "narracion": "Los defensores eran muchos menos que los atacantes.",
+     "pantalla": "ERAN MENOS",
+     "foto": "contenido/fotos/2026-12-16-0730/2.jpg"
+    },
+    {
+     "visual": "Blas de Lezo",
+     "narracion": "Al frente estaba Blas de Lezo, un marino que había perdido una pierna, un ojo y el uso de un brazo.",
+     "pantalla": "BLAS DE LEZO",
+     "foto": "contenido/fotos/2026-12-16-0730/3.jpg"
+    },
+    {
+     "visual": "Castillo San Felipe de Barajas",
+     "narracion": "El castillo de San Felipe fue clave: allí se estrellaron los atacantes.",
+     "pantalla": "EL CASTILLO",
+     "foto": "contenido/fotos/2026-12-16-0730/4.jpg"
+    },
+    {
+     "visual": "Cartagena city walls cannon",
+     "narracion": "Las enfermedades también golpearon a los ingleses, y tuvieron que retirarse.",
+     "pantalla": "SE RETIRARON",
+     "foto": "contenido/fotos/2026-12-16-0730/5.jpg"
+    },
+    {
+     "visual": "Castillo San Felipe tunnel",
+     "narracion": "Debajo del castillo todavía hay túneles que se pueden recorrer.",
+     "pantalla": "HAY TÚNELES",
+     "foto": "contenido/fotos/2026-12-16-0730/6.jpg"
+    },
+    {
+     "visual": "Castillo San Felipe de Barajas night",
+     "narracion": "¿Ya caminaste por esos túneles? Te leo.",
+     "pantalla": "¿YA ENTRASTE?",
+     "foto": "contenido/fotos/2026-12-16-0730/7.jpg"
+    }
+   ]
+  },
+  "creditos": "Fotos: Wikimedia Commons · Laws, William (17..- 17..). Cartographe (Public domain) · Jojagal (CC0) · Bernard Gagnon (CC BY-SA 4.0) · Joe Ross from Lansing, Michigan (CC BY-SA 2.0) · Picore12 (CC BY-SA 3.0)"
+ },
+ "2026-12-16 12:30": {
+  "formato": "reel",
+  "serie": "Colombia Oculta",
+  "tema": "El Infiernito de Villa de Leyva",
+  "descripcion": "Columnas de piedra en fila, mucho antes de los españoles ☀️\n¿Para qué crees que servían? 👇",
+  "hashtags": "#colombiaoculta #colombia #historiasreales",
+  "reel": {
+   "titulo": "Las piedras que miraban al sol",
+   "escenas": [
+    {
+     "visual": "El Infiernito Villa de Leyva",
+     "narracion": "En Boyacá hay filas de piedras clavadas en el suelo hace siglos.",
+     "pantalla": "¿QUIÉN LAS PUSO?",
+     "foto": "contenido/fotos/2026-12-16-1230/1.jpg"
+    },
+    {
+     "visual": "El Infiernito monoliths",
+     "narracion": "El lugar se llama El Infiernito, cerca de Villa de Leyva.",
+     "pantalla": "EL INFIERNITO",
+     "foto": "contenido/fotos/2026-12-16-1230/2.jpg"
+    },
+    {
+     "visual": "El Infiernito columns",
+     "narracion": "Ese nombre se lo pusieron los españoles, que veían allí cosas del diablo.",
+     "pantalla": "EL NOMBRE",
+     "foto": "contenido/fotos/2026-12-16-1230/3.jpg"
+    },
+    {
+     "visual": "Observatorio muisca sunrise",
+     "narracion": "Los investigadores creen que servía para observar el sol y saber cuándo sembrar.",
+     "pantalla": "MIRAR EL SOL",
+     "foto": "contenido/fotos/2026-12-16-1230/4.jpg"
+    },
+    {
+     "visual": "Muisca stone monument",
+     "narracion": "También era un lugar de ceremonias para los pueblos de la región.",
+     "pantalla": "CEREMONIAS",
+     "foto": "contenido/fotos/2026-12-16-1230/5.jpg"
+    },
+    {
+     "visual": "Villa de Leyva plaza",
+     "narracion": "Es mucho más antiguo que los pueblos coloniales que hoy lo rodean.",
+     "pantalla": "MUY ANTIGUO",
+     "foto": "contenido/fotos/2026-12-16-1230/6.jpg"
+    },
+    {
+     "visual": "Villa de Leyva sky",
+     "narracion": "¿Para qué crees que lo usaban? Cuéntame.",
+     "pantalla": "¿PARA QUÉ?",
+     "foto": "contenido/fotos/2026-12-16-1230/7.jpg"
+    }
+   ]
+  },
+  "creditos": "Fotos: Wikimedia Commons · Juanme17 (CC BY-SA 3.0) · No machine-readable author provided. Alerios assumed (based  (CC BY-SA 2.5) · Petruss (Public domain) · Bernard Gagnon (CC BY-SA 4.0)"
  },
  "2026-12-16 19:30": {
   "formato": "reel",
