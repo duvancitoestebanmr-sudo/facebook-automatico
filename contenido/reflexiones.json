@@ -772,6 +772,44 @@
     },
     "convertido": "antes imagen"
   },
+  "2026-12-12 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Dios no llega tarde",
+    "idea": "Lo que parece retraso muchas veces es preparación.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Dios no llega tarde",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Reloj de pared en una habitación cálida",
+          "narracion": "Sientes que Dios se está demorando.",
+          "pantalla": "¿Dios se está demorando?"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Camino de tierra con el amanecer al fondo",
+          "narracion": "Pero lo que para ti es un retraso, muchas veces es preparación. Lo bueno necesita su tiempo.",
+          "pantalla": "Retraso no es abandono"
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Semilla que germina en la tierra",
+          "narracion": "Nadie le exige a una semilla que florezca en un día. Confía en el proceso.",
+          "pantalla": "Confía en el proceso 🌱"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Manos abiertas hacia el cielo",
+          "narracion": "Respira. Tu momento va a llegar.",
+          "pantalla": "Tu momento va a llegar 🙏"
+        }
+      ]
+    },
+    "descripcion": "Dios no llega tarde 🙏 Si hoy necesitabas leerlo, compártelo con alguien que también espera. #dios #fe #oracion #esperanza #reflexiones"
+  },
   "2026-12-12 12:30": {
     "formato": "reel",
     "serie": "💌 Lee esto si…",
@@ -866,6 +904,45 @@
       ]
     },
     "descripcion": "Tu camino es tuyo. No te compares. 🤍 #reflexiones #amorpropio"
+  },
+  "2026-12-13 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Hoy no tienes que poder con todo",
+    "idea": "Descansar en Dios también es fe.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Hoy no tienes que poder con todo",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Persona cansada cargando una mochila pesada",
+          "narracion": "Llevas tanto encima que ya ni sabes por dónde empezar.",
+          "pantalla": "¿Vienes cargando mucho?"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Biblia abierta con luz suave",
+          "narracion": "Hay una promesa antigua que dice: \"Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar\".",
+          "pantalla": "\"Yo os haré descansar\""
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Mochila apoyada en el suelo junto a un árbol",
+          "narracion": "Hoy no tienes que poder con todo. Puedes dejar la carga un momento y descansar.",
+          "pantalla": "Hoy puedes descansar"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Persona respirando en paz frente al sol",
+          "narracion": "Respira hondo. No estás obligado a cargarlo solo.",
+          "pantalla": "No lo cargas solo 🕊️"
+        }
+      ]
+    },
+    "descripcion": "Hoy no tienes que poder con todo 🕊️ Deja la carga un momento. Mateo 11:28 (Reina-Valera 1909). #dios #fe #oracion #esperanza #reflexiones",
+    "creditos": "Mateo 11:28 · Reina-Valera 1909"
   },
   "2026-12-13 12:30": {
     "formato": "reel",
@@ -962,6 +1039,45 @@
     },
     "convertido": "antes carrusel"
   },
+  "2026-12-14 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Tú no estás solo en esto",
+    "idea": "La fe es saber que alguien camina contigo.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Tú no estás solo en esto",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Silla vacía junto a una ventana de noche",
+          "narracion": "Hay noches en que sientes que nadie entiende lo que estás pasando.",
+          "pantalla": "Te sientes solo"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Dos pares de huellas en la arena",
+          "narracion": "Pero la fe nos recuerda algo: \"No temas, porque yo estoy contigo\".",
+          "pantalla": "\"No temas, yo estoy contigo\""
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Luz entrando por la ventana",
+          "narracion": "No promete que no habrá dificultades. Promete compañía en medio de ellas.",
+          "pantalla": "Compañía en medio de todo"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Mano tomando otra mano",
+          "narracion": "Hoy no estás solo. Cuéntale a Dios cómo te sientes.",
+          "pantalla": "Cuéntaselo hoy 🤍"
+        }
+      ]
+    },
+    "descripcion": "Tú no estás solo en esto 🤍 Isaías 41:10 (Reina-Valera 1909). Etiqueta a quien necesite recordarlo. #dios #fe #oracion #esperanza #reflexiones",
+    "creditos": "Isaías 41:10 · Reina-Valera 1909"
+  },
   "2026-12-14 12:30": {
     "formato": "reel",
     "serie": "🔥 Motivación",
@@ -1056,6 +1172,44 @@
       ]
     },
     "convertido": "antes imagen"
+  },
+  "2026-12-15 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Gracias, Dios, también por lo que no pedí",
+    "idea": "La gratitud abre los ojos a lo que ya tienes.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Gracias, Dios, también por lo que no pedí",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Mesa de desayuno al amanecer",
+          "narracion": "Antes de pedir algo más, mira a tu alrededor.",
+          "pantalla": "Antes de pedir, agradece"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Ventana abierta con sol de la mañana",
+          "narracion": "Despertaste hoy. Tienes un techo, una mañana nueva y otra oportunidad.",
+          "pantalla": "Hoy ya recibiste mucho"
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Personas queridas abrazándose",
+          "narracion": "Y hay personas que Dios puso en tu camino sin que lo pidieras.",
+          "pantalla": "Personas que llegaron sin pedirlas"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Manos juntas en oración",
+          "narracion": "Gracias, Dios, por lo que pedí y por lo que ni sabía que necesitaba.",
+          "pantalla": "Gracias, Dios 🙏"
+        }
+      ]
+    },
+    "descripcion": "Gracias, Dios, por todo lo que hoy ya tengo 🙏 ¿Qué agradeces tú hoy? Cuéntalo en los comentarios. #dios #fe #oracion #esperanza #reflexiones"
   },
   "2026-12-15 12:30": {
     "formato": "reel",
@@ -1152,6 +1306,44 @@
     },
     "descripcion": "Está bien no estar bien 🤍 #saludmental #reflexiones"
   },
+  "2026-12-16 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Cuando no entiendas, confía",
+    "idea": "Hay cosas que solo se entienden mirando hacia atrás.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Cuando no entiendas, confía",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Camino con niebla en la montaña",
+          "narracion": "No todo se entiende en el momento.",
+          "pantalla": "No todo se entiende hoy"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Camino neblinoso que se va despejando",
+          "narracion": "Hay cosas que solo se comprenden mirando hacia atrás, cuando la niebla se aparta.",
+          "pantalla": "La niebla también se aparta"
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Persona caminando con una linterna",
+          "narracion": "Cuando no veas todo el camino, da el paso que sí puedes ver.",
+          "pantalla": "Da el paso que sí ves"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Amanecer sobre las montañas",
+          "narracion": "Confía. Dios sabe lo que tú todavía no ves.",
+          "pantalla": "Confía 🌅"
+        }
+      ]
+    },
+    "descripcion": "Cuando no entiendas, confía 🌅 Da el paso que sí puedes ver. #dios #fe #oracion #esperanza #reflexiones"
+  },
   "2026-12-16 12:30": {
     "formato": "reel",
     "serie": "⭐ ⭐ Fecha especial",
@@ -1204,6 +1396,44 @@
       }
     ],
     "descripcion": "❓ Cuéntanos 👇 #navidad #familia"
+  },
+  "2026-12-17 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "La fe no quita la tormenta, te da paz en ella",
+    "idea": "La paz no depende de que todo esté tranquilo.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 La fe no quita la tormenta, te da paz en ella",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Barco pequeño en medio de una tormenta",
+          "narracion": "La fe no siempre quita la tormenta.",
+          "pantalla": "La fe no quita la tormenta"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Olas fuertes y cielo oscuro",
+          "narracion": "Pero te sostiene mientras pasa. Te da paz en medio del ruido.",
+          "pantalla": "Paz en medio del ruido"
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Rayo de sol entre las nubes",
+          "narracion": "Las tormentas pasan. Y tú sigues en pie, más fuerte que antes.",
+          "pantalla": "Las tormentas pasan"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Barco llegando a la orilla con sol",
+          "narracion": "Si hoy estás en una, no la enfrentes solo. Ora, respira y sigue.",
+          "pantalla": "Ora, respira y sigue ⛵"
+        }
+      ]
+    },
+    "descripcion": "La fe no quita la tormenta, te da paz en ella ⛵ Compártelo con quien esté en una. #dios #fe #oracion #esperanza #reflexiones"
   },
   "2026-12-17 12:30": {
     "formato": "imagen",
@@ -1260,6 +1490,45 @@
     ],
     "descripcion": "Para quien perdió a alguien este año 🕊️ #duelo #cartaparati"
   },
+  "2026-12-18 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Jehová es mi pastor",
+    "idea": "Una de las promesas más queridas de la Biblia.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Jehová es mi pastor",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Pastor con ovejas en un valle verde al amanecer",
+          "narracion": "Una de las frases más queridas de toda la Biblia dice: \"Jehová es mi pastor; nada me faltará\".",
+          "pantalla": "\"Jehová es mi pastor\""
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Ovejas descansando junto a un río",
+          "narracion": "Un pastor guía, cuida y no abandona a sus ovejas.",
+          "pantalla": "Un pastor cuida y guía"
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Persona mirando un campo verde",
+          "narracion": "Hoy puedes recordar que alguien cuida de ti, aunque no lo veas.",
+          "pantalla": "Alguien cuida de ti"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Cielo abierto con luz dorada",
+          "narracion": "Descansa en esa promesa. Salmo veintitrés.",
+          "pantalla": "Salmo 23 🌿"
+        }
+      ]
+    },
+    "descripcion": "Jehová es mi pastor; nada me faltará 🌿 Salmo 23:1 (Reina-Valera 1909). #dios #fe #oracion #esperanza #reflexiones",
+    "creditos": "Salmo 23:1 · Reina-Valera 1909"
+  },
   "2026-12-18 12:30": {
     "formato": "reel",
     "serie": "🍃 Soltar y sanar",
@@ -1312,6 +1581,45 @@
       }
     ],
     "descripcion": "✨ #frasedeldia #limites"
+  },
+  "2026-12-19 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Dios cuida lo que a ti te preocupa",
+    "idea": "Echar tus preocupaciones en Dios es un acto de confianza.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Dios cuida lo que a ti te preocupa",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Persona de noche mirando el techo",
+          "narracion": "Son las tres de la mañana y la preocupación no te deja dormir.",
+          "pantalla": "¿No puedes dormir?"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Biblia abierta junto a una vela",
+          "narracion": "La Biblia lo dice así: \"Echando toda vuestra solicitud sobre él, porque él tiene cuidado de vosotros\".",
+          "pantalla": "\"Él tiene cuidado de vosotros\""
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Manos entregando una carta al cielo",
+          "narracion": "Entregar tus preocupaciones no es rendirte. Es confiar en que no te toca resolverlo todo.",
+          "pantalla": "Entregar no es rendirse"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Luz de amanecer entrando al cuarto",
+          "narracion": "Hoy entrégale lo que te pesa y descansa.",
+          "pantalla": "Entrégalo y descansa 🕯️"
+        }
+      ]
+    },
+    "descripcion": "Dios cuida lo que a ti te preocupa 🕯️ 1 Pedro 5:7 (Reina-Valera 1909). #dios #fe #oracion #esperanza #reflexiones",
+    "creditos": "1 Pedro 5:7 · Reina-Valera 1909"
   },
   "2026-12-19 12:30": {
     "formato": "carrusel",
@@ -1390,6 +1698,44 @@
       ]
     },
     "descripcion": "Lo que el tiempo te enseña ⏳ #reflexiones #vida"
+  },
+  "2026-12-20 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Una oración corta para hoy",
+    "idea": "No hacen falta palabras largas para hablar con Dios.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Una oración corta para hoy",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Persona sentada tranquila junto a una ventana",
+          "narracion": "No necesitas palabras perfectas para hablar con Dios.",
+          "pantalla": "No necesitas palabras perfectas"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Manos juntas con luz suave",
+          "narracion": "Puedes decir simplemente: \"Dios, gracias por este día\".",
+          "pantalla": "\"Gracias por este día\""
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Persona con los ojos cerrados y una sonrisa",
+          "narracion": "\"Cuídame a mí y a los que quiero. Dame paz y dame fuerzas.\"",
+          "pantalla": "\"Dame paz y fuerzas\""
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Amanecer con pájaros",
+          "narracion": "Dilo con tus palabras. Dios escucha el corazón.",
+          "pantalla": "Dios escucha tu corazón 🙏"
+        }
+      ]
+    },
+    "descripcion": "Una oración corta para hoy 🙏 Compártela con quien la necesite. #dios #fe #oracion #esperanza #reflexiones"
   },
   "2026-12-20 12:30": {
     "formato": "reel",
@@ -1474,6 +1820,44 @@
     ],
     "descripcion": "5 cosas por las que agradecer hoy 🙏 #gratitud"
   },
+  "2026-12-21 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Lo que es para ti no pasa de largo",
+    "idea": "Lo que Dios tiene para ti llega en su tiempo.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Lo que es para ti no pasa de largo",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Río que corre hacia el mar",
+          "narracion": "Lo que es para ti no pasa de largo.",
+          "pantalla": "Lo tuyo no pasa de largo"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Río y piedras con luz de la tarde",
+          "narracion": "No tienes que forzar puertas ni compararte con nadie. Lo tuyo tiene su camino.",
+          "pantalla": "No fuerces puertas"
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Puerta abriéndose con luz detrás",
+          "narracion": "Cuando una puerta se cierra, Dios no se ha quedado sin opciones.",
+          "pantalla": "Dios no se queda sin opciones"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Persona caminando hacia la luz",
+          "narracion": "Sigue haciendo el bien y espera con fe.",
+          "pantalla": "Espera con fe ✨"
+        }
+      ]
+    },
+    "descripcion": "Lo que es para ti no pasa de largo ✨ Guárdalo para los días en que dudes. #dios #fe #oracion #esperanza #reflexiones"
+  },
   "2026-12-21 12:30": {
     "formato": "reel",
     "serie": "🔥 Motivación",
@@ -1526,6 +1910,44 @@
       }
     ],
     "descripcion": "🌤️ #frasedeldia #esperanza"
+  },
+  "2026-12-22 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Dios te ve, aunque nadie más lo haga",
+    "idea": "Tu esfuerzo silencioso no pasa desapercibido.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Dios te ve, aunque nadie más lo haga",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Persona trabajando sola de madrugada",
+          "narracion": "Hay esfuerzos que nadie aplaude.",
+          "pantalla": "Nadie aplaude tu esfuerzo"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Madre preparando comida en silencio",
+          "narracion": "Los sacrificios en silencio, las noches sin dormir, el bien que haces sin que lo sepan.",
+          "pantalla": "Lo haces en silencio"
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Luz del cielo sobre una casa humilde",
+          "narracion": "Dios los ve. Nada de lo que haces con amor se pierde.",
+          "pantalla": "Dios lo ve"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Manos descansando en paz",
+          "narracion": "Sigue. Lo que haces con el corazón tiene valor.",
+          "pantalla": "Sigue, tiene valor 🤍"
+        }
+      ]
+    },
+    "descripcion": "Dios te ve, aunque nadie más lo haga 🤍 Etiqueta a quien trabaja en silencio. #dios #fe #oracion #esperanza #reflexiones"
   },
   "2026-12-22 12:30": {
     "formato": "carrusel",
@@ -1605,6 +2027,44 @@
     },
     "descripcion": "Lo que de verdad importa en Navidad 🎄 #navidad #reflexiones"
   },
+  "2026-12-23 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Respira: no todo depende de ti",
+    "idea": "Hay cosas que se sueltan poniéndolas en manos de Dios.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Respira: no todo depende de ti",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Persona con las manos en la cabeza",
+          "narracion": "Quieres controlar todo y eso te agota.",
+          "pantalla": "¿Quieres controlarlo todo?"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Globo que se eleva al cielo",
+          "narracion": "Hay cosas que no puedes cambiar. Y está bien no poder.",
+          "pantalla": "No todo depende de ti"
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Manos entregando un corazón",
+          "narracion": "Haz tu parte lo mejor que puedas. Y lo demás, ponlo en manos de Dios.",
+          "pantalla": "Haz tu parte, confía el resto"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Cielo azul abierto",
+          "narracion": "Respira. Hoy no tienes que resolverlo todo.",
+          "pantalla": "Respira 🕊️"
+        }
+      ]
+    },
+    "descripcion": "Respira: no todo depende de ti 🕊️ Haz tu parte y confía lo demás. #dios #fe #oracion #esperanza #reflexiones"
+  },
   "2026-12-23 12:30": {
     "formato": "reel",
     "serie": "📖 Historia con enseñanza",
@@ -1657,6 +2117,44 @@
       }
     ],
     "descripcion": "❓ Queremos leerte 👇 #reflexiones #navidad"
+  },
+  "2026-12-24 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Nochebuena: la luz llegó en lo más sencillo",
+    "idea": "La Navidad nos recuerda que lo importante cabe en lo simple.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Nochebuena: la luz llegó en lo más sencillo",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Pesebre iluminado por una vela",
+          "narracion": "En esta noche, la historia cuenta que la luz llegó en lo más sencillo.",
+          "pantalla": "La luz llegó en lo sencillo"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Familia reunida a la mesa",
+          "narracion": "No hizo falta un gran lugar, solo amor y una familia.",
+          "pantalla": "Bastó el amor"
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Velitas encendidas junto a una ventana",
+          "narracion": "Esta noche no tiene que ser perfecta para ser especial.",
+          "pantalla": "No tiene que ser perfecta"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Estrella brillante en el cielo nocturno",
+          "narracion": "Que Dios llene tu hogar de paz. Feliz Nochebuena.",
+          "pantalla": "Feliz Nochebuena ⭐"
+        }
+      ]
+    },
+    "descripcion": "Que Dios llene tu hogar de paz esta Nochebuena ⭐ Comparte este mensaje con tu familia. #dios #fe #oracion #esperanza #reflexiones"
   },
   "2026-12-24 12:30": {
     "formato": "reel",
@@ -1711,6 +2209,44 @@
     ],
     "descripcion": "¡Feliz Nochebuena! 🎄🤍 #nochebuena #familia"
   },
+  "2026-12-25 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Navidad: el mejor regalo no se envuelve",
+    "idea": "El amor y la fe son lo que de verdad se regala.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Navidad: el mejor regalo no se envuelve",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Regalos bajo un árbol de Navidad",
+          "narracion": "Hoy hay regalos de todos los tamaños.",
+          "pantalla": "Hoy hay muchos regalos"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Familia abrazándose frente al árbol",
+          "narracion": "Pero los mejores no se compran: el amor, el perdón y una mesa compartida.",
+          "pantalla": "Los mejores no se compran"
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Persona dando un abrazo",
+          "narracion": "Si hay alguien con quien quedaste mal, hoy es buen día para dar el primer paso.",
+          "pantalla": "Da el primer paso"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Estrella sobre un pesebre",
+          "narracion": "Feliz Navidad. Que Dios te bendiga a ti y a los tuyos.",
+          "pantalla": "Feliz Navidad 🎄"
+        }
+      ]
+    },
+    "descripcion": "Feliz Navidad 🎄 Que Dios te bendiga a ti y a los tuyos. #dios #fe #oracion #esperanza #reflexiones"
+  },
   "2026-12-25 12:30": {
     "formato": "reel",
     "serie": "⭐ ⭐ Fecha especial",
@@ -1763,6 +2299,44 @@
       }
     ],
     "descripcion": "🎄 Feliz Navidad #navidad #gratitud"
+  },
+  "2026-12-26 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Pasó la Navidad, pero la fe sigue",
+    "idea": "Lo que celebramos en diciembre se vive todo el año.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Pasó la Navidad, pero la fe sigue",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Árbol de Navidad al amanecer del día siguiente",
+          "narracion": "La Navidad ya pasó, pero lo que significa no tiene que acabar.",
+          "pantalla": "La Navidad pasó, la fe sigue"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Persona ayudando a otra",
+          "narracion": "La bondad, la paz y la gratitud no son solo de diciembre.",
+          "pantalla": "No es solo de diciembre"
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Velita encendida en una mesa",
+          "narracion": "Puedes seguir siendo luz para alguien cualquier día del año.",
+          "pantalla": "Sé luz cualquier día"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Amanecer tranquilo",
+          "narracion": "Que esa luz te acompañe también en enero.",
+          "pantalla": "Que dure todo el año ✨"
+        }
+      ]
+    },
+    "descripcion": "Pasó la Navidad, pero la fe sigue ✨ ¿Qué vas a llevar contigo al nuevo año? #dios #fe #oracion #esperanza #reflexiones"
   },
   "2026-12-26 12:30": {
     "formato": "carrusel",
@@ -1841,6 +2415,44 @@
       ]
     },
     "descripcion": "Lo que callamos 🤍 ¿A quién le debes un mensaje? #reflexiones"
+  },
+  "2026-12-27 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Cierra el año dando gracias",
+    "idea": "Agradecer cierra ciclos con el corazón en paz.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Cierra el año dando gracias",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Cuaderno abierto con una taza de café",
+          "narracion": "Antes de que termine el año, haz una lista.",
+          "pantalla": "Haz una lista"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Persona escribiendo en un cuaderno",
+          "narracion": "Escribe lo que Dios te permitió vivir: lo bueno, y también lo que te enseñó.",
+          "pantalla": "Lo bueno y lo que enseñó"
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Amigos y familia riendo juntos",
+          "narracion": "Seguro hay personas, momentos y fuerzas por las que dar gracias.",
+          "pantalla": "Hay mucho por agradecer"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Manos juntas con luz cálida",
+          "narracion": "Cierra el año con gratitud. Es la mejor manera de empezar otro.",
+          "pantalla": "Gracias, Dios 🙏"
+        }
+      ]
+    },
+    "descripcion": "Cierra el año dando gracias 🙏 Cuéntanos una cosa por la que agradeces este año. #dios #fe #oracion #esperanza #reflexiones"
   },
   "2026-12-27 12:30": {
     "formato": "reel",
@@ -1925,6 +2537,44 @@
     ],
     "descripcion": "Lo que 2026 me enseñó 📝 ¿Qué te enseñó a ti? #findeaño #aprendizajes"
   },
+  "2026-12-28 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Entrégale a Dios lo que no puedes cambiar",
+    "idea": "Soltar lo que no controlas trae paz.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Entrégale a Dios lo que no puedes cambiar",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Persona frente a una pared",
+          "narracion": "Hay cosas que ya intentaste cambiar y no pudiste.",
+          "pantalla": "Ya lo intentaste todo"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Manos soltando un hilo",
+          "narracion": "Eso no te hace débil. Hay cosas que no están en tus manos.",
+          "pantalla": "No está en tus manos"
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Manos entregando una luz",
+          "narracion": "Entrégaselas a Dios, y dedícate a lo que sí puedes hacer hoy.",
+          "pantalla": "Entrega lo que no puedes cambiar"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Cielo despejado",
+          "narracion": "La paz llega cuando dejas de cargar lo que no te corresponde.",
+          "pantalla": "Suelta y respira 🕊️"
+        }
+      ]
+    },
+    "descripcion": "Entrégale a Dios lo que no puedes cambiar 🕊️ Y ocúpate de lo que sí. #dios #fe #oracion #esperanza #reflexiones"
+  },
   "2026-12-28 12:30": {
     "formato": "reel",
     "serie": "🔥 Motivación",
@@ -1977,6 +2627,45 @@
       }
     ],
     "descripcion": "La bondad no es debilidad 🤍 #inocentes #reflexiones"
+  },
+  "2026-12-29 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Dios hace nuevas todas las cosas",
+    "idea": "Siempre es posible empezar de nuevo.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Dios hace nuevas todas las cosas",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Hoja nueva brotando en una rama seca",
+          "narracion": "Quizá este año no salió como esperabas.",
+          "pantalla": "¿Este año no salió como querías?"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Biblia abierta con luz de mañana",
+          "narracion": "Pero hay una promesa que dice: \"He aquí, yo hago nuevas todas las cosas\".",
+          "pantalla": "\"Yo hago nuevas todas las cosas\""
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Amanecer sobre un campo",
+          "narracion": "No importa cómo empezó el año. Siempre se puede comenzar de nuevo.",
+          "pantalla": "Siempre se puede empezar de nuevo"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Persona abriendo una puerta a la luz",
+          "narracion": "Y tú, ¿qué quieres renovar?",
+          "pantalla": "¿Qué quieres renovar? 🌅"
+        }
+      ]
+    },
+    "descripcion": "Dios hace nuevas todas las cosas 🌅 Apocalipsis 21:5 (Reina-Valera 1909). ¿Qué quieres renovar en 2027? #dios #fe #oracion #esperanza #reflexiones",
+    "creditos": "Apocalipsis 21:5 · Reina-Valera 1909"
   },
   "2026-12-29 12:30": {
     "formato": "carrusel",
@@ -2056,6 +2745,45 @@
     },
     "descripcion": "Cierra ciclos antes de empezar el año 🍃 #soltar #cerrarciclos"
   },
+  "2026-12-30 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Esfuérzate y sé valiente",
+    "idea": "El valor no es no tener miedo, es avanzar con él.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Esfuérzate y sé valiente",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Montaña con un camino que sube",
+          "narracion": "Ser valiente no es no tener miedo.",
+          "pantalla": "Valiente no es no tener miedo"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Persona dando un paso en la montaña",
+          "narracion": "Es dar el paso aunque te tiemblen las piernas.",
+          "pantalla": "Es dar el paso con miedo"
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Biblia abierta con luz",
+          "narracion": "Una promesa antigua dice: \"Esfuérzate y sé valiente; no temas ni desmayes\".",
+          "pantalla": "\"Esfuérzate y sé valiente\""
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Cima de la montaña al amanecer",
+          "narracion": "Mañana empieza algo nuevo. Ve con fe.",
+          "pantalla": "Ve con fe 🏔️"
+        }
+      ]
+    },
+    "descripcion": "Esfuérzate y sé valiente 🏔️ Josué 1:9 (Reina-Valera 1909). #dios #fe #oracion #esperanza #reflexiones",
+    "creditos": "Josué 1:9 · Reina-Valera 1909"
+  },
   "2026-12-30 12:30": {
     "formato": "reel",
     "serie": "📖 Historia con enseñanza",
@@ -2108,6 +2836,44 @@
       }
     ],
     "descripcion": "❓ Cerremos el año juntos 👇 #findeaño #reflexiones"
+  },
+  "2026-12-31 07:30": {
+    "formato": "reel",
+    "serie": "🙏 Dios y la fe",
+    "tema": "Entra al 2027 de la mano de Dios",
+    "idea": "Empezar el año con fe y gratitud.",
+    "hashtags": "#dios #fe #oracion #esperanza #reflexiones",
+    "reel": {
+      "titulo": "🙏 Entra al 2027 de la mano de Dios",
+      "duracion": "30 s",
+      "escenas": [
+        {
+          "tiempo": "0–5 s",
+          "visual": "Fuegos artificiales suaves sobre una ciudad",
+          "narracion": "Esta noche termina un año y empieza otro.",
+          "pantalla": "Termina un año"
+        },
+        {
+          "tiempo": "5–15 s",
+          "visual": "Familia reunida a la mesa de fin de año",
+          "narracion": "Agradece lo vivido. Lo bueno, y también lo que te hizo crecer.",
+          "pantalla": "Agradece lo vivido"
+        },
+        {
+          "tiempo": "15–25 s",
+          "visual": "Persona escribiendo propósitos en un cuaderno",
+          "narracion": "Y pon el año que viene en manos de Dios, con esperanza y los pies en la tierra.",
+          "pantalla": "Ponlo en manos de Dios"
+        },
+        {
+          "tiempo": "25–30 s",
+          "visual": "Amanecer del primer día del año",
+          "narracion": "Que 2027 te encuentre con paz, salud y fe. Feliz año.",
+          "pantalla": "Feliz 2027 🎆"
+        }
+      ]
+    },
+    "descripcion": "Entra al 2027 de la mano de Dios 🎆 Que sea un año lleno de paz y esperanza. #dios #fe #oracion #esperanza #reflexiones"
   },
   "2026-12-31 12:30": {
     "formato": "reel",
