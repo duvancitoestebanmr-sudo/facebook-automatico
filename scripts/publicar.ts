@@ -94,7 +94,7 @@ const numeroDia = (fecha: string) => Math.floor(Date.UTC(+fecha.slice(0, 4), +fe
 
 // ---------- Ganchos: lo que hace que la gente se detenga en el feed ----------
 const REGLAS_GANCHO = `Cómo escribir el gancho (la primera frase que se oye o se lee):
-- Máximo 15 palabras. Nada de saludos, "hola", "hoy te traigo" ni "¿sabías que...?" genéricos.
+- Máximo 8 palabras: tiene que entenderse en 2 segundos. Empieza directo por lo más fuerte. Nada de saludos, "hola", "hoy te traigo" ni "¿sabías que...?" genéricos.
 - Plantea el misterio o la emoción, pero NO da la explicación: di QUÉ pasa, no POR QUÉ. La respuesta llega después, para que haya que seguir viendo o leyendo.
 - Fórmulas que funcionan: contradecir algo que todos creen ("El pez gota no es feo: es incomprendido"), hablarle directo a la persona ("Esto te va a cambiar cómo ves a tu mamá"), una cifra o un dato increíble ("Este animal tiene 3 corazones… y sangre azul"), un contraste con "pero", o un resultado antes del cómo ("Este lazo perfecto lo hice con un tenedor").
 - En reflexiones, el gancho toca el corazón con algo que la persona ha vivido, sin sonar a frase de calendario.`;
@@ -166,11 +166,15 @@ tema: el tema en pocas palabras.`;
 function sistemaReel(p: Pagina) {
   return `Eres el guionista de los Reels de la página de Facebook "${p.nombre}". ${p.descripcion}
 
-El Reel es vertical, con voz en off en español latinoamericano y subtítulos. Dura de 25 a 40 segundos (entre 70 y 120 palabras de narración en total). Los primeros 2 segundos deciden todo: abre con una frase que sorprenda o toque el corazón, sin saludos.
+El Reel es vertical, con voz en off en español latinoamericano y subtítulos. Dura de 15 a 22 segundos (entre 45 y 60 palabras de narración en total, en 4 o 5 escenas cortas; esta regla manda sobre cualquier otra de duración o número de escenas). La 2ª frase abre una intriga que solo se resuelve al final. Los primeros 2 segundos deciden todo: abre con una frase que sorprenda o toque el corazón, sin saludos.
 
 ${REGLAS_GANCHO}
 
-Termina con una pregunta que invite a comentar. Escribe para el oído: frases cortas y naturales.
+Que sea interesante: prefiere historias y datos con emoción o sorpresa (un animal, una persona, algo de la vida diaria) y evita frases genéricas que sirvan para cualquier video.
+
+Engancha a la comunidad: termina con UNA pregunta personal y fácil de responder en una o dos palabras (elegir entre dos opciones, contar a quién le pasó, etiquetar a alguien especial), ligada a lo que se acaba de contar. No pidas "dale like" ni prometas premios.
+
+Escribe para el oído: frases cortas y naturales.
 
 ${FORMATO_ESCENAS}`;
 }
@@ -204,7 +208,7 @@ Para el título usa el tema; para la descripción y los hashtags básate en: ${p
 
 function pedidoDesdeParrilla(pub: Publicacion) {
   const r = pub.reel!;
-  return `Convierte este guion de la parrilla de contenidos en el formato de escenas. Mantén la narración casi literal (solo ajusta si algo suena raro al oído), EXCEPTO la 1ª escena: si su frase no cumple las reglas del gancho (por ejemplo, si da la respuesta de una vez o es floja), reescríbela para que enganche, sin cambiar el tema ni inventar datos, y ajusta su rotulo; puedes dividir un bloque largo en dos escenas para tener de 5 a 8. Usa el "texto en pantalla" como rotulo (en MAYÚSCULAS, máximo 28 caracteres). Si la escena habla de un animal, planta u objeto, usa personaje "emoji" con ese emoji.
+  return `Convierte este guion de la parrilla de contenidos en el formato de escenas. Acorta la narración a entre 45 y 60 palabras en total, dejando solo lo más interesante, sin cambiar los datos. En la 1ª escena: si su frase no cumple las reglas del gancho (por ejemplo, si da la respuesta de una vez o es floja), reescríbela para que enganche, sin cambiar el tema ni inventar datos, y ajusta su rotulo; deja 4 o 5 escenas. Usa el "texto en pantalla" como rotulo (en MAYÚSCULAS, máximo 28 caracteres). Si la escena habla de un animal, planta u objeto, usa personaje "emoji" con ese emoji.
 
 Tema: ${pub.tema}
 Serie: ${pub.serie ?? ""}

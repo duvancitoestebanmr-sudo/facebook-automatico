@@ -114,7 +114,7 @@ export function validar(g: Guion) {
     if (e.tipo === "dato" && !e.cifra) throw new Error("Escena de dato sin cifra.");
   }
   const palabras = g.escenas.map((e) => e.voz.replace(/\[[^\]]*\]/g, "")).join(" ").split(/\s+/).filter(Boolean).length;
-  if (palabras < 60 || palabras > 150) throw new Error(`El guion tiene ${palabras} palabras (se esperan 80 a 110).`);
+  if (palabras < 40 || palabras > 150) throw new Error(`El guion tiene ${palabras} palabras (se esperan 80 a 110).`);
 }
 
 /** Pide un guion con un mensaje de sistema propio (lo usan las páginas de Facebook). */
