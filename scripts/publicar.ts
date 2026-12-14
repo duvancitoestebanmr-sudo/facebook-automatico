@@ -19,6 +19,7 @@ import { FORMATO_ESCENAS, pedirGuion } from "./guion";
 import { generarVoz } from "./voz";
 import { subirCarrusel, subirImagen, subirReel } from "./facebook";
 import { subirShort, youtubeListo } from "./youtube";
+import { materialOracion } from "./oracion";
 import { buscarFotos, buscarVideos, planearArte, type Arte } from "./fotos";
 import type { PropsReelVideo } from "../src/fb/ReelVideo";
 import type { PropsReelTutorial } from "../src/fb/ReelTutorial";
@@ -44,6 +45,7 @@ type Pagina = {
   descripcion: string;
   estiloHF?: "misterio"; // Reels oscuros con música de suspenso (canal de YouTube)
   etiquetaHF?: string; // letrero de arriba en el estilo misterio
+  horaOracion?: string; // en este horario publica la oración de la mañana en vez de lo demás
   horas?: string[]; // si se indica, solo publica en esos horarios
   soloParrilla?: boolean; // solo publica lo que esté escrito en la parrilla (nunca inventa)
   pausada?: boolean; // no sube nada a Facebook (con --sin-subir sí se puede probar)
@@ -413,6 +415,20 @@ async function renderReel(p: Pagina, guion: Guion, carpeta: string, n: number, t
 
 const conHashtags = (texto: string, hashtags?: string) => (!hashtags || texto.includes("#") ? texto : `${texto}\n\n${hashtags}`);
 
+// ---------- Oración de la mañana ----------
+async function renderOracion(fecha: string, carpeta: string) {
+  const m = await materialOracion(fecha);
+  paquete = null; // la voz y los fondos nuevos tienen que entrar en el paquete
+  const url = await serveUrl();
+  const composition = await selectComposition({ serveUrl: url, id: "ReelOracion", inputProps: m.props, chromiumOptions });
+  const mp4 = path.join(carpeta, "reel.mp4");
+  await renderMedia({ composition, serveUrl: url, codec: "h264", crf: 23, outputLocation: mp4, inputProps: m.props, chromiumOptions, imageFormat: "jpeg" });
+  await m.limpiar();
+  paquete = null;
+  await writeFile(path.join(carpeta, "texto.txt"), m.texto);
+  return { mp4, titulo: m.titulo, texto: m.texto };
+}
+
 // ---------- Canal de YouTube ----------
 // Un solo nicho (misterios y curiosidades): cada horario alterna el enfoque, siempre con intriga
 const TEMAS_YOUTUBE = [
@@ -476,6 +492,24 @@ async function main() {
       const parrilla = await leerJson<Record<string, Publicacion>>(`contenido/${p.clave}.json`, {});
       const idx = numeroDia(fecha) * cfg.horas.length + Math.max(0, cfg.horas.indexOf(hora));
       const n = historial.filter((h) => h.pagina === p.clave).length;
+
+      // La oración reemplaza lo que tocaba en ese horario. Si algo falla, sigue la publicación normal.
+      if (p.horaOracion === hora) {
+        try {
+          const carpetaOracion = path.join("salida", fecha, `${hora.replace(":", "")}-${p.clave}`);
+          await mkdir(carpetaOracion, { recursive: true });
+          console.log(`\n· ${p.nombre}: oración de la mañana`);
+          const o = await renderOracion(fecha, carpetaOracion);
+          const cuandoOracion = momento.getTime() - Date.now() > 15 * 60_000 ? momento : null;
+          const id = subir ? await subirReel({ id: p.id, token: token! }, o.mp4, o.titulo, o.texto, cuandoOracion) : null;
+          if (subir) console.log(`   Facebook: ${cuandoOracion ? "programada" : "publicada"} (id ${id})`);
+          historial.push({ pagina: p.clave, fecha, hora, formato: "reel", tema: o.titulo, origen: "parrilla", facebookId: id, publicarEn: subir ? (cuandoOracion ?? new Date()).toISOString() : null, creado: new Date().toISOString() });
+          if (subir) await writeFile(HISTORIAL, JSON.stringify(historial, null, 2));
+          continue;
+        } catch (e) {
+          console.warn(`   La oración falló, se publica lo normal: ${String((e as Error).message).slice(0, 300)}`);
+        }
+      }
 
       let pub = parrilla[clave];
       if (p.soloParrilla && !pub) {

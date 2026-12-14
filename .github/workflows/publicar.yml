@@ -59,7 +59,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install edge-tts
+      - run: pip install edge-tts faster-whisper numpy
 
       - name: Navegador de Remotion
         run: npx remotion browser ensure

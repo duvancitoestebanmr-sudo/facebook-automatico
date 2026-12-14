@@ -42,6 +42,7 @@
       "nombre": "Reflexiones",
       "id": "1963369953727687",
       "secretoToken": "FB_TOKEN_REFLEXIONES",
+      "horaOracion": "07:30",
       "voz": "es-CO-GonzaloNeural",
       "velocidad": "-4%",
       "estilos": [
