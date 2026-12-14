@@ -1003,5 +1003,38 @@
     "facebookId": "1050532964749933",
     "publicarEn": "2026-12-14T12:30:00.000Z",
     "creado": "2026-12-14T00:09:00.112Z"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-14",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "Rana dardo dorada (Phyllobates terribilis)",
+    "origen": "claude",
+    "facebookId": "1726784399163805",
+    "publicarEn": "2026-12-14T12:30:00.000Z",
+    "creado": "2026-12-14T11:51:46.597Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2026-12-14",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "El meteorito de Santa Rosa de Viterbo",
+    "origen": "parrilla",
+    "facebookId": "1145624478258312",
+    "publicarEn": "2026-12-14T12:30:00.000Z",
+    "creado": "2026-12-14T11:53:34.149Z"
+  },
+  {
+    "pagina": "moda",
+    "fecha": "2026-12-14",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "Truco de la moñita elástica para entallar sacos oversize",
+    "origen": "claude",
+    "facebookId": "4634077740182309",
+    "publicarEn": "2026-12-14T12:30:00.000Z",
+    "creado": "2026-12-14T12:06:04.319Z"
   }
 ]
