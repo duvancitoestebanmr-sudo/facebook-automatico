@@ -1256,5 +1256,38 @@
     "facebookId": "1205035781858780",
     "publicarEn": "2026-12-16T00:30:00.000Z",
     "creado": "2026-12-15T23:22:43.562Z"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-16",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "El tiburón de Groenlandia, el vertebrado más longevo del planeta",
+    "origen": "claude",
+    "facebookId": "2446706205866851",
+    "publicarEn": "2026-12-16T12:30:00.000Z",
+    "creado": "2026-12-16T10:43:22.275Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2026-12-16",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "El castillo de San Felipe y Blas de Lezo",
+    "origen": "parrilla",
+    "facebookId": "1972445327068911",
+    "publicarEn": "2026-12-16T12:30:00.000Z",
+    "creado": "2026-12-16T10:45:18.226Z"
+  },
+  {
+    "pagina": "moda",
+    "fecha": "2026-12-16",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "El truco de la media velada para eliminar manchas blancas de desodorante en ropa oscura",
+    "origen": "claude",
+    "facebookId": "1148626131409784",
+    "publicarEn": "2026-12-16T12:30:00.000Z",
+    "creado": "2026-12-16T10:47:02.760Z"
   }
 ]
