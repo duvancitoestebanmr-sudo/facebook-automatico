@@ -1,0 +1,70 @@
+name: Reflexiones (videos de PazParaTuDia)
+
+on:
+  schedule:
+    # 08:00 UTC = 3:00 a. m. en Colombia; 16:45 UTC = 11:45 a. m. como segundo intento.
+    - cron: "0 8 * * *"
+    - cron: "45 16 * * *"
+  workflow_dispatch:
+    inputs:
+      probar:
+        description: "Solo crear los videos, sin subirlos"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reflexiones-paz
+  cancel-in-progress: false
+
+jobs:
+  paz:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Librerías del sistema (navegador, emojis y ffmpeg)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-color-emoji libnss3 libgbm1 libasound2t64 libxkbcommon0 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxrandr2 libpango-1.0-0 libcairo2
+      - run: npm ci
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install edge-tts faster-whisper numpy
+      - run: npx remotion browser ensure
+      - name: Crear y programar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          FB_TOKEN_REFLEXIONES: ${{ secrets.FB_TOKEN_REFLEXIONES }}
+          PROBAR: ${{ inputs.probar && '--probar' || '' }}
+        run: node --import tsx scripts/reflexiones-paz.ts $PROBAR
+      - name: Copiar videos de prueba
+        if: inputs.probar
+        run: mkdir -p salida-paz && cp "../PAZ PARA TU DIA/"*.mp4 salida-paz/
+      - uses: actions/upload-artifact@v4
+        if: inputs.probar
+        with:
+          name: paz-${{ github.run_id }}
+          path: salida-paz/*.mp4
+          retention-days: 7
+          if-no-files-found: ignore
+      - name: Guardar historial y textos
+        if: always() && !inputs.probar
+        run: |
+          git config user.name "publicacion-automatica"
+          git config user.email "publicacion-automatica@users.noreply.github.com"
+          git add contenido/pazparatudia.json
+          [ -f produccion/historial-paz.json ] && git add produccion/historial-paz.json
+          git diff --cached --quiet || git commit -m "Reflexiones programadas: $(date -u +%Y-%m-%d\ %H:%M)"
+          git pull --rebase --autostash && git push
