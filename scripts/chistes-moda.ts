@@ -61,7 +61,7 @@ Cada sketch da UN tip práctico y correcto sobre: ${TEMAS}.
 Reglas:
 - La línea 1 la dice "pipe": un grito o un apuro de ropa que obliga a quedarse (gancho), con golpe=true.
 - La Abuela explica el tip con palabras sencillas en la mitad, y el sketch termina con un remate gracioso en las últimas 2 líneas. Antes del remate, pausaLarga=true.
-- Tono de amiga experta: nunca se burla de cuerpos, peso, edad ni plata. Sin marcas reales, sin consejos médicos ni de dietas, sin temas sexuales.
+- Tono de amiga experta: nunca se burla de cuerpos, peso, edad ni plata. El remate jamás habla del cuerpo (apretada, gorda, flaca, respirar, barriga, caderas...). Sin marcas reales, sin consejos médicos ni de dietas, sin temas sexuales.
 - Frases cortas y habladas. 8 a 15 líneas, 55 a 120 palabras en total, máximo 16 por línea. Números con letras. Sin acotaciones ni emojis en las líneas.
 - "titulo": máximo 50 letras, promete el tip con intriga y termina con un emoji.
 - "tip": el consejo en una o dos frases claras, para la descripción de la publicación.
