@@ -1,0 +1,68 @@
+name: Chistes de moda (Tips & Moda para Ti)
+
+on:
+  schedule:
+    # 07:30 UTC = 2:30 a. m. en Colombia: completa los 3 videos diarios (hasta 3 días adelante).
+    # 16:30 UTC = 11:30 a. m.: segundo intento por si algo falló (no repite los ya programados).
+    - cron: "30 7 * * *"
+    - cron: "30 16 * * *"
+  workflow_dispatch:
+    inputs:
+      probar:
+        description: "Solo crear un video, sin subirlo"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write # para guardar chistes/historial.json
+
+concurrency:
+  group: chistes-moda
+  cancel-in-progress: false
+
+jobs:
+  chistes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Librerías del sistema (navegador, emojis y ffmpeg)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-color-emoji libnss3 libgbm1 libasound2t64 libxkbcommon0 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxrandr2 libpango-1.0-0 libcairo2
+      - run: npm ci
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install faster-whisper numpy
+      - run: npx remotion browser ensure
+      - name: Crear y programar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FB_TOKEN_MODA: ${{ secrets.FB_TOKEN_MODA }}
+          PROBAR: ${{ inputs.probar && '--probar' || '' }}
+        run: node --import tsx scripts/chistes-moda.ts $PROBAR
+      - name: Guardar los videos (7 días)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: chistes-moda-${{ github.run_id }}
+          path: chistes/videos/*.mp4
+          retention-days: 7
+          if-no-files-found: ignore
+      - name: Guardar historial
+        if: always() && !inputs.probar
+        run: |
+          [ -f chistes/historial.json ] || exit 0
+          git config user.name "publicacion-automatica"
+          git config user.email "publicacion-automatica@users.noreply.github.com"
+          git add chistes/historial.json
+          git diff --cached --quiet || git commit -m "Chistes de moda programados: $(date -u +%Y-%m-%d\ %H:%M)"
+          git pull --rebase --autostash && git push
