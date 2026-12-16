@@ -1,5 +1,6 @@
 // TikTok PazParaTuDia: oración de la mañana, mensaje de paz y oración de la noche, con imágenes y voz gratuita.
 // Uso: node --env-file=.env --import tsx scripts/pazparatudia.mts AAAA-MM-DD
+// Con --reflexiones hace el mismo estilo con los textos propios de la página de Facebook Reflexiones.
 import { execFileSync } from "node:child_process";
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -7,20 +8,22 @@ import { generarVoz } from "./voz";
 import { prepararOracion } from "./oracion";
 import type { Guion } from "../src/auto/tipos";
 
-const SALIDA = "../PAZ PARA TU DIA";
+const REFLEXIONES = process.argv.includes("--reflexiones");
+const SALIDA = REFLEXIONES ? "../PAZ REFLEXIONES" : "../PAZ PARA TU DIA";
 
 // contenido/pazparatudia.json -> fecha: [mensaje de paz, oración de la noche, imágenes mañana, imágenes mediodía, imágenes noche]
-const todos: Record<string, [string[], string[], number[], number[], number[]]> = JSON.parse(await readFile("contenido/pazparatudia.json", "utf8"));
+// En reflexiones-paz.json hay además un sexto elemento: la oración de la mañana
+const todos: Record<string, [string[], string[], number[], number[], number[], string[]?]> = JSON.parse(await readFile(`contenido/${REFLEXIONES ? "reflexiones-paz" : "pazparatudia"}.json`, "utf8"));
 const pedida = process.argv[2];
 if (!pedida || !todos[pedida]) throw new Error("Indica una fecha que esté en contenido/pazparatudia.json");
 const dias = { [pedida]: todos[pedida] };
 
 const videos: { n: string; titulo: string; imagenes: number[]; versos: string[]; fecha: string }[] = [];
-for (const [dia, [paz, noche, im1, im2, im3]] of Object.entries(dias)) {
+for (const [dia, [paz, noche, im1, im2, im3, manana]] of Object.entries(dias)) {
   const o = await prepararOracion(dia);
   const d = dia;
   videos.push(
-    { n: `${d}-1 Oracion de la manana`, titulo: "ORACIÓN DE LA MAÑANA", imagenes: im1, versos: o.versos, fecha: o.fechaLarga },
+    { n: `${d}-1 Oracion de la manana`, titulo: "ORACIÓN DE LA MAÑANA", imagenes: im1, versos: manana ? manana.map((v) => v.replace("{dia}", o.fechaLarga.split(" ")[0].toLowerCase())) : o.versos, fecha: o.fechaLarga },
     { n: `${d}-2 Mensaje de paz`, titulo: "UN MENSAJE DE PAZ", imagenes: im2, versos: paz, fecha: o.fechaLarga },
     { n: `${d}-3 Oracion de la noche`, titulo: "ORACIÓN DE LA NOCHE", imagenes: im3, versos: noche, fecha: o.fechaLarga },
   );

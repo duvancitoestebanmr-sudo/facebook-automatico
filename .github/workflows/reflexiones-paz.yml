@@ -1,4 +1,4 @@
-name: Reflexiones (videos de PazParaTuDia)
+name: Reflexiones (videos estilo PazParaTuDia)
 
 on:
   schedule:
@@ -51,7 +51,7 @@ jobs:
         run: node --import tsx scripts/reflexiones-paz.ts $PROBAR
       - name: Copiar videos de prueba
         if: inputs.probar
-        run: mkdir -p salida-paz && cp "../PAZ PARA TU DIA/"*.mp4 salida-paz/
+        run: mkdir -p salida-paz && cp "../PAZ REFLEXIONES/"*.mp4 salida-paz/
       - uses: actions/upload-artifact@v4
         if: inputs.probar
         with:
@@ -64,7 +64,7 @@ jobs:
         run: |
           git config user.name "publicacion-automatica"
           git config user.email "publicacion-automatica@users.noreply.github.com"
-          git add contenido/pazparatudia.json
+          git add contenido/reflexiones-paz.json
           [ -f produccion/historial-paz.json ] && git add produccion/historial-paz.json
           git diff --cached --quiet || git commit -m "Reflexiones programadas: $(date -u +%Y-%m-%d\ %H:%M)"
           git pull --rebase --autostash && git push
