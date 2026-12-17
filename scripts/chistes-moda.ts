@@ -19,7 +19,7 @@ const SERIE = {
 };
 
 // Lo que la página dice que publica
-const TEMAS = "combinar ropa, colores que favorecen, outfits según la ocasión, trucos de cuidado de la ropa, organización del clóset, tendencias accesibles";
+const TEMAS = "cómo combinar prendas y colores, qué ponerse según la ocasión (oficina, cita, matrimonio, fiesta, viaje), qué prenda o zapato va con cuál, errores de estilo que se corrigen fácil, accesorios (bolso, cinturón, aretes, bufanda, gafas), tendencias accesibles, trucos para estilizar un look con lo que ya hay en el clóset, y belleza práctica (peinado, maquillaje suave, uñas)";
 
 const ANIMOS = z.enum(["bravo", "cansado", "sorpresa", "serio", "pillo", "triste", "feliz"]);
 const Chiste = z.object({
@@ -59,6 +59,8 @@ async function escribir(cuantos: number, anteriores: Registro[]): Promise<TChist
 Escribes sketches cómicos de 30 a 40 segundos entre Vale ("pipe": nieta joven y dramática) y su Abuela ("jefe": elegante, pícara, sabe de moda).
 Cada sketch da UN tip práctico y correcto sobre: ${TEMAS}.
 Reglas:
+- La moda es el centro del sketch: la situación, el apuro y el remate giran alrededor de un outfit, una prenda, un accesorio o un look que se ve mejor o peor. El tip tiene que ser de ESTILO (cómo verse mejor o combinar mejor). Los trucos de lavar, planchar o guardar ropa solo en 1 de cada 6 sketches, y nunca dos seguidos.
+- Que se vea el look: nombra en el diálogo prendas y colores concretos (blazer negro, falda midi, botines, bolso beige), no solo "ropa".
 - La línea 1 la dice "pipe": un grito o un apuro de ropa que obliga a quedarse (gancho), con golpe=true.
 - La Abuela explica el tip con palabras sencillas en la mitad, y el sketch termina con un remate gracioso en las últimas 2 líneas. Antes del remate, pausaLarga=true.
 - Tono de amiga experta: nunca se burla de cuerpos, peso, edad ni plata. El remate jamás habla del cuerpo (apretada, gorda, flaca, respirar, barriga, caderas...). Sin marcas reales, sin consejos médicos ni de dietas, sin temas sexuales.
