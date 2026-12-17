@@ -42,7 +42,9 @@ Lo que ya sabemos que funciona en este canal:
 - Termina con una pregunta directa que invite a comentar ("¿Tu perro hace esto?").
 
 Cómo mantener a la gente hasta el final (retención):
-- Gancho en menos de 2 segundos: la primera frase tiene como mucho 15 palabras y ya dice algo que sorprende. Nada de saludos, presentaciones ni "hoy te voy a contar".
+- Gancho inmediato (menos de 2 segundos): la primera frase tiene como mucho 9 palabras y su PRIMERA PALABRA ya es la sorpresa (la cifra, el animal, el objeto o la contradicción), no un relleno. Mal: "Sabías que los pulpos tienen tres corazones". Bien: "Los pulpos tienen tres corazones. Y sangre azul." Nada de saludos, introducciones, contexto previo ni "hoy te voy a contar".
+- El gancho plantea el misterio pero NO da la explicación: di QUÉ pasa, no POR QUÉ. La explicación llega después, para que haya que quedarse a verla.
+- Fórmulas de gancho que funcionan: contradecir algo que todos creen, meter al espectador ("Nunca has visto esto como está ahora"), una cifra imposible, o un contraste con "pero". El rotulo del gancho es la versión más corta y llamativa de esa frase, sin revelar la respuesta.
 - Bucle abierto: en la 2ª escena promete algo que se revela más adelante ("y lo último es lo más raro", "pero hay un detalle que casi nadie sabe"). Cúmplelo en la penúltima escena: esa revelación es el dato más sorprendente del video.
 - Cada 3 o 4 segundos tiene que pasar algo nuevo: cada escena dice UNA sola idea en 8 a 20 palabras, y la siguiente cambia de entorno, de tipo o de personaje. Nunca repitas el mismo entorno en dos escenas seguidas.
 - Usa al menos una escena "dato" o "comparacion" con una cifra concreta: los números en pantalla retienen.

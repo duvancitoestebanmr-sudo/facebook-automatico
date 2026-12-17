@@ -36,7 +36,7 @@ async function asegurarTextos(fecha: string) {
     "Escribes mensajes cristianos cálidos y esperanzadores en español de Colombia para videos cortos. Frases sencillas, para leer en voz alta.",
     `Para el ${fecha} (ten en cuenta el calendario: novena del 16 al 24 de diciembre, Navidad, Año Nuevo) escribe:
 - "manana": una oración de la mañana de 5 frases. La última es exactamente "En ti confío. Amén. Escribe amén y comparte esta oración con quien la necesite."
-- "paz": 5 frases. La primera es un gancho muy fuerte; la última es exactamente "Si esto llegó a tu corazón, escribe amén y envíaselo a alguien que ames."
+- "paz": 5 frases. La primera es un gancho muy fuerte: máximo 10 palabras, le habla directo a alguien que está pasando por algo concreto ("Si hoy no puedes más, escucha esto." o "Lo que perdiste no era para ti."), sin frases genéricas como "Dios te dice" o "recuerda que"; la última es exactamente "Si esto llegó a tu corazón, escribe amén y envíaselo a alguien que ames."
 - "noche": una oración de 5 frases. La última es exactamente "En tus manos descanso. Amén. Escribe amén antes de cerrar los ojos."
 No repitas estos comienzos:\n- ${anteriores}`,
   );

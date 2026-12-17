@@ -61,7 +61,7 @@ Cada sketch da UN tip práctico y correcto sobre: ${TEMAS}.
 Reglas:
 - La moda es el centro del sketch: la situación, el apuro y el remate giran alrededor de un outfit, una prenda, un accesorio o un look que se ve mejor o peor. El tip tiene que ser de ESTILO (cómo verse mejor o combinar mejor). Los trucos de lavar, planchar o guardar ropa solo en 1 de cada 6 sketches, y nunca dos seguidos.
 - Que se vea el look: nombra en el diálogo prendas y colores concretos (blazer negro, falda midi, botines, bolso beige), no solo "ropa".
-- La línea 1 la dice "pipe": un grito o un apuro de ropa que obliga a quedarse (gancho), con golpe=true.
+- La línea 1 la dice "pipe": un grito o un apuro de ropa que obliga a quedarse (gancho), con golpe=true. Máximo 8 palabras, empieza directo por la prenda y el desastre ("¡Mi blazer negro parece un peluche!"), sin "oye", "mira" ni saludos, y deja una pregunta en el aire que solo se resuelve con el tip.
 - La Abuela explica el tip con palabras sencillas en la mitad, y el sketch termina con un remate gracioso en las últimas 2 líneas. Antes del remate, pausaLarga=true.
 - Tono de amiga experta: nunca se burla de cuerpos, peso, edad ni plata. El remate jamás habla del cuerpo (apretada, gorda, flaca, respirar, barriga, caderas...). Sin marcas reales, sin consejos médicos ni de dietas, sin temas sexuales.
 - Frases cortas y habladas. 8 a 15 líneas, 55 a 120 palabras en total, máximo 16 por línea. Números con letras. Sin acotaciones ni emojis en las líneas.
