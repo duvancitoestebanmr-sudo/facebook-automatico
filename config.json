@@ -106,6 +106,7 @@
       "nombre": "Tips & Moda para Ti",
       "id": "104780714214990",
       "secretoToken": "FB_TOKEN_MODA",
+      "pausada": true,
       "voz": "es-CO-SalomeNeural",
       "velocidad": "+8%",
       "estilos": [
