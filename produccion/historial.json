@@ -1443,5 +1443,27 @@
     "facebookId": "1199065522650180",
     "publicarEn": "2026-12-18T00:30:00.000Z",
     "creado": "2026-12-17T22:35:56.587Z"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-18",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "La rana de cristal y su truco de invisibilidad",
+    "origen": "claude",
+    "facebookId": "1713597436896768",
+    "publicarEn": "2026-12-18T12:30:00.000Z",
+    "creado": "2026-12-18T10:42:21.690Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2026-12-18",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "La Cueva de los Guácharos",
+    "origen": "parrilla",
+    "facebookId": "1158432896970556",
+    "publicarEn": "2026-12-18T12:30:00.000Z",
+    "creado": "2026-12-18T10:44:31.728Z"
   }
 ]
