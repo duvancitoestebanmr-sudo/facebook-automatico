@@ -9,7 +9,7 @@ import { z } from "zod";
 import { pedirJSON } from "./ia";
 import { subirReel } from "./facebook";
 
-const HORAS = ["10:00", "15:00", "21:00"]; // no chocan con los Reels de 7:30, 12:30 y 19:30
+const HORAS = ["15:00"]; // 1 chiste al día (bajado de 3 el 2026-12-17); no choca con los Reels de 7:30, 12:30 y 19:30
 const DIAS = 3; // hoy y 2 más
 
 const SERIE = {

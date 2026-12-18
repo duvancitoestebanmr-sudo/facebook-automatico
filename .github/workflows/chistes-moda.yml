@@ -2,7 +2,7 @@ name: Chistes de moda (Tips & Moda para Ti)
 
 on:
   schedule:
-    # 07:30 UTC = 2:30 a. m. en Colombia: completa los 3 videos diarios (hasta 3 días adelante).
+    # 07:30 UTC = 2:30 a. m. en Colombia: completa el video diario (hasta 3 días adelante).
     # 16:30 UTC = 11:30 a. m.: segundo intento por si algo falló (no repite los ya programados).
     - cron: "30 7 * * *"
     - cron: "30 16 * * *"
