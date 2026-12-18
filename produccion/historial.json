@@ -1487,5 +1487,27 @@
     "facebookId": "2384953522300245",
     "publicarEn": "2026-12-18T17:30:00.000Z",
     "creado": "2026-12-18T15:46:27.669Z"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-18",
+    "hora": "19:30",
+    "formato": "reel",
+    "tema": "Lluvia en la selva amazónica",
+    "origen": "parrilla",
+    "facebookId": "1441991734682172",
+    "publicarEn": "2026-12-19T00:30:00.000Z",
+    "creado": "2026-12-18T22:33:04.492Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2026-12-18",
+    "hora": "19:30",
+    "formato": "reel",
+    "tema": "El delfín rosado del Amazonas",
+    "origen": "parrilla",
+    "facebookId": "2666091037198394",
+    "publicarEn": "2026-12-19T00:30:00.000Z",
+    "creado": "2026-12-18T22:34:48.051Z"
   }
 ]
