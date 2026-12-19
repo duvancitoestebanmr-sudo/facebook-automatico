@@ -1509,5 +1509,27 @@
     "facebookId": "2666091037198394",
     "publicarEn": "2026-12-19T00:30:00.000Z",
     "creado": "2026-12-18T22:34:48.051Z"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-19",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "El corazón de la ballena azul",
+    "origen": "claude",
+    "facebookId": "2830008897400871",
+    "publicarEn": "2026-12-19T12:30:00.000Z",
+    "creado": "2026-12-19T10:23:32.489Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2026-12-19",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "La Sierra Nevada de Santa Marta",
+    "origen": "parrilla",
+    "facebookId": "1227023413319979",
+    "publicarEn": "2026-12-19T12:30:00.000Z",
+    "creado": "2026-12-19T10:26:08.550Z"
   }
 ]
