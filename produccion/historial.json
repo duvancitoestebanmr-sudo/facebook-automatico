@@ -1575,5 +1575,27 @@
     "facebookId": "1643237640457805",
     "publicarEn": "2026-12-20T00:30:00.000Z",
     "creado": "2026-12-19T22:33:39.578Z"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-20",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "La habilidad natatoria del oso perezoso",
+    "origen": "claude",
+    "facebookId": "1507495641307871",
+    "publicarEn": "2026-12-20T12:30:00.000Z",
+    "creado": "2026-12-20T10:25:23.692Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2026-12-20",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "La Balsa Muisca de oro",
+    "origen": "parrilla",
+    "facebookId": "2242828886299297",
+    "publicarEn": "2026-12-20T12:30:00.000Z",
+    "creado": "2026-12-20T10:27:30.414Z"
   }
 ]
