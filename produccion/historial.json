@@ -1685,5 +1685,27 @@
     "facebookId": "1538496264838905",
     "publicarEn": "2026-12-21T17:30:00.000Z",
     "creado": "2026-12-21T15:49:02.559Z"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-21",
+    "hora": "19:30",
+    "formato": "reel",
+    "tema": "Foca bebé",
+    "origen": "parrilla",
+    "facebookId": "1103816162681241",
+    "publicarEn": "2026-12-22T00:30:00.000Z",
+    "creado": "2026-12-21T22:36:10.733Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2026-12-21",
+    "hora": "19:30",
+    "formato": "reel",
+    "tema": "Punta Gallinas y las dunas de Taroa",
+    "origen": "parrilla",
+    "facebookId": "1332527945707571",
+    "publicarEn": "2026-12-22T00:30:00.000Z",
+    "creado": "2026-12-21T22:37:46.774Z"
   }
 ]
