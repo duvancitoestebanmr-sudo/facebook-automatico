@@ -20,6 +20,10 @@ async function graph(url: string, init: RequestInit): Promise<Record<string, unk
 
 const segundos = (d: Date) => String(Math.floor(d.getTime() / 1000));
 
+// Cierre que se agrega al final de cada publicación nueva
+const CIERRE = "no olvides seguirme";
+const conCierre = (t: string) => `${t}\n\n${CIERRE}`;
+
 export async function subirReel(p: Pagina, archivo: string, titulo: string, descripcion: string, cuando: Date | null): Promise<string> {
   const inicio = await graph(`${GRAPH}/${p.id}/video_reels`, {
     method: "POST",
@@ -38,7 +42,7 @@ export async function subirReel(p: Pagina, archivo: string, titulo: string, desc
     video_id: videoId,
     access_token: p.token,
     title: titulo.slice(0, 100),
-    description: descripcion,
+    description: conCierre(descripcion),
     video_state: cuando ? "SCHEDULED" : "PUBLISHED",
   };
   if (cuando) params.scheduled_publish_time = segundos(cuando);
@@ -60,7 +64,7 @@ async function foto(p: Pagina, archivo: string, campos: Record<string, string>):
 }
 
 export async function subirImagen(p: Pagina, archivo: string, texto: string, cuando: Date | null): Promise<string> {
-  const campos: Record<string, string> = { caption: texto, published: cuando ? "false" : "true" };
+  const campos: Record<string, string> = { caption: conCierre(texto), published: cuando ? "false" : "true" };
   if (cuando) campos.scheduled_publish_time = segundos(cuando);
   return foto(p, archivo, campos);
 }
@@ -70,7 +74,7 @@ export async function subirCarrusel(p: Pagina, archivos: string[], texto: string
   // Cada imagen se sube sin publicar y luego se juntan en una sola publicación
   const ids: string[] = [];
   for (const a of archivos) ids.push(await foto(p, a, { published: "false", temporary: cuando ? "true" : "false" }));
-  const params: Record<string, string> = { access_token: p.token, message: texto, published: cuando ? "false" : "true" };
+  const params: Record<string, string> = { access_token: p.token, message: conCierre(texto), published: cuando ? "false" : "true" };
   ids.forEach((id, i) => (params[`attached_media[${i}]`] = JSON.stringify({ media_fbid: id })));
   if (cuando) params.scheduled_publish_time = segundos(cuando);
   const r = await graph(`${GRAPH}/${p.id}/feed`, {
