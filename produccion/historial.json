@@ -1839,5 +1839,27 @@
     "facebookId": "1116074034817129",
     "publicarEn": "2026-12-24T00:30:00.000Z",
     "creado": "2026-12-23T22:37:48.630Z"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-24",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "Frailejones de los páramos colombianos",
+    "origen": "claude",
+    "facebookId": "2369128107210957",
+    "publicarEn": "2026-12-24T12:30:00.000Z",
+    "creado": "2026-12-24T10:45:45.315Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2026-12-24",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "El Puente de Occidente, colgado sobre el Cauca",
+    "origen": "parrilla",
+    "facebookId": "1871749807487501",
+    "publicarEn": "2026-12-24T12:30:00.000Z",
+    "creado": "2026-12-24T10:47:46.771Z"
   }
 ]
