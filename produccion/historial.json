@@ -1971,5 +1971,27 @@
     "facebookId": "1479562770426448",
     "publicarEn": "2026-12-26T00:30:00.000Z",
     "creado": "2026-12-25T22:38:02.972Z"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-26",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "Las nutrias marinas duermen tomadas de la mano",
+    "origen": "claude",
+    "facebookId": "1726505485855176",
+    "publicarEn": "2026-12-26T12:30:00.000Z",
+    "creado": "2026-12-26T10:26:07.355Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2026-12-26",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "La mina de sal de Nemocón",
+    "origen": "parrilla",
+    "facebookId": "1491550502416319",
+    "publicarEn": "2026-12-26T12:30:00.000Z",
+    "creado": "2026-12-26T10:28:04.173Z"
   }
 ]
