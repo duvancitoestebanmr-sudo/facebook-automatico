@@ -2037,5 +2037,27 @@
     "facebookId": "921761204333052",
     "publicarEn": "2026-12-27T00:30:00.000Z",
     "creado": "2026-12-26T22:35:23.352Z"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-27",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "El colibrí pico espada",
+    "origen": "claude",
+    "facebookId": "2474631073363176",
+    "publicarEn": "2026-12-27T12:30:00.000Z",
+    "creado": "2026-12-27T10:28:41.048Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2026-12-27",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "El castillo de San Felipe y Blas de Lezo",
+    "origen": "parrilla",
+    "facebookId": "2127664464534815",
+    "publicarEn": "2026-12-27T12:30:00.000Z",
+    "creado": "2026-12-27T10:31:08.505Z"
   }
 ]
