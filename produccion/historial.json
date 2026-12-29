@@ -2169,5 +2169,27 @@
     "facebookId": "1172051019084993",
     "publicarEn": "2026-12-29T00:30:00.000Z",
     "creado": "2026-12-28T22:44:03.849Z"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-29",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "La rana dorada venenosa colombiana",
+    "origen": "claude",
+    "facebookId": "1484765440492759",
+    "publicarEn": "2026-12-29T12:30:00.000Z",
+    "creado": "2026-12-29T10:45:14.625Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2026-12-29",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "La Cueva de los Guácharos",
+    "origen": "parrilla",
+    "facebookId": "3822253971256327",
+    "publicarEn": "2026-12-29T12:30:00.000Z",
+    "creado": "2026-12-29T10:46:54.441Z"
   }
 ]
