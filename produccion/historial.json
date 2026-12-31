@@ -2301,5 +2301,27 @@
     "facebookId": "1874551493792716",
     "publicarEn": "2026-12-31T00:30:00.000Z",
     "creado": "2026-12-30T22:39:22.069Z"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-31",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "El increíble poder del camarón pistola",
+    "origen": "claude",
+    "facebookId": "1587916613160857",
+    "publicarEn": "2026-12-31T12:30:00.000Z",
+    "creado": "2026-12-31T10:42:49.201Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2026-12-31",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "La Balsa Muisca de oro",
+    "origen": "parrilla",
+    "facebookId": "2535777063869270",
+    "publicarEn": "2026-12-31T12:30:00.000Z",
+    "creado": "2026-12-31T10:45:05.107Z"
   }
 ]
