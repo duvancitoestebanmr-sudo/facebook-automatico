@@ -2323,5 +2323,27 @@
     "facebookId": "2535777063869270",
     "publicarEn": "2026-12-31T12:30:00.000Z",
     "creado": "2026-12-31T10:45:05.107Z"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2026-12-31",
+    "hora": "12:30",
+    "formato": "reel",
+    "tema": "Fin de año: ¿qué quieres ver en 2027?",
+    "origen": "parrilla",
+    "facebookId": "1357269449873401",
+    "publicarEn": "2026-12-31T17:30:00.000Z",
+    "creado": "2026-12-31T15:45:17.749Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2026-12-31",
+    "hora": "12:30",
+    "formato": "reel",
+    "tema": "El Observatorio Astronómico de Bogotá",
+    "origen": "parrilla",
+    "facebookId": "2344963349406677",
+    "publicarEn": "2026-12-31T17:30:00.000Z",
+    "creado": "2026-12-31T15:47:21.060Z"
   }
 ]
