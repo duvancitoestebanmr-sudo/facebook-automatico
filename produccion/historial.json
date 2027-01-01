@@ -2367,5 +2367,27 @@
     "facebookId": "4574975396059652",
     "publicarEn": "2027-01-01T00:30:00.000Z",
     "creado": "2026-12-31T22:39:29.276Z"
+  },
+  {
+    "pagina": "mundo",
+    "fecha": "2027-01-01",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "Los delfines se llaman por su nombre propio",
+    "origen": "claude",
+    "facebookId": "1180633327911550",
+    "publicarEn": "2027-01-01T12:30:00.000Z",
+    "creado": "2027-01-01T10:41:36.906Z"
+  },
+  {
+    "pagina": "manualidades",
+    "fecha": "2027-01-01",
+    "hora": "07:30",
+    "formato": "reel",
+    "tema": "Las Gachas de Guadalupe",
+    "origen": "parrilla",
+    "facebookId": "2147540405880175",
+    "publicarEn": "2027-01-01T12:30:00.000Z",
+    "creado": "2027-01-01T10:43:08.050Z"
   }
 ]
